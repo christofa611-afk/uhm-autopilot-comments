@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-02-02 21:00",
+  "slot_utc": "2027-02-02T19:00:00Z",
+  "format": "episode",
+  "title": "Olaudah Equiano and Ottobah Cugoano: The Voices That Wrote Back | S03 EP13",
+  "caption": "In 1787 and 1789, Ottobah Cugoano and Olaudah Equiano published books that told the Atlantic trade from the inside. With Phillis Wheatley, Ignatius Sancho and the Sons of Africa, their words helped turn British opinion toward abolition.\n\nThe Contract • Season 3, Episode 13: Voices That Wrote Back.\nDocumented: their published works. Debated: Equiano's birthplace (Africa or South Carolina).\n\nCan a single true story, told by the person who lived it, change the mind of a nation?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Abolition",
+   "#BlackHistory",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "Equiano's Narrative went through nine editions in his lifetime. Season finale next: how the trade ended, and what remained."
+ },
+ "R1": {
+  "slot_sast": "2027-02-02 14:30",
+  "slot_utc": "2027-02-02T12:30:00Z",
+  "format": "reel",
+  "title": "Olaudah Equiano's 1789 Narrative: The Bestseller That Fuelled Abolition | S03 EP13",
+  "caption": "A formerly enslaved author who changed British opinion.\nDocumented: his Narrative. Debated: his birthplace.\n\nCan one book change a nation?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Abolition",
+   "#BlackHistory"
+  ],
+  "pinned_comment": "Equiano bought his freedom in 1766 for forty pounds. Full story: S03 EP13."
+ },
+ "R2": {
+  "slot_sast": "2027-02-02 18:30",
+  "slot_utc": "2027-02-02T16:30:00Z",
+  "format": "reel",
+  "title": "Ottobah Cugoano: The Ghanaian-Born Writer Who Demanded Full Emancipation | S03 EP13",
+  "caption": "His 1787 book and the Sons of Africa.\nDocumented: his published work.\n\nWhy are radical voices often forgotten?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Abolition",
+   "#Ghana"
+  ],
+  "pinned_comment": "Cugoano argued every person had the right to resist enslavement. Full story: S03 EP13."
+ },
+ "R3": {
+  "slot_sast": "2027-02-03 01:30",
+  "slot_utc": "2027-02-02T23:30:00Z",
+  "format": "reel",
+  "title": "Phillis Wheatley: The First African American Woman to Publish a Book | S03 EP13",
+  "caption": "Poetry, doubt and proof in 1773.\nDocumented: her published poems.\n\nWhat does it take to be believed?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#BlackHistory",
+   "#Poetry",
+   "#AfricanHistory"
+  ],
+  "pinned_comment": "Wheatley's book was published in London in 1773. Full story: S03 EP13."
+ }
+}
