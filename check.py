@@ -7,9 +7,9 @@ import json, os, sys, time, datetime, urllib.request, urllib.parse, urllib.error
 
 PAGE = "1481784778359366"
 BASE = "https://graph.facebook.com/v21.0/"
-TOKEN = os.environ.get("PAGE_TOKEN", "")
+TOKEN = os.environ.get("PAGE_TOKEN", "").strip()
 if not TOKEN:
-    sys.exit("PAGE_TOKEN secret is missing")
+    sys.exit("PAGE_TOKEN secret is missing: add it under Settings > Secrets and variables > Actions")
 
 
 def call(method, path, **params):
@@ -37,6 +37,14 @@ def call(method, path, **params):
 def ts(s):
     return datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
 
+
+# PAGE_TOKEN may be a Page token or the long-lived user token that manages the Page.
+try:
+    for acct in call("GET", "me/accounts", fields="id,access_token").get("data", []):
+        if acct.get("id") == PAGE:
+            TOKEN = acct["access_token"]
+except RuntimeError:
+    pass  # a Page token cannot list accounts; use it as is
 
 now = datetime.datetime.now(datetime.timezone.utc)
 plan = json.load(open("comments.json"))
