@@ -61,8 +61,14 @@ for p in plan:
         problems.append(f"{p['label']} ({p['slot_utc']}): post not found: {e}")
         continue
     if not info.get("is_published"):
-        if now - slot > datetime.timedelta(minutes=45):
-            problems.append(f"{p['label']} ({p['slot_utc']}): not published 45+ min after its slot")
+        if now - slot > datetime.timedelta(minutes=20):
+            # Facebook missed the slot: try to publish it now, and alert either way.
+            try:
+                call("POST", pid, is_published="true")
+                done.append(f"{p['label']} missed its slot; published it late")
+                problems.append(f"{p['label']} ({p['slot_utc']}): Facebook missed the slot, the job published it late")
+            except RuntimeError as e:
+                problems.append(f"{p['label']} ({p['slot_utc']}): not published and could not publish: {e}")
         continue
     try:
         cm = call("GET", f"{pid}/comments", fields="from", limit="100")
@@ -74,8 +80,10 @@ for p in plan:
         problems.append(f"{p['label']}: comment failed: {e}")
 
 upcoming = [p for p in plan if now < ts(p["slot_utc"]) <= now + datetime.timedelta(hours=24)]
-if not upcoming:
-    problems.append("No posts are planned for the next 24 hours: the scheduled videos have run out.")
+last = max((ts(p["slot_utc"]) for p in plan), default=now)
+if last < now + datetime.timedelta(hours=30):
+    # Normally at least ~36 h of posts are planned, so this catches a stalled production run within hours.
+    problems.append(f"Only {(last - now).total_seconds() / 3600:.0f} hours of posts are planned (last one {last:%d %b %H:%M} UTC). Production has stalled or the scheduled videos are running out.")
 for p in upcoming:
     try:
         info = call("GET", p["post_id"], fields="is_published")
