@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-02-09 21:00",
+  "slot_utc": "2027-02-09T19:00:00Z",
+  "format": "episode",
+  "title": "The São João Shipwreck of 1552: 500 Survivors and the Long Walk North | S04 EP06",
+  "caption": "In 1552 the overloaded Portuguese carrack São João wrecked off southern Africa. About 500 survivors walked north toward Delagoa Bay through Nguni lands. Divided, hungry and lost, only around 25 reached safety.\n\nAgainst the Odds • Season 4, Episode 6: The São João Wreck.\nDocumented: the Portuguese narrative of the wreck, later in the Tragic History of the Sea. Read critically: it reflects Portuguese prejudice.\n\nShipwrecked with 500 people on an unknown coast, would you stay together or split up?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Shipwreck",
+   "#Survival",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "Camões wrote about Sepúlveda and Leonor in The Lusiads. Episode 7: Bartolomeu Dias and the Cape of Storms."
+ },
+ "R1": {
+  "slot_sast": "2027-02-09 14:30",
+  "slot_utc": "2027-02-09T12:30:00Z",
+  "format": "reel",
+  "title": "São João, 1552: 500 Shipwreck Survivors Walked North. About 25 Arrived | S04 EP06",
+  "caption": "The long walk along South Africa's coast.\nDocumented: survivors' narrative.\n\nWould you stay together or split up?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#Shipwreck",
+   "#SouthAfrica",
+   "#Survival"
+  ],
+  "pinned_comment": "The survivors aimed for Delagoa Bay, near present-day Maputo. Full story: S04 EP06."
+ },
+ "R2": {
+  "slot_sast": "2027-02-09 18:30",
+  "slot_utc": "2027-02-09T16:30:00Z",
+  "format": "reel",
+  "title": "Why So Many Portuguese Ships Sank Off Southern Africa in the 1500s | S04 EP06",
+  "caption": "Overloading, delay and winter storms.\nDocumented: the Tragic History of the Sea.\n\nWhy don't we learn from disasters?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#Shipwreck",
+   "#Portugal",
+   "#MaritimeHistory"
+  ],
+  "pinned_comment": "Shipwreck narratives were bestsellers in Portugal. Full story: S04 EP06."
+ },
+ "R3": {
+  "slot_sast": "2027-02-10 01:30",
+  "slot_utc": "2027-02-09T23:30:00Z",
+  "format": "reel",
+  "title": "The Other Side of the São João Shipwreck Story: Nguni Communities | S04 EP06",
+  "caption": "Reading a colonial survival story critically.\nDocumented: narrative and historical scholarship.\n\nWho were the real strangers on that coast?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#SouthAfrica",
+   "#WhatReallyHappened"
+  ],
+  "pinned_comment": "Some later shipwreck survivors lived among local communities for years. Full story: S04 EP06."
+ }
+}

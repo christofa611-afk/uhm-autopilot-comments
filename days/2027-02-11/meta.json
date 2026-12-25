@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-02-11 21:00",
+  "slot_utc": "2027-02-11T19:00:00Z",
+  "format": "episode",
+  "title": "Fernão Lopes: The Man Who Chose to Live Alone on Saint Helena | S04 EP08",
+  "caption": "In 1516 the Portuguese soldier Fernão Lopes hid on the uninhabited island of Saint Helena and let his ship leave. He farmed, raised animals and supplied passing ships, met the king and the Pope, and asked to go back. He lived there until about 1545.\n\nAgainst the Odds • Season 4, Episode 8: The Man Left on an Island.\nDocumented: Portuguese chronicles (Gaspar Correia). Debated: some details, including the rooster.\n\nIf you could start a new life alone on a peaceful island, would you go home or stay?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#Survival",
+   "#SaintHelena",
+   "#Castaway",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "Saint Helena lies nearly 2,000 km from Africa. Episode 9: Water Law of the Desert."
+ },
+ "R1": {
+  "slot_sast": "2027-02-11 14:30",
+  "slot_utc": "2027-02-11T12:30:00Z",
+  "format": "reel",
+  "title": "Fernão Lopes, 1516: The Soldier Who Let His Ship Leave Him on an Island | S04 EP08",
+  "caption": "A castaway by choice in the South Atlantic.\nDocumented: Portuguese chronicles.\n\nWould you go home or stay?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#Survival",
+   "#SaintHelena",
+   "#Castaway"
+  ],
+  "pinned_comment": "Lopes met King João III and the Pope before returning. Full story: S04 EP08."
+ },
+ "R2": {
+  "slot_sast": "2027-02-11 18:30",
+  "slot_utc": "2027-02-11T16:30:00Z",
+  "format": "reel",
+  "title": "Before Napoleon: Saint Helena's First Exile Arrived 300 Years Earlier | S04 EP08",
+  "caption": "Two exiles of one remote island.\nDocumented: Portuguese chronicles; Napoleon's exile 1815-1821.\n\nWhich exile would you rather have been?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#SaintHelena",
+   "#Napoleon",
+   "#Castaway"
+  ],
+  "pinned_comment": "Saint Helena was discovered by the Portuguese in 1502. Full story: S04 EP08."
+ },
+ "R3": {
+  "slot_sast": "2027-02-12 01:30",
+  "slot_utc": "2027-02-11T23:30:00Z",
+  "format": "reel",
+  "title": "Alexander Selkirk: The Real Castaway Behind Robinson Crusoe | S04 EP08",
+  "caption": "Four years alone on an island off Chile.\nDocumented: accounts of his 1709 rescue.\n\nCould you survive four years alone?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#Survival",
+   "#Castaway",
+   "#RobinsonCrusoe"
+  ],
+  "pinned_comment": "Selkirk's island was renamed Robinson Crusoe Island in 1966. Full story: S04 EP08."
+ }
+}

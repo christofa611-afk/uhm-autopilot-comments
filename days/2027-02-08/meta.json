@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-02-08 21:00",
+  "slot_utc": "2027-02-08T19:00:00Z",
+  "format": "episode",
+  "title": "Zheng He's Treasure Fleet in Africa: The Chinese Voyages and the Giraffe | S04 EP05",
+  "caption": "Between 1405 and 1433, Admiral Zheng He led seven Ming voyages across the Indian Ocean, reaching Malindi and Mogadishu. A giraffe from Malindi was hailed in China as a qilin. Then the voyages stopped, and China turned inward.\n\nAgainst the Odds • Season 4, Episode 5: Zheng He at Malindi.\nDocumented: Ming records, the giraffe painting, the Mao Kun map. Debated: ship sizes and the Pate Island ancestry story.\n\nIf you held the greatest fleet in the world, would you keep exploring or come home?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#ZhengHe",
+   "#Kenya",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "The giraffe reached China via Bengal in 1414. Episode 6: the São João wreck of 1552."
+ },
+ "R1": {
+  "slot_sast": "2027-02-08 14:30",
+  "slot_utc": "2027-02-08T12:30:00Z",
+  "format": "reel",
+  "title": "The 1414 Giraffe From Malindi That China's Court Called a Qilin | S04 EP05",
+  "caption": "An African gift that became Ming propaganda.\nDocumented: Ming court painting and records.\n\nWhat would you have thought seeing a giraffe for the first time?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#ZhengHe",
+   "#China"
+  ],
+  "pinned_comment": "A painting of the giraffe with a poem survives. Full story: S04 EP05."
+ },
+ "R2": {
+  "slot_sast": "2027-02-08 18:30",
+  "slot_utc": "2027-02-08T16:30:00Z",
+  "format": "reel",
+  "title": "How Big Were Zheng He's Treasure Ships? The Debate Over Their Size | S04 EP05",
+  "caption": "Ming records versus engineering doubts.\nDebated: ship dimensions.\n\nHow big were the treasure ships really?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#ZhengHe",
+   "#China",
+   "#MaritimeHistory"
+  ],
+  "pinned_comment": "Ming sources describe fleets of over 200 ships. Full story: S04 EP05."
+ },
+ "R3": {
+  "slot_sast": "2027-02-09 01:30",
+  "slot_utc": "2027-02-08T23:30:00Z",
+  "format": "reel",
+  "title": "Pate Island, Kenya: The Families Who Trace Their Roots to Chinese Sailors | S04 EP05",
+  "caption": "A tradition, a DNA test and an unproven link to Zheng He.\nDebated: historical connection.\n\nCan a family tradition be proof?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Kenya",
+   "#ZhengHe"
+  ],
+  "pinned_comment": "A young woman from Pate went to study in China in 2005. Full story: S04 EP05."
+ }
+}
