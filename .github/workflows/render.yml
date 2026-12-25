@@ -1,0 +1,103 @@
+name: Render and schedule next day
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["days/**", "tools/**", "pipeline/**", ".github/workflows/render.yml"]
+concurrency:
+  group: render
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      day: ${{ steps.p.outputs.day }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: python3 tools/plan.py
+  render:
+    needs: plan
+    if: needs.plan.outputs.day != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        k: [R1, R2, EP, R3]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Free disk space
+        run: sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL || true
+      - name: Restore models
+        uses: actions/cache@v4
+        with:
+          path: |
+            /opt/uhm/epic
+            /opt/uhm/adl
+            /opt/uhm/depth
+            /opt/uhm/voices
+          key: uhm-models-v1
+      - name: Install
+        run: |
+          sudo mkdir -p /opt/uhm && sudo chown -R $USER /opt/uhm
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q diffusers transformers accelerate safetensors piper-tts pillow numpy huggingface_hub opencv-python-headless
+          mkdir -p /opt/uhm/voices && cd /opt/uhm/voices
+          for f in en/en_US/ryan/high/en_US-ryan-high.onnx en/en_US/ryan/high/en_US-ryan-high.onnx.json; do
+            [ -s $(basename $f) ] || curl -sL -O https://huggingface.co/rhasspy/piper-voices/resolve/main/$f; done
+          python3 - <<'PY'
+          import os
+          from huggingface_hub import hf_hub_download, snapshot_download
+          if not os.path.exists('/opt/uhm/adl/animatediff_lightning_4step_diffusers.safetensors'):
+              hf_hub_download('ByteDance/AnimateDiff-Lightning','animatediff_lightning_4step_diffusers.safetensors',local_dir='/opt/uhm/adl')
+          if not os.path.exists('/opt/uhm/epic/unet'):
+              snapshot_download('emilianJR/epiCRealism',local_dir='/opt/uhm/epic',allow_patterns=['*.json','*.txt','unet/*.safetensors','vae/*.safetensors','text_encoder/*.safetensors','tokenizer/*','scheduler/*'])
+          if not os.path.exists('/opt/uhm/depth/model.safetensors'):
+              snapshot_download('depth-anything/Depth-Anything-V2-Small-hf',local_dir='/opt/uhm/depth')
+          PY
+      - name: Render ${{ matrix.k }}
+        run: |
+          D=days/${{ needs.plan.outputs.day }}; K=${{ matrix.k }}; mkdir -p out
+          pace=1.15; [ $K = EP ] && pace=1.2
+          for a in 1 2 3; do
+            UHM_EP_MIN=300 UHM_PACE=$pace python3 -W ignore pipeline/render.py $D/$K.json /opt/uhm/work/$K out/$K.mp4 > out/$K.log 2>&1 && break
+            echo "retry $a"; tail -5 out/$K.log
+          done
+          tail -2 out/$K.log
+          mkdir -p out/caps_$K && cp /opt/uhm/work/$K/caps.ass out/caps_$K/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: out-${{ matrix.k }}
+          path: out/
+          retention-days: 3
+  publish:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          path: art
+      - name: Gate and schedule
+        env:
+          PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
+        run: |
+          which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
+          mkdir -p out && sudo mkdir -p /opt/uhm/work && sudo chown -R $USER /opt/uhm
+          for K in R1 R2 EP R3; do
+            cp art/out-$K/$K.mp4 art/out-$K/$K.log out/
+            mkdir -p /opt/uhm/work/$K && cp art/out-$K/caps_$K/caps.ass /opt/uhm/work/$K/
+          done
+          python3 tools/publish.py ${{ needs.plan.outputs.day }}
+      - name: Save record
+        run: |
+          git config user.name "uhm-bot"; git config user.email "uhm-bot@users.noreply.github.com"
+          git add days comments.json
+          git commit -m "Scheduled ${{ needs.plan.outputs.day }}" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep 10; done
