@@ -1,0 +1,84 @@
+"""Hourly job for the Untold History Mysteries Page.
+1. Posts the planned first comment on each post that has gone live and has no Page comment yet.
+2. Fails (so GitHub emails the repo owner) if a planned post is missing, did not publish on time,
+   or if no posts are planned for the next 24 hours.
+Needs the repository secret PAGE_TOKEN (a Page access token). The token is never printed."""
+import json, os, sys, time, datetime, urllib.request, urllib.parse, urllib.error
+
+PAGE = "1481784778359366"
+BASE = "https://graph.facebook.com/v21.0/"
+TOKEN = os.environ.get("PAGE_TOKEN", "")
+if not TOKEN:
+    sys.exit("PAGE_TOKEN secret is missing")
+
+
+def call(method, path, **params):
+    params["access_token"] = TOKEN
+    data = None
+    url = BASE + path
+    if method == "GET":
+        url += "?" + urllib.parse.urlencode(params)
+    else:
+        data = urllib.parse.urlencode(params).encode()
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, data=data, method=method), timeout=60) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            body = e.read().decode(errors="replace")
+            if e.code < 500 or attempt == 2:
+                raise RuntimeError(f"{method} {path}: HTTP {e.code} {body[:300]}")
+        except urllib.error.URLError as e:
+            if attempt == 2:
+                raise RuntimeError(f"{method} {path}: {e}")
+        time.sleep(5 * (attempt + 1))
+
+
+def ts(s):
+    return datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
+
+
+now = datetime.datetime.now(datetime.timezone.utc)
+plan = json.load(open("comments.json"))
+problems, done = [], []
+
+for p in plan:
+    slot = ts(p["slot_utc"])
+    if slot > now or now - slot > datetime.timedelta(days=3):
+        continue
+    pid = p["post_id"]
+    try:
+        info = call("GET", pid, fields="is_published")
+    except RuntimeError as e:
+        problems.append(f"{p['label']} ({p['slot_utc']}): post not found: {e}")
+        continue
+    if not info.get("is_published"):
+        if now - slot > datetime.timedelta(minutes=45):
+            problems.append(f"{p['label']} ({p['slot_utc']}): not published 45+ min after its slot")
+        continue
+    try:
+        cm = call("GET", f"{pid}/comments", fields="from", limit="100")
+        if any((c.get("from") or {}).get("id") == PAGE for c in cm.get("data", [])):
+            continue
+        r = call("POST", f"{pid}/comments", message=p["text"])
+        done.append(f"commented on {p['label']}: {r.get('id')}")
+    except RuntimeError as e:
+        problems.append(f"{p['label']}: comment failed: {e}")
+
+upcoming = [p for p in plan if now < ts(p["slot_utc"]) <= now + datetime.timedelta(hours=24)]
+if not upcoming:
+    problems.append("No posts are planned for the next 24 hours: the scheduled videos have run out.")
+for p in upcoming:
+    try:
+        info = call("GET", p["post_id"], fields="is_published")
+    except RuntimeError as e:
+        problems.append(f"{p['label']} ({p['slot_utc']}): scheduled post is missing: {e}")
+
+for line in done:
+    print(line)
+if problems:
+    print("PROBLEMS:")
+    for line in problems:
+        print(" -", line)
+    sys.exit(1)
+print(f"OK at {now:%Y-%m-%d %H:%M} UTC; {len(upcoming)} posts in the next 24h")
