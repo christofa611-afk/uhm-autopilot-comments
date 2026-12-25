@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-02-13 21:00",
+  "slot_utc": "2027-02-13T19:00:00Z",
+  "format": "episode",
+  "title": "Agadez: The Sahara Crossroads Ruled by a Sultan Chosen by the Tuareg | S04 EP10",
+  "caption": "At the edge of Niger's Aïr Mountains, Agadez grew in the 15th century where trade routes crossed. Tuareg confederations chose a neutral sultan, caravans paid for protection, and the world's tallest mud-brick minaret still guides travellers.\n\nAgainst the Odds • Season 4, Episode 10: Agadez and the Crossroads.\nDocumented: Leo Africanus (c.1510); UNESCO World Heritage listing (2013). Tradition: the choosing of the sultan.\n\nWould you pay strangers to protect you, knowing they might be the danger if you refused?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Agadez",
+   "#Niger",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "The Sultanate of Agadez still exists in a ceremonial role. Episode 11: Mai Idris Alooma's pilgrimage from Bornu."
+ },
+ "R1": {
+  "slot_sast": "2027-02-13 14:30",
+  "slot_utc": "2027-02-13T12:30:00Z",
+  "format": "reel",
+  "title": "Agadez Grand Mosque: The Tallest Mud-Brick Minaret in the World | S04 EP10",
+  "caption": "Earthen architecture in the heart of the Sahara.\nDocumented: UNESCO World Heritage Site.\n\nHow does a mud tower last five centuries?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Agadez",
+   "#Niger"
+  ],
+  "pinned_comment": "The protruding beams serve as permanent scaffolding. Full story: S04 EP10."
+ },
+ "R2": {
+  "slot_sast": "2027-02-13 18:30",
+  "slot_utc": "2027-02-13T16:30:00Z",
+  "format": "reel",
+  "title": "The Sultan of Agadez: A Neutral Ruler Chosen by Rival Tuareg Groups | S04 EP10",
+  "caption": "A centuries-old solution to desert rivalry.\nTradition and documented history.\n\nCould a neutral leader solve rivalries today?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Tuareg",
+   "#Niger"
+  ],
+  "pinned_comment": "The sultanate dates to the 15th century. Full story: S04 EP10."
+ },
+ "R3": {
+  "slot_sast": "2027-02-14 01:30",
+  "slot_utc": "2027-02-13T23:30:00Z",
+  "format": "reel",
+  "title": "The Salt Caravans of the Ténéré: Crossing Niger's Harshest Desert | S04 EP10",
+  "caption": "From the Aïr to Bilma and back.\nDocumented: historical and modern accounts.\n\nWould you join a salt caravan across the Ténéré?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#Sahara",
+   "#Niger",
+   "#Survival"
+  ],
+  "pinned_comment": "Some salt caravans still cross to Bilma today. Full story: S04 EP10."
+ }
+}
