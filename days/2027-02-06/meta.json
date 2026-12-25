@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-02-06 21:00",
+  "slot_utc": "2027-02-06T19:00:00Z",
+  "format": "episode",
+  "title": "The Lost Army of Cambyses: 50,000 Soldiers Swallowed by the Sahara? | S04 EP03",
+  "caption": "Herodotus wrote that around 525 BCE a Persian army sent by Cambyses II toward the Siwa Oasis was buried by a sandstorm. Was it a storm, thirst, an Egyptian revolt, or a story that grew in the telling? The search continues.\n\nAgainst the Odds • Season 4, Episode 3: The Caravan Swallowed by the Sand.\nDocumented: Herodotus's account. Debated: whether it happened, Olaf Kaper's rebellion theory (2014), and the Castiglioni claims (2009).\n\nWhen a story is too dramatic to be true but too famous to forget, how do we decide what happened?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#HistoricalMystery",
+   "#AncientEgypt",
+   "#Sahara",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "László Almásy searched for the army in 1933. Episode 4: Riding the Monsoon."
+ },
+ "R1": {
+  "slot_sast": "2027-02-06 14:30",
+  "slot_utc": "2027-02-06T12:30:00Z",
+  "format": "reel",
+  "title": "Cambyses's Lost Army: The Persian Soldiers Who Vanished in the Desert | S04 EP03",
+  "caption": "Herodotus's account of an army buried by sand.\nDocumented: Herodotus. Debated: whether it happened.\n\nWhere did fifty thousand soldiers go?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#HistoricalMystery",
+   "#AncientEgypt",
+   "#Persia"
+  ],
+  "pinned_comment": "The army was heading for the Oracle of Amun at Siwa. Full story: S04 EP03."
+ },
+ "R2": {
+  "slot_sast": "2027-02-06 18:30",
+  "slot_utc": "2027-02-06T16:30:00Z",
+  "format": "reel",
+  "title": "Was Cambyses's Lost Army Actually Defeated by Egyptian Rebels? | S04 EP03",
+  "caption": "Olaf Kaper's 2014 theory about Petubastis III.\nDebated: academic interpretation.\n\nSandstorm or cover-up?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#HistoricalMystery",
+   "#AncientEgypt",
+   "#WhatReallyHappened"
+  ],
+  "pinned_comment": "Kaper is an Egyptologist at Leiden University. Full story: S04 EP03."
+ },
+ "R3": {
+  "slot_sast": "2027-02-07 01:30",
+  "slot_utc": "2027-02-06T23:30:00Z",
+  "format": "reel",
+  "title": "The 2009 Claim That Cambyses's Lost Army Had Been Found Near Siwa | S04 EP03",
+  "caption": "The Castiglioni twins' discovery and why experts rejected it.\nDebated: unverified claim.\n\nWhy do we want this mystery solved so badly?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#HistoricalMystery",
+   "#AncientEgypt",
+   "#Archaeology"
+  ],
+  "pinned_comment": "The finds were never proven to belong to the army. Full story: S04 EP03."
+ }
+}

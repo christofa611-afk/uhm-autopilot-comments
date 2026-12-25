@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-02-05 21:00",
+  "slot_utc": "2027-02-05T19:00:00Z",
+  "format": "episode",
+  "title": "How Sahara Caravan Guides Navigated by the Stars Without a Compass | S04 EP02",
+  "caption": "Saharan guides crossed the desert at night using the Pole Star and sequences of rising stars, and by day read dunes, sand, plants and the sun. Their knowledge, learned from childhood, is now disappearing.\n\nAgainst the Odds • Season 4, Episode 2: Navigating by Stars in the Sahara.\nDocumented: traveller accounts, Arabic star texts, modern field studies. Debated: some stories of guides tasting sand.\n\nIf your GPS died in the desert tonight, would you know which way to walk?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Sahara",
+   "#Survival",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "Many star names used today, like Aldebaran and Altair, come from Arabic. Episode 3: the lost army of Cambyses."
+ },
+ "R1": {
+  "slot_sast": "2027-02-05 14:30",
+  "slot_utc": "2027-02-05T12:30:00Z",
+  "format": "reel",
+  "title": "How Sahara Guides Crossed the Desert at Night Using Only the Stars | S04 EP02",
+  "caption": "The star compass of the Sahara.\nDocumented: traveller accounts and field studies.\n\nCould you find north tonight without your phone?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#Sahara",
+   "#Navigation",
+   "#Survival"
+  ],
+  "pinned_comment": "Guides switched between rising stars through the night. Full story: S04 EP02."
+ },
+ "R2": {
+  "slot_sast": "2027-02-05 18:30",
+  "slot_utc": "2027-02-05T16:30:00Z",
+  "format": "reel",
+  "title": "Aldebaran, Altair, Betelgeuse: The Arabic Origins of Famous Star Names | S04 EP02",
+  "caption": "Islamic astronomy and the night sky.\nDocumented: medieval star catalogues.\n\nWhich star do you know by name?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#Astronomy",
+   "#IslamicGoldenAge",
+   "#Timbuktu"
+  ],
+  "pinned_comment": "Astronomy manuscripts survive in Timbuktu's libraries. Full story: S04 EP02."
+ },
+ "R3": {
+  "slot_sast": "2027-02-06 01:30",
+  "slot_utc": "2027-02-05T23:30:00Z",
+  "format": "reel",
+  "title": "Why Some Sahara Guides Still Trust Their Knowledge Over a GPS | S04 EP02",
+  "caption": "Traditional navigation in the age of satellites.\nDocumented: modern field research.\n\nWhat knowledge are we losing to technology?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#Sahara",
+   "#Tuareg",
+   "#Survival"
+  ],
+  "pinned_comment": "Researchers are recording this knowledge with elders. Full story: S04 EP02."
+ }
+}

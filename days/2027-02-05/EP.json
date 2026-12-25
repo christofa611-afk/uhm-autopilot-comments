@@ -1,0 +1,389 @@
+{
+ "id": "S04E02_EP",
+ "kind": "episode",
+ "series_tag": "S04 • EP. 02",
+ "segments": [
+  {
+   "text": "In the Sahara at night, there are no roads, no signs and no lights. Yet for centuries, caravans crossed it in the dark and arrived exactly where they meant to. Their map was the sky.",
+   "amb": "wind",
+   "highlight": [
+    "no roads",
+    "centuries",
+    "sky"
+   ],
+   "shots": [
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette",
+    "camel caravan crossing Sahara dunes at night under stars, quiet"
+   ]
+  },
+  {
+   "text": "How did desert guides navigate across a sea of sand, without compass or chart? And why do some of them still trust their knowledge over a GPS?",
+   "amb": "fire",
+   "highlight": [
+    "navigate",
+    "compass",
+    "GPS"
+   ],
+   "shots": [
+    "Tuareg guide in an indigo veil sitting by a fire at night looking up at the stars",
+    "modern handheld GPS device on sand, desert background, present day"
+   ]
+  },
+  {
+   "text": "Last episode, Ibn Battuta crossed the Sahara behind a half-blind guide who knew the way better than anyone. Today we try to understand what was in that guide's head.",
+   "amb": "fire",
+   "highlight": [
+    "Ibn Battuta",
+    "guide",
+    "head"
+   ],
+   "shots": [
+    "Tuareg guide in an indigo veil sitting by a fire at night looking up at the stars",
+    "camel caravan crossing Sahara dunes at night under stars, quiet"
+   ],
+   "overlay": "ACT ONE • WHY TRAVEL AT NIGHT"
+  },
+  {
+   "text": "First, why travel by night at all? Because the Sahara's daytime heat drains water from people and animals fast. Many caravans moved in the cool of night and early morning, and rested through the hottest hours.",
+   "amb": "wind",
+   "highlight": [
+    "night",
+    "heat",
+    "rested"
+   ],
+   "shots": [
+    "camel caravan crossing Sahara dunes at night under stars, quiet",
+    "caravan camp in the Sahara at dusk, traders around a small fire, camels resting"
+   ]
+  },
+  {
+   "text": "But travelling at night removes the landmarks you can see by day. So the stars became the main guide.",
+   "amb": "fire",
+   "highlight": [
+    "landmarks",
+    "stars",
+    "guide"
+   ],
+   "shots": [
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette",
+    "Sahara sand dunes shaped by the wind with long ripples, low sun"
+   ]
+  },
+  {
+   "text": "A note on sources. Much of this knowledge was passed down orally, not written. We rely on traveller accounts, Arabic star texts, and modern studies with Tuareg and other Saharan guides.",
+   "amb": "wind",
+   "highlight": [
+    "orally",
+    "Arabic",
+    "Tuareg"
+   ],
+   "shots": [
+    "historian writing notes at a desk with old books and maps, lamplight",
+    "modern researcher with GPS device interviewing a Tuareg elder in the desert, present day"
+   ]
+  },
+  {
+   "text": "The most important star in the northern sky is the Pole Star, Polaris. It sits almost exactly above the North Pole, so it stays fixed while other stars wheel around it. Face it, and you face north.",
+   "amb": "fire",
+   "highlight": [
+    "Pole Star",
+    "fixed",
+    "north"
+   ],
+   "shots": [
+    "night sky over the desert with the Pole Star low above the horizon and a guide pointing at it",
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette"
+   ],
+   "overlay": "ACT TWO • THE SKY MAP"
+  },
+  {
+   "text": "In the Sahara, south of the Mediterranean, Polaris sits lower in the sky the further south you go. A skilled guide could judge roughly how far north or south he was by its height.",
+   "amb": "wind",
+   "highlight": [
+    "lower",
+    "further",
+    "height"
+   ],
+   "shots": [
+    "night sky over the desert with the Pole Star low above the horizon and a guide pointing at it",
+    "Tuareg guide in an indigo veil sitting by a fire at night looking up at the stars"
+   ]
+  },
+  {
+   "text": "There is a complication. Stars rise about four minutes earlier each night, so the sky shifts through the year. A guide had to know which stars to use in which season, a calendar written in light.",
+   "amb": "wind",
+   "highlight": [
+    "four minutes",
+    "season",
+    "calendar"
+   ],
+   "shots": [
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette",
+    "Tuareg guide in an indigo veil sitting by a fire at night looking up at the stars"
+   ]
+  },
+  {
+   "text": "Other stars rise and set at known points on the horizon. A guide would choose a star rising in the direction he wanted to travel, follow it, and then switch to the next star rising in the same place as the night went on.",
+   "amb": "fire",
+   "highlight": [
+    "rise",
+    "follow",
+    "switch"
+   ],
+   "shots": [
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette",
+    "camel caravan crossing Sahara dunes at night under stars, quiet"
+   ]
+  },
+  {
+   "text": "This method, following a sequence of rising and setting stars, is sometimes called a star compass. It was used by navigators around the world, from the Sahara to the Pacific.",
+   "amb": "wind",
+   "highlight": [
+    "sequence",
+    "star compass",
+    "Pacific"
+   ],
+   "shots": [
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette",
+    "medieval brass astrolabe on a table with Arabic inscriptions, candlelight"
+   ]
+  },
+  {
+   "text": "In the southern Sahara, guides also watched southern stars, like Canopus, the second brightest star in the night sky, which rises low in the south and was famous among Arab travellers as Suhail.",
+   "amb": "fire",
+   "highlight": [
+    "Canopus",
+    "Suhail",
+    "south"
+   ],
+   "shots": [
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette",
+    "camel caravan crossing Sahara dunes at night under stars, quiet"
+   ]
+  },
+  {
+   "text": "Saharan peoples had their own names for stars and constellations, often linked to camels, journeys and seasons. The Tuareg, for example, have names for groups of stars that guide travellers.",
+   "amb": "fire",
+   "highlight": [
+    "names",
+    "camels",
+    "Tuareg"
+   ],
+   "shots": [
+    "Tuareg men in indigo robes riding camels across the Sahara at dawn",
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette"
+   ]
+  },
+  {
+   "text": "Arab and Islamic astronomers also produced detailed star catalogues. Many star names used today, such as Aldebaran, Altair and Betelgeuse, come from Arabic.",
+   "amb": "wind",
+   "highlight": [
+    "catalogues",
+    "Aldebaran",
+    "Arabic"
+   ],
+   "shots": [
+    "medieval Arabic manuscript of star names and constellations, candlelight",
+    "medieval brass astrolabe on a table with Arabic inscriptions, candlelight"
+   ]
+  },
+  {
+   "text": "In libraries like those of Timbuktu, manuscripts on astronomy were copied and studied. Knowledge of the sky was both practical and scholarly.",
+   "amb": "fire",
+   "highlight": [
+    "Timbuktu",
+    "astronomy",
+    "scholarly"
+   ],
+   "shots": [
+    "Timbuktu manuscript library with ancient manuscripts on shelves",
+    "medieval Arabic manuscript of star names and constellations, candlelight"
+   ]
+  },
+  {
+   "text": "But the stars were only half the system. By day, and when clouds or sandstorms hid the sky, guides read the land itself.",
+   "amb": "wind",
+   "highlight": [
+    "half",
+    "day",
+    "land"
+   ],
+   "shots": [
+    "sunrise over the Sahara with long shadows of camels across the sand",
+    "Sahara sand dunes shaped by the wind with long ripples, low sun"
+   ],
+   "overlay": "ACT THREE • READING THE LAND"
+  },
+  {
+   "text": "Guides also used fixed landmarks wherever they existed: a distinctive rock, a mountain on the horizon, an old well, or small piles of stones left by earlier travellers to mark the route.",
+   "amb": "wind",
+   "highlight": [
+    "landmarks",
+    "rock",
+    "stones"
+   ],
+   "shots": [
+    "small cairn of stones marking a desert route in the Sahara, distant mountains",
+    "Sahara sand dunes shaped by the wind with long ripples, low sun"
+   ]
+  },
+  {
+   "text": "Dunes are shaped by prevailing winds. Their slopes and ripples point in consistent directions over large areas. An experienced guide could use them like a compass.",
+   "amb": "fire",
+   "highlight": [
+    "prevailing",
+    "ripples",
+    "compass"
+   ],
+   "shots": [
+    "Sahara sand dunes shaped by the wind with long ripples, low sun",
+    "wind blowing sand across ripples on a dune, close up"
+   ]
+  },
+  {
+   "text": "Sand colour, texture and the type of stones underfoot changed between regions. Guides were said to taste or smell sand to know where they were. Some accounts may be exaggerated, but the idea of reading the ground closely is real.",
+   "amb": "wind",
+   "highlight": [
+    "colour",
+    "taste",
+    "ground"
+   ],
+   "shots": [
+    "hand letting sand run through fingers, close up, Sahara light",
+    "small cairn of stones marking a desert route in the Sahara, distant mountains"
+   ]
+  },
+  {
+   "text": "Plants and animal tracks gave clues too. Certain shrubs grow only near underground water. Birds flying at dusk may head toward water.",
+   "amb": "fire",
+   "highlight": [
+    "shrubs",
+    "water",
+    "birds"
+   ],
+   "shots": [
+    "sparse desert shrub and acacia tree in the Sahara, harsh sun",
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette"
+   ]
+  },
+  {
+   "text": "And the sun itself, rising in the east and setting in the west, gave direction by day. Shadows at noon point north in the northern Sahara.",
+   "amb": "wind",
+   "highlight": [
+    "sun",
+    "shadows",
+    "noon"
+   ],
+   "shots": [
+    "sunrise over the Sahara with long shadows of camels across the sand",
+    "Sahara sand dunes shaped by the wind with long ripples, low sun"
+   ]
+  },
+  {
+   "text": "Modern researchers who have travelled with Saharan guides describe extraordinary accuracy. Guides can find small wells and camps across featureless terrain after days of travel.",
+   "amb": "fire",
+   "highlight": [
+    "researchers",
+    "accuracy",
+    "wells"
+   ],
+   "shots": [
+    "modern researcher with GPS device interviewing a Tuareg elder in the desert, present day",
+    "Tuareg guide in an indigo veil sitting by a fire at night looking up at the stars"
+   ],
+   "overlay": "ACT FOUR • KNOWLEDGE VERSUS INSTINCT"
+  },
+  {
+   "text": "Mistakes still happened. Even great guides could be confused by a sandstorm that erased tracks and reshaped small dunes overnight. Then they waited, rather than guess, until the sky cleared.",
+   "amb": "fire",
+   "highlight": [
+    "mistakes",
+    "erased",
+    "waited"
+   ],
+   "shots": [
+    "Sahara sand dunes shaped by the wind with long ripples, low sun",
+    "caravan camp in the Sahara at dusk, traders around a small fire, camels resting"
+   ]
+  },
+  {
+   "text": "Is it instinct? No. It is knowledge, built over a lifetime and passed down through generations. A guide began learning as a child, travelling with elders, memorising routes, stars, wells and landmarks.",
+   "amb": "wind",
+   "highlight": [
+    "instinct",
+    "knowledge",
+    "child"
+   ],
+   "shots": [
+    "Tuareg guide in an indigo veil sitting by a fire at night looking up at the stars",
+    "Tuareg men in indigo robes riding camels across the Sahara at dawn"
+   ]
+  },
+  {
+   "text": "Today, many travellers use GPS. Yet some guides warn that GPS can fail, batteries can die, and devices cannot tell you which well is dry this season. Human knowledge still matters.",
+   "amb": "fire",
+   "highlight": [
+    "GPS",
+    "fail",
+    "dry"
+   ],
+   "shots": [
+    "modern handheld GPS device on sand, desert background, present day",
+    "Tuareg guide in an indigo veil sitting by a fire at night looking up at the stars"
+   ]
+  },
+  {
+   "text": "And there is a loss. As fewer young people take up caravan life, this knowledge is disappearing. Some researchers are working with elders to record it before it is gone.",
+   "amb": "wind",
+   "highlight": [
+    "fewer",
+    "disappearing",
+    "record"
+   ],
+   "shots": [
+    "modern researcher with GPS device interviewing a Tuareg elder in the desert, present day",
+    "Tuareg men in indigo robes riding camels across the Sahara at dawn"
+   ]
+  },
+  {
+   "text": "The Sahara's night sky remains one of the darkest and clearest on earth, far from city lights. Standing under it, you can still see exactly what the old guides saw.",
+   "amb": "wind",
+   "highlight": [
+    "darkest",
+    "clearest",
+    "saw"
+   ],
+   "shots": [
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette",
+    "Tuareg men in indigo robes riding camels across the Sahara at dawn"
+   ]
+  },
+  {
+   "text": "Next episode, a legend. Around 525 BCE, an entire Persian army is said to have marched into the Egyptian desert and vanished in a sandstorm. Did it happen?",
+   "amb": "wind",
+   "highlight": [
+    "525",
+    "Persian",
+    "vanished"
+   ],
+   "shots": [
+    "Sahara sand dunes shaped by the wind with long ripples, low sun",
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette"
+   ],
+   "overlay": "NEXT • THE LOST ARMY"
+  },
+  {
+   "text": "For now, one question. If your GPS died in the middle of the desert tonight, would you know which way to walk?",
+   "amb": "fire",
+   "highlight": [
+    "GPS",
+    "desert",
+    "walk"
+   ],
+   "shots": [
+    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette",
+    "modern handheld GPS device on sand, desert background, present day"
+   ]
+  }
+ ]
+}

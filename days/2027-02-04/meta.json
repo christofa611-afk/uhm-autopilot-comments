@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-02-04 21:00",
+  "slot_utc": "2027-02-04T19:00:00Z",
+  "format": "episode",
+  "title": "Ibn Battuta's Sahara Crossing: The Caravan That Trusted a Half-Blind Guide | S04 EP01",
+  "caption": "In 1352 Ibn Battuta crossed the Sahara on the salt road to the Sahel. A guide who was blind in one eye led the caravan, a lone messenger rode ahead to arrange water, and one wrong choice could mean death for hundreds.\n\nAgainst the Odds • Season 4, Episode 1: The Salt Caravan's Wrong Turn.\nDocumented: Ibn Battuta's travel account (Rihla).\n\nIf your life depended on a stranger who could barely see, would you trust him, or yourself?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Sahara",
+   "#Survival",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "Ibn Battuta's guide came from the Massufa, desert specialists of the salt road. Episode 2: navigating by the stars."
+ },
+ "R1": {
+  "slot_sast": "2027-02-04 14:30",
+  "slot_utc": "2027-02-04T12:30:00Z",
+  "format": "reel",
+  "title": "The Half-Blind Guide Who Led Ibn Battuta Across the Sahara in 1352 | S04 EP01",
+  "caption": "Desert knowledge that was never written down.\nDocumented: Ibn Battuta's Rihla.\n\nWould you trust him?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#Sahara",
+   "#IbnBattuta",
+   "#Survival"
+  ],
+  "pinned_comment": "Guides read dunes, sand colour, plants and stars. Full story: S04 EP01."
+ },
+ "R2": {
+  "slot_sast": "2027-02-04 18:30",
+  "slot_utc": "2027-02-04T16:30:00Z",
+  "format": "reel",
+  "title": "The Takshif: The Lone Rider Whose Journey Decided a Sahara Caravan's Fate | S04 EP01",
+  "caption": "The messenger who rode ahead to bring water.\nDocumented: Ibn Battuta's Rihla.\n\nWould you volunteer for that ride?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#Sahara",
+   "#IbnBattuta",
+   "#Survival"
+  ],
+  "pinned_comment": "Ibn Battuta records that some messengers never arrived. Full story: S04 EP01."
+ },
+ "R3": {
+  "slot_sast": "2027-02-05 01:30",
+  "slot_utc": "2027-02-04T23:30:00Z",
+  "format": "reel",
+  "title": "Taghaza Salt: Why Sahara Salt Was Worth Nearly Its Weight in Gold | S04 EP01",
+  "caption": "The salt road between Taghaza and Timbuktu.\nDocumented: medieval Arabic accounts.\n\nWhat would you cross a desert for?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Sahara",
+   "#Timbuktu"
+  ],
+  "pinned_comment": "At Taghaza even houses were built from salt. Full story: S04 EP01."
+ }
+}
