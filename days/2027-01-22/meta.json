@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-01-22 21:00",
+  "slot_utc": "2027-01-22T19:00:00Z",
+  "format": "episode",
+  "title": "Dum Diversas and Romanus Pontifex: The Papal Bulls That Licensed Conquest | S03 EP02",
+  "caption": "In 1452 and 1455, papal bulls gave Portugal religious permission to conquer non-Christian lands and a monopoly over the African coast. Scholars link them to the Doctrine of Discovery, which the Vatican formally repudiated in 2023.\n\nThe Contract • Season 3, Episode 2: The Papal Bulls.\nDocumented: the texts of Dum Diversas (1452), Romanus Pontifex (1455), Inter Caetera (1456); the Vatican's 2023 statement.\n\nWhen religion is used to license profit, who is really speaking, the faith or the money?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#AtlanticHistory",
+   "#DoctrineOfDiscovery",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "The texts of these bulls survive and can be read in translation. Episode 3: Elmina, 1482."
+ },
+ "R1": {
+  "slot_sast": "2027-01-22 14:30",
+  "slot_utc": "2027-01-22T12:30:00Z",
+  "format": "reel",
+  "title": "Dum Diversas, 1452: The Papal Document That Permitted Perpetual Servitude | S03 EP02",
+  "caption": "Pope Nicholas V's bull to Afonso V of Portugal.\nDocumented: the surviving text.\n\nCan a document change the course of history?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#AtlanticHistory",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "Dum Diversas was issued in June 1452. Full story: S03 EP02."
+ },
+ "R2": {
+  "slot_sast": "2027-01-22 18:30",
+  "slot_utc": "2027-01-22T16:30:00Z",
+  "format": "reel",
+  "title": "The Doctrine of Discovery: From 1450s Papal Bulls to an 1823 US Court | S03 EP02",
+  "caption": "How a medieval idea reached modern law, and the Vatican's 2023 repudiation.\nDocumented: Johnson v. McIntosh (1823); Vatican statement (2023).\n\nHow long can an old idea shape new laws?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#DoctrineOfDiscovery",
+   "#AtlanticHistory",
+   "#WhatReallyHappened"
+  ],
+  "pinned_comment": "The Vatican said the documents had been manipulated for political purposes. Full story: S03 EP02."
+ },
+ "R3": {
+  "slot_sast": "2027-01-23 01:30",
+  "slot_utc": "2027-01-22T23:30:00Z",
+  "format": "reel",
+  "title": "Romanus Pontifex, 1455: How a Pope Gave Portugal the Coast of Africa | S03 EP02",
+  "caption": "The papal monopoly that shaped the Atlantic world.\nDocumented: the surviving text.\n\nWho gave anyone the right to give away a continent?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#AtlanticHistory",
+   "#Portugal"
+  ],
+  "pinned_comment": "The 1494 Treaty of Tordesillas later divided new lands between Spain and Portugal. Full story: S03 EP02."
+ }
+}

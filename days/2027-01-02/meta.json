@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-01-02 21:00",
+  "slot_utc": "2027-01-02T19:00:00Z",
+  "format": "episode",
+  "title": "The Catalan Atlas: How Mansa Musa's Gold Put Mali on Europe's Map | S01 EP10",
+  "caption": "In 1375, a mapmaker in Majorca painted Mansa Musa of Mali holding a golden orb and called him the richest king in the land. The map told Europe where the gold came from, and Portugal soon sent ships to find it.\n\nThe Gold and the Horizon • Season 1, Episode 10: The Map That Told Europe.\nDocumented: the Catalan Atlas (1375), Bibliothèque nationale de France; Portuguese voyages from the 1420s. Debated: the exact share of Europe's gold that came from West Africa.\n\nIf a single picture could send ships across an ocean, how much power do maps have?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#MansaMusa",
+   "#MaliEmpire",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "You can see the Catalan Atlas online through the National Library of France (Gallica). Episode 11: Portuguese ships reach a West African river mouth."
+ },
+ "R1": {
+  "slot_sast": "2027-01-02 14:30",
+  "slot_utc": "2027-01-02T12:30:00Z",
+  "format": "reel",
+  "title": "Mansa Musa on the Catalan Atlas: Europe's 1375 Map of the King of Gold | S01 EP10",
+  "caption": "The 1375 Catalan Atlas and its famous image of Mansa Musa.\nDocumented: the atlas itself, held in the National Library of France.\n\nDid a painting help start the age of exploration?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#MansaMusa",
+   "#MaliEmpire"
+  ],
+  "pinned_comment": "The caption on the atlas calls him \"Musse Melly\", lord of the Black people of Guinea. Full story: S01 EP10."
+ },
+ "R2": {
+  "slot_sast": "2027-01-02 18:30",
+  "slot_utc": "2027-01-02T16:30:00Z",
+  "format": "reel",
+  "title": "Florins and Ducats: Was Medieval Europe's Gold Really from West Africa? | S01 EP10",
+  "caption": "How West African gold reached Italian mints across the Sahara.\nDocumented: trans-Saharan gold trade. Debated: its exact share of Europe's supply.\n\nWhat would you risk to cut out the middleman?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#MaliEmpire",
+   "#EconomicHistory"
+  ],
+  "pinned_comment": "The search for a sea route to West Africa's gold was one aim of the early Portuguese voyages. Full story: S01 EP10."
+ },
+ "R3": {
+  "slot_sast": "2027-01-03 01:30",
+  "slot_utc": "2027-01-02T23:30:00Z",
+  "format": "reel",
+  "title": "Abraham Cresques: The Mapmaker Who Drew Mali Without Ever Seeing It | S01 EP10",
+  "caption": "How the Catalan Atlas was built from sailors' and merchants' reports in fourteenth-century Majorca.\nDocumented: the Catalan Atlas (1375). Attribution to Cresques is the usual scholarly view.\n\nCould you map a place you have never seen?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#HistoricalMystery",
+   "#MansaMusa"
+  ],
+  "pinned_comment": "Majorca was a crossroads of Christian, Jewish and Muslim traders, which made it a hub for mapmaking. Full story: S01 EP10."
+ }
+}

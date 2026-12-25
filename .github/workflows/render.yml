@@ -1,7 +1,7 @@
 name: Render and schedule next day
 on:
   schedule:
-    - cron: "23 */6 * * *"
+    - cron: "23 */2 * * *"
   workflow_dispatch: {}
   push:
     branches: [main]

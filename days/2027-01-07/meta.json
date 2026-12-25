@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-01-07 21:00",
+  "slot_utc": "2027-01-07T19:00:00Z",
+  "format": "episode",
+  "title": "Great Zimbabwe: Who Really Built Africa's Stone City Without Mortar? | S02 EP01",
+  "caption": "Nearly a million granite blocks, walls over ten metres high, and no mortar. Great Zimbabwe was built by the ancestors of the Shona people, yet colonial writers credited the Queen of Sheba, Phoenicians, anyone but Africans.\n\nThe Stone City • Season 2, Episode 1: The City Without Mortar.\nDocumented: excavations by Randall-MacIver (1905) and Caton-Thompson (1929); radiocarbon dating; UNESCO World Heritage listing. Debated: the city's peak population.\n\nWhy is it so hard for some people to accept who built something great?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#HistoricalMystery",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "Season 2 runs 14 episodes. Episode 2 goes south to Mapungubwe, the earlier gold kingdom on the Limpopo, and its famous golden rhino."
+ },
+ "R1": {
+  "slot_sast": "2027-01-07 14:30",
+  "slot_utc": "2027-01-07T12:30:00Z",
+  "format": "reel",
+  "title": "Great Zimbabwe: A Million Granite Blocks and Not a Drop of Mortar | S02 EP01",
+  "caption": "How the builders of Great Zimbabwe raised walls over ten metres high without mortar.\nDocumented: archaeology of the Great Enclosure and Hill Complex.\n\nHow did they keep it standing for eight hundred years?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#AncientEngineering"
+  ],
+  "pinned_comment": "The Great Enclosure's outer wall is often estimated at around 15,000 tonnes of stone. Full story: S02 EP01."
+ },
+ "R2": {
+  "slot_sast": "2027-01-07 18:30",
+  "slot_utc": "2027-01-07T16:30:00Z",
+  "format": "reel",
+  "title": "Karl Mauch and the Queen of Sheba Myth About Great Zimbabwe | S02 EP01",
+  "caption": "How a nineteenth-century explorer started a myth about Great Zimbabwe.\nDocumented: Mauch's 1871 visit; excavations of 1905 and 1929 disproved the claims.\n\nWhy do myths outlive the evidence?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#MythBusting"
+  ],
+  "pinned_comment": "Gertrude Caton-Thompson concluded in 1929 that every piece of evidence pointed to African builders. Full story: S02 EP01."
+ },
+ "R3": {
+  "slot_sast": "2027-01-08 01:30",
+  "slot_utc": "2027-01-07T23:30:00Z",
+  "format": "reel",
+  "title": "Why Zimbabwe Named Itself After a Ruin and Put a Stone Bird on Its Flag | S02 EP01",
+  "caption": "Great Zimbabwe as a national symbol after independence in 1980.\nDocumented: the national flag and name.\n\nWhat would you name a nation after?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#Heritage"
+  ],
+  "pinned_comment": "Several of the soapstone birds were taken abroad and later returned to Zimbabwe. Their story is in Episode 5."
+ }
+}

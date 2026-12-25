@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-01-05 21:00",
+  "slot_utc": "2027-01-05T19:00:00Z",
+  "format": "episode",
+  "title": "Askia Muhammad and the Timbuktu Chronicles: Who Wrote Sonni Ali's Story? | S01 EP13",
+  "caption": "After Sonni Ali died, his general became Askia Muhammad, honoured the scholars of Timbuktu, and the scholars wrote the history. This is how a ruler's reputation was made, and remade.\n\nThe Gold and the Horizon • Season 1, Episode 13: The Chronicles Strike Back.\nDocumented: Tarikh al-Sudan (c. 1655), Tarikh al-Fattash and later revisions to it, Askia Muhammad's pilgrimage (1496), the 2012 rescue of the Timbuktu manuscripts. Debated: how fair the chronicles are to Sonni Ali.\n\nThe books of the scholars, or the songs of the griots: which would you trust more?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Timbuktu",
+   "#SonghaiEmpire",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "The Tomb of Askia in Gao is a UNESCO World Heritage Site. Next: the Season 1 finale, What Really Ended Mali?"
+ },
+ "R1": {
+  "slot_sast": "2027-01-05 14:30",
+  "slot_utc": "2027-01-05T12:30:00Z",
+  "format": "reel",
+  "title": "Askia Muhammad's 1493 Coup: Faith or Politics in the Songhai Empire? | S01 EP13",
+  "caption": "How Askia Muhammad took the Songhai throne and framed it as a religious duty.\nDocumented: Tarikh al-Sudan.\n\nFaith, or politics?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#SonghaiEmpire",
+   "#HistoricalMystery"
+  ],
+  "pinned_comment": "Askia Muhammad ruled for more than thirty years. Full story: S01 EP13."
+ },
+ "R2": {
+  "slot_sast": "2027-01-05 18:30",
+  "slot_utc": "2027-01-05T16:30:00Z",
+  "format": "reel",
+  "title": "The 2012 Rescue of the Timbuktu Manuscripts by Donkey Cart and Boat | S01 EP13",
+  "caption": "How Timbuktu's librarians and families saved centuries-old manuscripts.\nDocumented: widely reported rescue, 2012-13.\n\nWhat would you risk to save a library?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Timbuktu",
+   "#Heritage"
+  ],
+  "pinned_comment": "Many of the manuscripts are now being conserved and digitised. Full story: S01 EP13."
+ },
+ "R3": {
+  "slot_sast": "2027-01-06 01:30",
+  "slot_utc": "2027-01-05T23:30:00Z",
+  "format": "reel",
+  "title": "The Tarikh al-Fattash: The Timbuktu Chronicle That Was Secretly Rewritten | S01 EP13",
+  "caption": "How historians discovered nineteenth-century additions to a famous West African chronicle.\nDocumented: manuscript comparison by modern scholars.\n\nHow would you know if your history had been edited?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Timbuktu",
+   "#HistoricalMystery"
+  ],
+  "pinned_comment": "Researchers found the inserted passages by comparing different manuscript copies. Full story: S01 EP13."
+ }
+}

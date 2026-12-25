@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-01-21 21:00",
+  "slot_utc": "2027-01-21T19:00:00Z",
+  "format": "episode",
+  "title": "Lagos, 1444: The Day a Portuguese Chronicler Wept, Then Justified It | S03 EP01",
+  "caption": "In August 1444, ships arrived at Lagos in Portugal with more than two hundred people taken from the West African coast. The royal chronicler Zurara wrote that he wept, and then argued it was justified. Historians see it as an early turning point in the Atlantic slave trade.\n\nThe Contract • Season 3, Episode 1: Lagos, 1444.\nDocumented: Zurara's Chronicle of Guinea (c.1453). Told through documents and decisions, with respect for those whose names were never recorded.\n\nWhat does it tell us when someone sees a wrong, weeps, and still calls it justified?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#AtlanticHistory",
+   "#HistoricalMystery",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "This season tells how the Atlantic slave trade began, through its treaties, money and resistance. Episode 2: the papal bulls of 1452 and 1455."
+ },
+ "R1": {
+  "slot_sast": "2027-01-21 14:30",
+  "slot_utc": "2027-01-21T12:30:00Z",
+  "format": "reel",
+  "title": "Zurara's Chronicle: The Portuguese Writer Who Wept in Lagos in 1444 | S03 EP01",
+  "caption": "A royal chronicler's account of an early turning point in the Atlantic slave trade.\nDocumented: Zurara's Chronicle of Guinea.\n\nHow do great wrongs begin?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#AtlanticHistory",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "None of the people brought to Lagos in 1444 are named in the record. Full story: S03 EP01."
+ },
+ "R2": {
+  "slot_sast": "2027-01-21 18:30",
+  "slot_utc": "2027-01-21T16:30:00Z",
+  "format": "reel",
+  "title": "Henry the Navigator: Hero of Exploration and Early Organiser of the Trade | S03 EP01",
+  "caption": "A fuller picture of Prince Henry of Portugal.\nDocumented: Zurara's chronicle and royal records.\n\nHow should we remember complicated heroes?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Portugal",
+   "#WhatReallyHappened"
+  ],
+  "pinned_comment": "Prince Henry took a royal fifth of the 1444 expedition's returns. Full story: S03 EP01."
+ },
+ "R3": {
+  "slot_sast": "2027-01-22 01:30",
+  "slot_utc": "2027-01-21T23:30:00Z",
+  "format": "reel",
+  "title": "Why Portuguese Ships Sailed Down the African Coast in the 1400s | S03 EP01",
+  "caption": "Gold, Cape Bojador and the turn of the 1440s.\nDocumented: Portuguese chronicles.\n\nWhen does exploring become taking?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#AgeOfExploration",
+   "#AtlanticHistory"
+  ],
+  "pinned_comment": "Gil Eanes sailed past Cape Bojador in 1434. Full story: S03 EP01."
+ }
+}

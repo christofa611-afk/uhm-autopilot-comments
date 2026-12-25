@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-01-10 21:00",
+  "slot_utc": "2027-01-10T19:00:00Z",
+  "format": "episode",
+  "title": "Great Zimbabwe's Conical Tower: The Solid Stone Mystery With No Door | S02 EP04",
+  "caption": "At the end of a narrow passage inside the Great Enclosure stands a nine-metre tower of solid stone. Treasure hunters dug beneath it and found nothing. So what was it for?\n\nThe Stone City • Season 2, Episode 4: The Tower With No Door.\nDocumented: the tower's structure and the damage done by 1890s digging. Theories (all debated): symbolic granary, symbol of power and fertility, initiation site, royal monument.\n\nIf you could ask the builders one thing about the tower, what would you ask?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#HistoricalMystery",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "A smaller, ruined tower stands beside the great one. Episode 5: the soapstone birds of Great Zimbabwe and their long road home."
+ },
+ "R1": {
+  "slot_sast": "2027-01-10 14:30",
+  "slot_utc": "2027-01-10T12:30:00Z",
+  "format": "reel",
+  "title": "Great Zimbabwe's Conical Tower: No Door, No Stairs, Nothing Inside | S02 EP04",
+  "caption": "The solid stone tower in the Great Enclosure and the theories about it.\nDocumented: its structure. Debated: its purpose.\n\nWhat do you think it was for?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#HistoricalMystery"
+  ],
+  "pinned_comment": "The theories range from a symbolic granary to a royal monument; none is proven. Full story: S02 EP04."
+ },
+ "R2": {
+  "slot_sast": "2027-01-10 18:30",
+  "slot_utc": "2027-01-10T16:30:00Z",
+  "format": "reel",
+  "title": "The Narrow Passage of Great Zimbabwe: Ancient Architecture as Theatre | S02 EP04",
+  "caption": "How the Great Enclosure's parallel passage controls what visitors see.\nDocumented: the site's layout.\n\nHave you ever felt a building change your mood?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#AncientEngineering"
+  ],
+  "pinned_comment": "The parallel passage runs more than 50 metres between the outer and inner walls. Full story: S02 EP04."
+ },
+ "R3": {
+  "slot_sast": "2027-01-11 01:30",
+  "slot_utc": "2027-01-10T23:30:00Z",
+  "format": "reel",
+  "title": "How 1890s Treasure Hunters Destroyed Great Zimbabwe's Evidence | S02 EP04",
+  "caption": "The colonial-era digging that erased key archaeological layers.\nDocumented: early excavation history.\n\nWhat history might still be lost to careless digging?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#Archaeology"
+  ],
+  "pinned_comment": "Professional excavation only began in 1905, after much damage was done. Full story: S02 EP04."
+ }
+}

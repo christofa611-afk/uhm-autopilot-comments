@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-01-13 21:00",
+  "slot_utc": "2027-01-13T19:00:00Z",
+  "format": "episode",
+  "title": "Chinese Porcelain at Great Zimbabwe: How Did It Get There? | S02 EP07",
+  "caption": "Pieces of Chinese porcelain, Persian pottery, Middle Eastern glass and a Kilwa coin were all found at Great Zimbabwe. They reveal a trading world that linked southern Africa to Asia centuries before European ships arrived.\n\nThe Stone City • Season 2, Episode 7: The Chinese Porcelain Puzzle.\nDocumented: excavated imports at Great Zimbabwe; Zheng He's voyages (1405-1433); the giraffe at the Ming court (1414). Debated: why the Ming voyages ended.\n\nWhat objects in your home came from the other side of the world?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#IndianOceanTrade",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "The Kilwa coin found at Great Zimbabwe was minted for Sultan al-Hasan ibn Sulaiman. Episode 8: why Great Zimbabwe was abandoned."
+ },
+ "R1": {
+  "slot_sast": "2027-01-13 14:30",
+  "slot_utc": "2027-01-13T12:30:00Z",
+  "format": "reel",
+  "title": "Chinese Porcelain Found at Great Zimbabwe, 10,000 km From China | S02 EP07",
+  "caption": "How Chinese bowls reached southern Africa in the fourteenth century.\nDocumented: excavated porcelain at Great Zimbabwe.\n\nHow many hands did that bowl pass through?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#IndianOceanTrade"
+  ],
+  "pinned_comment": "Most of the imported finds came from elite areas of the site. Full story: S02 EP07."
+ },
+ "R2": {
+  "slot_sast": "2027-01-13 18:30",
+  "slot_utc": "2027-01-13T16:30:00Z",
+  "format": "reel",
+  "title": "The African Giraffe That Reached the Ming Emperor's Court in 1414 | S02 EP07",
+  "caption": "Zheng He's voyages and the giraffe that amazed China.\nDocumented: Ming records and court paintings.\n\nWhat if the voyages had continued?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#ZhengHe",
+   "#IndianOceanTrade"
+  ],
+  "pinned_comment": "Zheng He's fleets reached Malindi and Mogadishu in the early 1400s. Full story: S02 EP07."
+ },
+ "R3": {
+  "slot_sast": "2027-01-14 01:30",
+  "slot_utc": "2027-01-13T23:30:00Z",
+  "format": "reel",
+  "title": "A Kilwa Coin Found Inside Great Zimbabwe: Gold, Trade and the Coast | S02 EP07",
+  "caption": "The Swahili copper coin excavated at Great Zimbabwe.\nDocumented: the coin's identification.\n\nWhat does one small coin tell you about a whole economy?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#Kilwa"
+  ],
+  "pinned_comment": "Kilwa minted copper coins bearing its sultans' names in Arabic. Full story: S02 EP07."
+ }
+}

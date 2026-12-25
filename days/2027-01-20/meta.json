@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-01-20 21:00",
+  "slot_utc": "2027-01-20T19:00:00Z",
+  "format": "episode",
+  "title": "Who Built Great Zimbabwe? The Colonial Lie That Lasted a Century | S02 EP14",
+  "caption": "From Karl Mauch's 1871 'cedar beam' to Rhodesia's censored guidebooks, colonisers insisted Great Zimbabwe was built by foreigners. The evidence always said otherwise: it was built by ancestors of the Shona, and in 1980 it gave the nation its name.\n\nThe Stone City • Season 2, Episode 14 (Finale): Who Built Great Zimbabwe?\nDocumented: Randall-MacIver (1905) and Caton-Thompson (1929) excavations; political pressure under Rhodesian rule.\n\nIf evidence can be hidden for a century, what other history is still waiting to be returned?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#MythBusting",
+   "#HistoryDocumentary"
+  ],
+  "pinned_comment": "Zimbabwe means houses of stone in Shona. Season 3, The Contract, starts tomorrow: how the Atlantic slave trade began, told through treaties, money and resistance."
+ },
+ "R1": {
+  "slot_sast": "2027-01-20 14:30",
+  "slot_utc": "2027-01-20T12:30:00Z",
+  "format": "reel",
+  "title": "Karl Mauch's Cedar Beam: The Guess That Created the Great Zimbabwe Myth | S02 EP14",
+  "caption": "How one false guess in 1871 fed a colonial myth.\nDocumented: Mauch's own account.\n\nHow many myths start with one bad guess?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#MythBusting"
+  ],
+  "pinned_comment": "The beam was local wood, not cedar from Lebanon. Full story: S02 EP14."
+ },
+ "R2": {
+  "slot_sast": "2027-01-20 18:30",
+  "slot_utc": "2027-01-20T16:30:00Z",
+  "format": "reel",
+  "title": "How Rhodesia Pressured Archaeologists to Hide Who Built Great Zimbabwe | S02 EP14",
+  "caption": "Censorship of archaeology under white-minority rule.\nDocumented: accounts by archaeologists of the period.\n\nCan a government really hide history?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#WhatReallyHappened"
+  ],
+  "pinned_comment": "In 1980 the country took the name Zimbabwe from the ruins. Full story: S02 EP14."
+ },
+ "R3": {
+  "slot_sast": "2027-01-21 01:30",
+  "slot_utc": "2027-01-20T23:30:00Z",
+  "format": "reel",
+  "title": "The 1902 Dig That Threw Away Great Zimbabwe's Best Evidence | S02 EP14",
+  "caption": "Richard Hall's destructive excavation.\nDocumented: archaeological history of the site.\n\nWhat did we lose forever in those layers?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#GreatZimbabwe",
+   "#Archaeology"
+  ],
+  "pinned_comment": "Later excavations still proved the builders were African. Full story: S02 EP14."
+ }
+}
