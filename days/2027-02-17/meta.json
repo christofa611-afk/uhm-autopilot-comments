@@ -1,0 +1,59 @@
+{
+ "EP": {
+  "slot_sast": "2027-02-17 21:00",
+  "slot_utc": "2027-02-17T19:00:00Z",
+  "format": "episode",
+  "title": "What Survival Teaches: 14 African Journeys Through Desert, Ocean and River | S04 EP14",
+  "caption": "The Season 4 finale. From Sahara caravans and monsoon sailors to the São João survivors, Dias at the Cape and Songhai's river fleets: four lessons that repeat across every journey.\n\nAgainst the Odds • Season 4, Episode 14 (finale).\nNext: Season 5, the great kingdoms of Africa.\n\nWhich decision from this season would you have made differently?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Survival",
+   "#HistoryDocumentary",
+   "#HistoricalMystery"
+  ],
+  "pinned_comment": "Season 5 begins with Kush, the kingdom whose pharaohs ruled Egypt as the 25th Dynasty."
+ },
+ "R1": {
+  "slot_sast": "2027-02-17 14:30",
+  "slot_utc": "2027-02-17T12:30:00Z",
+  "format": "reel",
+  "title": "The Desert Guides and Ocean Pilots Who Kept African Travellers Alive | S04 EP14",
+  "caption": "Lesson one from Against the Odds: trust local knowledge.\nDocumented: travellers' accounts.\n\nWho would you trust with your life in the desert?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#Sahara",
+   "#Survival"
+  ],
+  "pinned_comment": "Ibn Battuta crossed the Sahara with a hired guide. Full story: S04 EP14."
+ },
+ "R2": {
+  "slot_sast": "2027-02-17 18:30",
+  "slot_utc": "2027-02-17T16:30:00Z",
+  "format": "reel",
+  "title": "Monsoon Sailors and River Fleets: Why Timing Beat Strength in African History | S04 EP14",
+  "caption": "Lesson two from Against the Odds: wait for the season that favours you.\nDocumented: trade and chronicle sources.\n\nAre you better at waiting, or acting?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#IndianOcean",
+   "#Survival"
+  ],
+  "pinned_comment": "Dhows sailed with the monsoon both ways. Full story: S04 EP14."
+ },
+ "R3": {
+  "slot_sast": "2027-02-18 01:30",
+  "slot_utc": "2027-02-17T23:30:00Z",
+  "format": "reel",
+  "title": "Kush, Aksum, Benin and Kilwa: The African Kingdoms Coming in Season 5 | S04 EP14",
+  "caption": "A first look at the next season of Untold History.\nDocumented: archaeology and written sources.\n\nWhich kingdom do you want us to explore first?\n\nVisuals are AI-generated historical reconstructions.",
+  "hashtags": [
+   "#UntoldHistory",
+   "#AfricanHistory",
+   "#AncientAfrica",
+   "#Kush"
+  ],
+  "pinned_comment": "Kush's pharaohs ruled Egypt as the 25th Dynasty. Season 5 starts next."
+ }
+}
