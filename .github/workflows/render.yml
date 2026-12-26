@@ -99,6 +99,16 @@ jobs:
             mkdir -p /opt/uhm/work/$K && cp art/out-$K/caps_$K/caps.ass /opt/uhm/work/$K/
           done
           python3 tools/publish.py ${{ needs.plan.outputs.day }}
+      - name: Keep videos if scheduling failed
+        if: failure()
+        run: |
+          D=${{ needs.plan.outputs.day }}
+          mkdir -p /tmp/m/$D && cp out/*.mp4 /tmp/m/$D/ && cd /tmp/m
+          git init -q && git checkout -q -b media
+          git config user.name "uhm-bot"; git config user.email "uhm-bot@users.noreply.github.com"
+          git add . && git commit -qm "Videos for $D (scheduling failed)"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" media:media-$D
+          echo "Videos kept at https://raw.githubusercontent.com/${{ github.repository }}/media-$D/$D/<K>.mp4"
       - name: Save record
         if: always()
         run: |
