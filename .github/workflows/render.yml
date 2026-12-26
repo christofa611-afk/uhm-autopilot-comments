@@ -18,6 +18,8 @@ jobs:
       day: ${{ steps.p.outputs.day }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - id: p
         run: python3 tools/plan.py
   render:
@@ -81,6 +83,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/download-artifact@v4
         with:
           path: art
@@ -96,6 +100,7 @@ jobs:
           done
           python3 tools/publish.py ${{ needs.plan.outputs.day }}
       - name: Save record
+        if: always()
         run: |
           git config user.name "uhm-bot"; git config user.email "uhm-bot@users.noreply.github.com"
           git add days comments.json

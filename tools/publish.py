@@ -25,13 +25,35 @@ print(g.stdout[-3000:], g.stderr[-2000:])
 if g.returncode != 0 or "FAIL" in g.stdout:
     sys.exit("Policy gate failed: nothing scheduled for " + DAY)
 
+if os.path.exists(f"{D}/posted.json") and not DAY.startswith("test-"):
+    done = json.load(open(f"{D}/posted.json"))
+    if all(k in done for k in json.load(open(f"{D}/meta.json"))):
+        print("Already scheduled by an earlier run:", DAY); sys.exit(0)
 meta = json.load(open(f"{D}/meta.json"))
 if DAY.startswith("test-"):
     json.dump({"test": "gate passed, nothing scheduled"}, open(f"{D}/posted.json", "w"))
     print("TEST RUN: gate passed; nothing scheduled"); sys.exit(0)
-posted = {}
+PART = f"{D}/posted.json.partial"
+posted = json.load(open(PART)) if os.path.exists(PART) else {}
+# Never schedule the same slot twice: reuse any scheduled post already at that time.
+try:
+    sched, after = [], None
+    for _ in range(10):
+        q = dict(fields="id,scheduled_publish_time", limit="100")
+        if after: q["after"] = after
+        r = call("GET", f"{PAGE}/scheduled_posts", **q)
+        sched += r.get("data", [])
+        after = r.get("paging", {}).get("cursors", {}).get("after") if r.get("paging", {}).get("next") else None
+        if not after: break
+except Exception as e:
+    sys.exit(f"cannot read scheduled posts (token problem?): {e}")
+taken = {int(x["scheduled_publish_time"]): x["id"] for x in sched if x.get("scheduled_publish_time")}
 for k, m in meta.items():
+    if k in posted: continue
     when = int(datetime.datetime.fromisoformat(m["slot_utc"].replace("Z", "+00:00")).timestamp())
+    if when in taken:
+        posted[k] = {"slot_utc": m["slot_utc"], "video_id": "", "post_id": taken[when]}
+        print("already scheduled at this slot, reusing", k, taken[when]); continue
     desc = m["caption"] + "\n\n" + " ".join(m["hashtags"])
     for attempt in range(3):
         r = subprocess.run(["curl", "-s", "-X", "POST", f"{B}{PAGE}/videos", "-F", f"source=@{O}/{k}.mp4",
@@ -53,9 +75,11 @@ for k, m in meta.items():
     except Exception as e: print("ai label failed", k, e)
     pid = f"{PAGE}_{info['post_id']}" if info.get("post_id") else vid
     posted[k] = {"slot_utc": m["slot_utc"], "video_id": vid, "post_id": pid}
+    json.dump(posted, open(PART, "w"), indent=1)
     print("scheduled", k, m["slot_utc"], pid)
 
 json.dump(posted, open(f"{D}/posted.json", "w"), indent=1)
+if os.path.exists(PART): os.remove(PART)
 plan = json.load(open("comments.json"))
 have = {p["post_id"] for p in plan}
 for k, v in posted.items():
