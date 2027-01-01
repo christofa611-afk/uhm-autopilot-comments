@@ -7,7 +7,8 @@ Safety rules:
 - Every change opens a GitHub issue, which emails the repo owner.
 usage: policywatch.py [--dry]   (--dry: report only, write nothing, open no issue)"""
 import json, os, re, sys, glob, hashlib, difflib, html, urllib.request, datetime
-DRY = "--dry" in sys.argv
+DRY = "--dry" in sys.argv or "--simulate" in sys.argv
+SIM = "--simulate" in sys.argv  # test: pretend one page gained a new rule
 PAGES = {
     "cdg-changes-log": "https://transparency.meta.com/features/approach-to-ranking/cdgs-changes-corrections/",
     "types-of-content-we-demote": "https://transparency.meta.com/features/approach-to-ranking/types-of-content-we-demote/",
@@ -90,6 +91,9 @@ for name, url in PAGES.items():
     if old.get("hash") == h:
         continue
     prev = open(snap).read() if os.path.exists(snap) else ""
+    if SIM and name == "engagement-bait":
+        prev, txt = txt, txt + "\nNew in this update: posts that ask people to \"drop a heart\" or say \"watch until the end for a surprise\" are treated as engagement bait and get reduced distribution."
+        old = {}
     if not prev:
         report.append(f"- {name}: first snapshot saved")
     else:

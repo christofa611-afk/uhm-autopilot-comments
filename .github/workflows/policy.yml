@@ -8,6 +8,10 @@ on:
         description: "Report only (write nothing, open no issue)"
         type: boolean
         default: true
+      simulate:
+        description: "Test: pretend a page gained a new rule (report only)"
+        type: boolean
+        default: false
 permissions:
   contents: write
   issues: write
@@ -24,7 +28,7 @@ jobs:
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GITHUB_TOKEN: ${{ github.token }}
-        run: python3 tools/policywatch.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '--dry' || '' }}
+        run: python3 tools/policywatch.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '--dry' || '' }} ${{ (github.event_name == 'workflow_dispatch' && inputs.simulate) && '--simulate' || '' }}
       - name: Read the Page's own results (read-only)
         env:
           PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
