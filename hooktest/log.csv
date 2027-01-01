@@ -1,7 +1,7 @@
 day,slot,slot_utc,version,hook_text,video_id,post_id,via,excluded
-2027-01-05,R1,2027-01-05T12:30:00Z,B,He took the throne. He said God told him to.,,,,
-2027-01-05,R2,2027-01-05T16:30:00Z,A,,,,,
-2027-01-05,R3,2027-01-05T23:30:00Z,B,Someone secretly rewrote this history.,,,,
+2027-01-05,R1,2027-01-05T12:30:00Z,B,He took the throne. He said God told him to.,2640776509773892,1481784778359366_122111221803587985,graph,
+2027-01-05,R2,2027-01-05T16:30:00Z,A,,4924327751180028,1481784778359366_122111221929587985,graph,
+2027-01-05,R3,2027-01-05T23:30:00Z,B,Someone secretly rewrote this history.,1898780654649998,1481784778359366_122111222097587985,graph,
 2027-01-06,R1,2027-01-06T12:30:00Z,A,,,,,
 2027-01-06,R2,2027-01-06T16:30:00Z,B,They crossed the Sahara to end an empire.,,,,
 2027-01-06,R3,2027-01-06T23:30:00Z,A,,,,,
