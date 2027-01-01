@@ -38,6 +38,16 @@ def ts(s):
     return datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
 
 
+# Report what kind of token the secret holds (never the token itself), and warn before it expires.
+token_note = ""
+try:
+    dbg = call("GET", "debug_token", input_token=TOKEN).get("data", {})
+    exp = int(dbg.get("expires_at") or 0)
+    token_note = f"token type {dbg.get('type')}, " + ("never expires" if exp == 0 else f"expires {datetime.datetime.fromtimestamp(exp, datetime.timezone.utc):%Y-%m-%d}")
+    print(token_note)
+except RuntimeError as e:
+    dbg, exp = {}, 0
+    print("token debug unavailable:", str(e)[:120])
 # PAGE_TOKEN may be a Page token or the long-lived user token that manages the Page.
 try:
     for acct in call("GET", "me/accounts", fields="id,access_token").get("data", []):
@@ -79,6 +89,8 @@ for p in plan:
     except RuntimeError as e:
         problems.append(f"{p['label']}: comment failed: {e}")
 
+if exp and datetime.datetime.fromtimestamp(exp, datetime.timezone.utc) - now < datetime.timedelta(days=14):
+    problems.append(f"The PAGE_TOKEN secret ({token_note}) runs out within 14 days. Save the never-expiring Page token instead.")
 upcoming = [p for p in plan if now < ts(p["slot_utc"]) <= now + datetime.timedelta(hours=24)]
 last = max((ts(p["slot_utc"]) for p in plan), default=now)
 if last < now + datetime.timedelta(hours=30):
