@@ -1,62 +1,62 @@
 {
- "EP": {
-  "slot_sast": "2027-02-04 21:00",
-  "slot_utc": "2027-02-04T19:00:00Z",
-  "format": "episode",
-  "title": "Ibn Battuta's Sahara Crossing: The Caravan That Trusted a Half-Blind Guide | S04 EP01",
-  "caption": "The Sahara, between today's Morocco and Mali.\nIn 1352 Ibn Battuta crossed the Sahara on the salt road to the Sahel. A guide who was blind in one eye led the caravan, a lone messenger rode ahead to arrange water, and one wrong choice could mean death for hundreds.\n\nAgainst the Odds • Season 4, Episode 1: The Salt Caravan's Wrong Turn.\nDocumented: Ibn Battuta's travel account (Rihla).\n\nIf your life depended on a stranger who could barely see, would you trust him, or yourself?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
-  "hashtags": [
-   "#BlackHistory",
-   "#AfricanHistory",
-   "#Mali",
-   "#IbnBattuta",
-   "#UntoldHistory"
-  ],
-  "pinned_comment": "One more detail: Ibn Battuta's guide came from the Massufa, desert specialists of the salt road. Follow the Page for the next chapter."
- },
  "R1": {
   "slot_sast": "2027-02-04 14:30",
   "slot_utc": "2027-02-04T12:30:00Z",
   "format": "reel",
-  "title": "The Half-Blind Guide Who Led Ibn Battuta Across the Sahara in 1352 | S04 EP01",
-  "caption": "The Sahara, between today's Morocco and Mali.\nDesert knowledge that was never written down.\nDocumented: Ibn Battuta's Rihla.\nFull story in Season Four, Episode One.\n\nWould you trust him?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "title": "Juan Garrido: The African-Born Soldier Who May Have Reached Florida in 1513 | S04 EP01",
+  "caption": "Florida, in today's United States, and Puerto Rico.\nA free West African in Spain's first expeditions.\nDocumented: his 1538 petition. Debated: details of the Florida voyage.\nFull story in Season Four, Episode One.\n\nShould one letter be enough?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
   "hashtags": [
    "#BlackHistory",
    "#AfricanHistory",
-   "#Mali",
-   "#IbnBattuta",
+   "#Florida",
+   "#BlackHistoryMonth",
    "#UntoldHistory"
   ],
-  "pinned_comment": "One more detail: Guides read dunes, sand color, plants and stars. Follow the Page for the next chapter."
+  "pinned_comment": "One more detail: Garrido's petition is kept in the Archive of the Indies in Seville, Spain. Follow the Page for the next chapter."
  },
  "R2": {
   "slot_sast": "2027-02-04 18:30",
   "slot_utc": "2027-02-04T16:30:00Z",
   "format": "reel",
-  "title": "The Takshif: The Lone Rider Whose Journey Decided a Sahara Caravan's Fate | S04 EP01",
-  "caption": "The Sahara, between today's Morocco and Mali.\nThe messenger who rode ahead to bring water.\nDocumented: Ibn Battuta's Rihla.\nFull story in Season Four, Episode One.\n\nWould you volunteer for that ride?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "title": "Three Grains of Wheat: Juan Garrido and the Story of Mexico's First Wheat | S04 EP01",
+  "caption": "Mexico City, in today's Mexico.\nHow wheat came to New Spain, by one man's account.\nDocumented: his claim to be first. Debated: the rice-sack story.\nFull story in Season Four, Episode One.\n\nDo you believe the three grains story?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
   "hashtags": [
    "#BlackHistory",
    "#AfricanHistory",
-   "#Mali",
-   "#IbnBattuta",
+   "#Mexico",
+   "#BlackHistoryMonth",
    "#UntoldHistory"
   ],
-  "pinned_comment": "One more detail: Ibn Battuta records that some messengers never arrived. Follow the Page for the next chapter."
+  "pinned_comment": "One more detail: The rice-sack story appears in later writers, not in Garrido's own petition. Follow the Page for the next chapter."
+ },
+ "EP": {
+  "slot_sast": "2027-02-04 21:00",
+  "slot_utc": "2027-02-04T19:00:00Z",
+  "format": "episode",
+  "title": "Juan Garrido: The Free African Who Sailed to Florida and Fought for Mexico | S04 EP01",
+  "caption": "Florida, Puerto Rico and Mexico.\nBorn in West Africa around 1480, Juan Garrido crossed to Hispaniola as a free man, fought in Puerto Rico, likely sailed to Florida in 1513, joined the conquest of Mexico and claimed to have sown its first wheat.\n\nAcross the Atlantic • Season 4, Episode 1: The African Who Walked With Conquistadors.\nDocumented: his 1538 proof of merit. Debated: the Florida voyage, the wheat story and the chapel.\n\nIf your only record were a letter asking for a reward, what would history believe?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "hashtags": [
+   "#BlackHistory",
+   "#AfricanHistory",
+   "#Mexico",
+   "#BlackHistoryMonth",
+   "#UntoldHistory"
+  ],
+  "pinned_comment": "One more detail: Garrido also served Mexico City's council as doorkeeper and town crier. Follow the Page for the next chapter."
  },
  "R3": {
   "slot_sast": "2027-02-05 01:30",
   "slot_utc": "2027-02-04T23:30:00Z",
   "format": "reel",
-  "title": "Taghaza Salt: Why Sahara Salt Was Worth Nearly Its Weight in Gold | S04 EP01",
-  "caption": "Taghaza, in today's Mali.\nThe salt road between Taghaza and Timbuktu.\nDocumented: medieval Arabic accounts.\nFull story in Season Four, Episode One.\n\nWhat would you cross a desert for?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "title": "I Am Black in Color: The 1538 Petition of Conquistador Juan Garrido | S04 EP01",
+  "caption": "Mexico City, in today's Mexico.\nThirty years of service, in his own words.\nDocumented: his 1538 proof of merit.\nFull story in Season Four, Episode One.\n\nWhat would your letter to history say?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
   "hashtags": [
    "#BlackHistory",
    "#AfricanHistory",
-   "#Mali",
-   "#Salt",
+   "#Mexico",
+   "#BlackHistoryMonth",
    "#UntoldHistory"
   ],
-  "pinned_comment": "One more detail: At Taghaza even houses were built from salt. Follow the Page for the next chapter."
+  "pinned_comment": "One more detail: Spanish soldiers wrote proofs of merit to ask the crown for rewards. Follow the Page for the next chapter."
  }
 }
