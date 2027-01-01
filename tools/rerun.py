@@ -6,14 +6,22 @@ now = datetime.datetime.now(datetime.timezone.utc)
 HORIZON = now + datetime.timedelta(days=27)
 SLOTS = {"R1": ("12:30", "14:30", 0), "R2": ("16:30", "18:30", 0), "EP": ("19:00", "21:00", 0), "R3": ("23:30", "01:30", 1)}
 
+import sys
+REPLACE = sys.argv[2] if len(sys.argv) > 2 and sys.argv[1] == "--replace" else None
 days = sorted(os.path.basename(os.path.dirname(p)) for p in glob.glob("days/*/meta.json") if not os.path.basename(os.path.dirname(p)).startswith("test-"))
 if not days:
     raise SystemExit
-last = datetime.date.fromisoformat(days[-1])
-target = max(last + datetime.timedelta(days=1), now.date() + datetime.timedelta(days=1))
-if datetime.datetime.combine(target, datetime.time(23, 30), datetime.timezone.utc) > HORIZON:
-    raise SystemExit  # not needed yet
-originals = [d for d in days if not os.path.exists(f"days/{d}/rerun.json")]
+if REPLACE:
+    # a generated day failed the render gate: swap it for an encore so the slot is not lost
+    target = datetime.date.fromisoformat(REPLACE)
+    shutil.rmtree(f"days/{REPLACE}", ignore_errors=True)
+    days = [d for d in days if d != REPLACE]
+else:
+    last = datetime.date.fromisoformat(days[-1])
+    target = max(last + datetime.timedelta(days=1), now.date() + datetime.timedelta(days=1))
+    if datetime.datetime.combine(target, datetime.time(23, 30), datetime.timezone.utc) > HORIZON:
+        raise SystemExit  # not needed yet
+originals = [d for d in days if not os.path.exists(f"days/{d}/rerun.json") and os.path.exists(f"days/{d}/posted.json")]
 reruns = len(days) - len(originals)
 src = originals[reruns % len(originals)]
 T = target.isoformat(); dst = f"days/{T}"
