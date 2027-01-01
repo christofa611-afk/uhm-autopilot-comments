@@ -91,7 +91,7 @@ def ask(messages, want_json=True):
 
 def ask_once(messages, want_json=True):
     for model in MODELS:
-        body = {"model": model, "messages": messages, "temperature": 0.4}
+        body = {"model": model, "messages": messages, "temperature": 0.3}
         if want_json: body["response_format"] = {"type": "json_object"}
         req = urllib.request.Request(API + "/chat/completions", data=json.dumps(body).encode(),
                                      headers={"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"})
@@ -118,6 +118,7 @@ Episode {topic['tag']} ("{topic['season']}"): {topic['title']}. Angle: {topic['a
 Previous episode: {prev_title or 'none'}. Next episode teaser: {nxt or 'the next story'}.
 
 HARD RULES
+- No embellishment: never invent sensory details, motives, feelings, quantities, routes or actions to make a scene vivid. Drama comes from the documented facts and the open questions, not from added detail. Every sentence must be a close paraphrase of something the SOURCES state, or a clearly marked question or "historians debate".
 - Use ONLY facts stated in the SOURCES below. Do not add any fact, number, name or date that is not in the SOURCES. If the sources disagree or say something is uncertain, say "debated" or "tradition says".
 - No graphic violence, injuries, blood, torture, chains, nudity or cruelty, in words or in visual prompts. Describe conflict through decisions, politics and outcomes.
 - No engagement bait (never "like", "share", "comment", "follow", "tag"). No hate. No sensational false claims.
@@ -204,7 +205,7 @@ def factcheck(d):
     return r.get("claims", []), bad
 
 report = {"topic": topic, "sources": sources, "rounds": []}
-for rnd in range(3):
+for rnd in range(5):
     probs = problems(draft)
     claims, bad = factcheck(draft) if not probs else ([], [])
     report["rounds"].append({"problems": probs, "claims": len(claims or []), "unsupported": bad})
@@ -212,14 +213,14 @@ for rnd in range(3):
     if not probs and claims and not bad:
         break
     fix = "Revise the JSON to fix ALL of these issues and return the full corrected JSON.\n"
-    fix += "\n".join(f"- {p}" for p in probs) + "\n" + "\n".join(f"- Unsupported by the sources, remove or correct: {c['claim']}" for c in bad)
+    fix += "\n".join(f"- {p}" for p in probs) + "\n" + "\n".join(f"- Unsupported by the sources: {c['claim']} ({c.get('note', '')[:200]}). Delete it, or replace it with a sentence that closely paraphrases a specific source sentence. Keep the word counts in range." for c in bad)
     draft = ask([{"role": "system", "content": RULES}, {"role": "user", "content": "SOURCES:" + text},
                  {"role": "assistant", "content": json.dumps(draft)}, {"role": "user", "content": fix}]) or draft
 else:
     report["result"] = "rejected"
     os.makedirs("gen-reports", exist_ok=True)
     json.dump(report, open(f"gen-reports/{target}-{topic['tag']}.json", "w"), indent=1, ensure_ascii=False)
-    log("rejected after 3 rounds"); sys.exit(0)
+    log("rejected after 5 rounds"); sys.exit(0)
 
 # ---- write the day ----
 T = target.isoformat()
