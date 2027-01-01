@@ -1,7 +1,7 @@
 {
- "id": "S04E03_EP",
+ "id": "UF05_EP",
  "kind": "episode",
- "series_tag": "S04 • EP. 03",
+ "series_tag": "Untold Files • No. 05",
  "segments": [
   {
    "text": "Around 525 BCE, an army of fifty thousand Persian soldiers marched into the Egyptian desert. According to the Greek historian Herodotus, they never arrived anywhere. A sandstorm swallowed them whole.",
@@ -30,7 +30,7 @@
    ]
   },
   {
-   "text": "Last episode, we saw how Saharan guides navigated by stars and sand. This story is about what happens when navigation fails, or when a story is too good to check.",
+   "text": "Desert guides could cross the Sahara by stars and sand. This story is about what happens when navigation fails, or when a story is too good to check.",
    "amb": "fire",
    "highlight": [
     "guides",
@@ -319,7 +319,7 @@
    ]
   },
   {
-   "text": "Remember, the Great Sand Sea covers about seventy thousand square kilometres. Dunes move. If an army is out there, it could be anywhere, or nowhere.",
+   "text": "Remember, the Great Sand Sea covers about seventy thousand square kilometers. Dunes move. If an army is out there, it could be anywhere, or nowhere.",
    "amb": "fire",
    "highlight": [
     "Great Sand Sea",
@@ -369,20 +369,6 @@
     "Siwa Oasis in the Egyptian Western Desert with palm groves and salt lakes, aerial view",
     "ruins of the Temple of the Oracle of Amun on a rocky hill at Siwa, Egypt"
    ]
-  },
-  {
-   "text": "Next episode, we leave the desert for the sea. On the Indian Ocean, Swahili sailors survived by mastering a natural rhythm that rules the whole region: the monsoon.",
-   "amb": "wind",
-   "highlight": [
-    "sea",
-    "Swahili",
-    "monsoon"
-   ],
-   "shots": [
-    "Great Sand Sea of the Egyptian Western Desert, huge dunes, empty",
-    "ancient map of Egypt and the Western Desert oases, candlelight"
-   ],
-   "overlay": "NEXT • RIDING THE MONSOON"
   },
   {
    "text": "If real history grips you more than fiction, follow Untold History Mysteries.",

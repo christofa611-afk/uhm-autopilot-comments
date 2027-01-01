@@ -1,7 +1,7 @@
 {
- "id": "S04E04_EP",
+ "id": "UF06_EP",
  "kind": "episode",
- "series_tag": "S04 • EP. 04",
+ "series_tag": "Untold Files • No. 06",
  "segments": [
   {
    "text": "For about six months every year, the wind over the Indian Ocean blows from the northeast. Then it turns around and blows from the southwest. For two thousand years, sailors timed their entire lives to that turn.",
@@ -30,7 +30,7 @@
    ]
   },
   {
-   "text": "Last episode, an army may have vanished in the desert because it misjudged nature. Now we go to sea, where the same lesson applies, and timing is everything.",
+   "text": "In the desert, misjudging nature could destroy an army. At sea, the same lesson applies, and timing is everything.",
    "amb": "fire",
    "highlight": [
     "army",
@@ -123,7 +123,7 @@
    "overlay": "ACT TWO • THE SHIPS"
   },
   {
-   "text": "Imagine a harbour at the start of the season: dozens of ships loading, merchants arguing over prices, families saying goodbye, and every captain watching the sky for the first steady wind.",
+   "text": "Imagine a harbor at the start of the season: dozens of ships loading, merchants arguing over prices, families saying goodbye, and every captain watching the sky for the first steady wind.",
    "amb": "fire",
    "highlight": [
     "harbour",
@@ -162,7 +162,7 @@
    ]
   },
   {
-   "text": "Building and maintaining these ships was a skilled trade passed from father to son. Shipwrights worked mostly by eye and memory, without written plans, much like the desert guides we met in Episode Two.",
+   "text": "Building and maintaining these ships was a skilled trade passed from father to son. Shipwrights worked mostly by eye and memory, without written plans, much like the guides who crossed the Sahara by memory and stars.",
    "amb": "fire",
    "highlight": [
     "shipwrights",
@@ -175,7 +175,7 @@
    ]
   },
   {
-   "text": "The captain, called the nahodha in Swahili, was the key decision maker. He read the sky, the clouds, the colour of the sea and the behaviour of birds and fish.",
+   "text": "The captain, called the nahodha in Swahili, was the key decision maker. He read the sky, the clouds, the color of the sea and the behaviour of birds and fish.",
    "amb": "fire",
    "highlight": [
     "nahodha",
@@ -370,20 +370,6 @@
     "Lamu town on the Kenyan coast with dhows in the harbour, present day",
     "Swahili dhow with a large triangular lateen sail on the Indian Ocean, turquoise water, medieval era"
    ]
-  },
-  {
-   "text": "Next episode, the monsoon brings a remarkable visitor. In 1418, a giant Chinese fleet commanded by Admiral Zheng He reaches East Africa, and goes home with a giraffe.",
-   "amb": "wind",
-   "highlight": [
-    "1418",
-    "Zheng He",
-    "giraffe"
-   ],
-   "shots": [
-    "many dhows sailing together across the Indian Ocean before the wind, golden light",
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight"
-   ],
-   "overlay": "NEXT • ZHENG HE AT MALINDI"
   },
   {
    "text": "If real history grips you more than fiction, follow Untold History Mysteries.",
