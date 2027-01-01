@@ -145,9 +145,20 @@ prev_title = None
 for p in sorted(glob.glob("days/*/meta.json"), reverse=True):
     prev_title = json.load(open(p))["EP"]["title"].split("|")[0].strip(); break
 
+# learning from the Page's own results (after the hook test ends): openings that held viewers best
+LEARN = ""
+try:
+    perf = json.load(open("plans/performance.json"))["rows"]
+    good = [r for r in perf if (r.get("plays") or 0) >= 20 and r.get("rate15") is not None]
+    if now.date() >= datetime.date(2027, 1, 19) and len(good) >= 20:
+        top = sorted(good, key=lambda r: r["rate15"], reverse=True)[:5]
+        LEARN = "\nOPENINGS THAT HELD VIEWERS BEST ON THIS PAGE (style reference only; never copy their words or facts):\n" + "\n".join(f"- {r['hook']}" for r in top)
+except Exception:
+    pass
+
 RULES = f"""You write scripts for a Facebook history documentary page, "Untold History Mysteries". Audience: general English-speaking viewers.
 Episode {topic['tag']} ("{topic['season']}"): {topic['title']}. Angle: {topic['angle']}.
-Previous episode: {prev_title or 'none'}. Next episode teaser: {nxt or 'the next story'}.
+Previous episode: {prev_title or 'none'}. Next episode teaser: {nxt or 'the next story'}.{LEARN}
 
 HARD RULES
 - No embellishment: never invent sensory details, motives, feelings, quantities, routes or actions to make a scene vivid. Drama comes from the documented facts and the open questions, not from added detail. Every sentence must be a close paraphrase of something the SOURCES state, or a clearly marked question or "historians debate".
@@ -155,6 +166,8 @@ HARD RULES
 - No graphic violence, injuries, blood, torture, chains, nudity or cruelty, in words or in visual prompts. Describe conflict through decisions, politics and outcomes.
 - No engagement bait (never "like", "share", "comment", "follow", "tag"). No hate. No sensational false claims.
 - Hook gate: before writing, draft 5 different opening hooks for EACH video (silent-autoplay friendly: vivid, concrete, no spoiler, no cheap clickbait) and put them in "hooks"; open each video with the strongest one. The first sentence is a 3-second hook that starts straight in the scene, never with "In the year" or any preamble.
+- First 5 seconds: every video opens inside the most gripping moment (a person, a decision, a mystery) with a concrete image; no greeting, no context-setting, no date dump.
+- Bingeable series: the EP briefly links to the previous episode in Act One ("last time...") and ends with a teaser of the next episode that leaves a specific unanswered question, then the final question.
 - Retention: in the EP, bring a new revelation or turn at least every 5 segments (about every 30-45 seconds). End on irony, a takeaway or a natural question.
 - Original and transformative: tell this story in a fresh way; do not reuse sentences or the structure of earlier episodes.
 - Every video ends with an open question as its final sentence, ending with "?".
@@ -167,7 +180,7 @@ OUTPUT: one JSON object:
 }}
 Each segment: {{"text": narration of 24-32 words, "shots": [two short visual prompts for an AI video model: place, objects, era, light, camera; no text, no gore], "amb": "wind" or "fire", "highlight": [2-3 words or short phrases copied exactly from text], "overlay": optional}}.
 - EP: 32 to 34 segments, 880 to 950 words in total, in 4 acts. Put "overlay": "ACT ONE • <3-4 WORD NAME>" on the first segment of each act (ACT ONE..ACT FOUR) and "NEXT • <NAME>" on the teaser segment. Segment 2 or 3 names the sources in plain words. End with the teaser then the final question.
-- R1, R2, R3: each 9 to 10 segments, 90 to 110 words total, each a different angle from the episode, last segment says "Full story in {topic['tag'][:3].replace('S0','Season ')}, Episode {int(topic['tag'][4:])}." then the question.
+- R1, R2, R3: each 9 to 10 segments, 90 to 110 words total, each a different angle from the episode, last segment says "Full story in Season {int(topic['tag'][1:3])}, Episode {int(topic['tag'][4:])}." then the question. Each Reel must make a viewer want the full episode: open on its most surprising moment and stop before the answer.
 - Titles: 65 to 88 characters, start with a searchable name/place, end with " | {topic['tag'][:3]} EP{topic['tag'][4:]}".
 - Captions: 2-4 short lines summarising, then "Documented: ..." naming the sources' evidence and, if any, "Debated: ...", then a blank line and the question. Do NOT add any AI disclosure; it is added automatically.
 - hashtags: 4-5 from #UntoldHistory #AfricanHistory #HistoricalMystery #HistoryDocumentary #AncientAfrica plus 1-2 topic tags.

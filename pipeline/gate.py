@@ -9,6 +9,11 @@ HATE = [r"\bsavages?\b", r"\bprimitive tribes?\b", r"\bbarbaric natives\b", r"\b
 MISINFO = [r"100% proof", r"scientists admit", r"they don'?t want you to know", r"\bbanned history\b", r"truth they hid", r"\bproven fact\b"]
 BAIT += [r"don'?t scroll", r"only 1% ", r"\bwatch till the end\b"]
 GRAPHIC = [r"\bexecut", r"\bself-harm", r"\bbloody\b", r"\bblood", r"\bgore", r"\btortur", r"\bflog", r"\bwhip", r"\bshackl", r"\bchain(s|ed)\b", r"\bcorpse", r"\bdead bod", r"\bbehead", r"\bmutilat", r"\bnaked\b", r"\bnude", r"\bsuicide", r"\bslave auction"]
+# phrases added by tools/policywatch.py when Meta's policy pages change (it only ever adds)
+for _pf in ("pipeline/policy_extra.json", os.path.join(os.path.dirname(os.path.abspath(sys.argv[0])), "policy_extra.json")):
+    if os.path.exists(_pf):
+        BAIT += [r"\b" + re.escape(x.lower()) + r"\b" for x in json.load(open(_pf)).get("phrases", [])]
+        break
 def probe(p):
     j = json.loads(subprocess.run(f"ffprobe -v error -show_entries format=duration:stream=width,height,codec_type,r_frame_rate -of json '{p}'", shell=True, capture_output=True, text=True).stdout)
     v = [s for s in j["streams"] if s["codec_type"] == "video"][0]

@@ -1,0 +1,38 @@
+name: Weekly policy watch and results
+on:
+  schedule:
+    - cron: "41 5 * * 2"
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "Report only (write nothing, open no issue)"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+  issues: write
+concurrency:
+  group: policy
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check Meta's policy pages (can only make the gate stricter)
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/policywatch.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry) && '--dry' || '' }}
+      - name: Read the Page's own results (read-only)
+        env:
+          PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
+        run: python3 tools/learn.py || true
+      - name: Save
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.dry) }}
+        run: |
+          git config user.name "uhm-bot"; git config user.email "uhm-bot@users.noreply.github.com"
+          git add policy pipeline/policy_extra.json plans/performance.json 2>/dev/null
+          git commit -qm "Weekly policy watch and results" || exit 0
+          for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep 10; done
