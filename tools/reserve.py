@@ -1,5 +1,5 @@
 """Fallback when generate.py writes nothing: move the oldest script from reserve/ (written and
-checked by Claude, not tied to a date) into the earliest open date within 27 days.
+checked by Claude, not tied to a date) into the earliest open date, once it is 10 days away or less.
 usage: reserve.py   prints the date it filled, or nothing. If the reserve is empty the slot stays
 empty and the hourly check emails the user; nothing unchecked is ever posted."""
 import json, os, glob, shutil, datetime, sys
@@ -10,7 +10,9 @@ days = {os.path.basename(os.path.dirname(p)) for p in glob.glob("days/*/meta.jso
 target = now.date() + datetime.timedelta(days=1)
 while target.isoformat() in days:
     target += datetime.timedelta(days=1)
-if datetime.datetime.combine(target, datetime.time(23, 30), datetime.timezone.utc) > now + datetime.timedelta(days=27):
+# only when the date is close: until then the AI writer keeps retrying every 2 hours (busy or
+# rate-limited free models recover), so the reserve is kept for real failures
+if datetime.datetime.combine(target, datetime.time(12, 30), datetime.timezone.utc) > now + datetime.timedelta(days=10):
     sys.exit(0)
 pool = sorted(d for d in glob.glob("reserve/*/") if os.path.exists(d + "meta.json"))
 if not pool:

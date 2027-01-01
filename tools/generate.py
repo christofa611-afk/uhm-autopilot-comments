@@ -196,14 +196,22 @@ def problems(d):
         out.append(f"bad structure: {e}")
     return out
 
+MIN_CLAIMS = 40
 def factcheck(d):
+    for _ in range(2):
+        claims, bad = factcheck_once(d)
+        if claims: return claims, bad
+    return None, []
+
+def factcheck_once(d):
     script = "\n".join(s["text"] for k in ["EP", "R1", "R2", "R3"] for s in d[k])
     script += "\n" + "\n".join(d["meta"][k]["caption"] + "\n" + d["meta"][k]["pinned_comment"] + "\n" + d["meta"][k]["title"] for k in d["meta"])
-    r = ask([{"role": "system", "content": "You are a strict fact-checker. List every factual claim in the SCRIPT (names, dates, numbers, events, causes, superlatives). For each, decide if the SOURCES directly support it. Claims clearly framed as debated/tradition/legend only need the sources to mention that debate or tradition. Mark as unsupported: anything stated as certain that the sources (or the script's own Debated lines) treat as uncertain, and embellished absolutes or durations (every, never, for centuries, completely, untouched) that the sources do not state. Return JSON {\"claims\":[{\"claim\":...,\"supported\":true/false,\"note\":...}]}."},
+    r = ask([{"role": "system", "content": "You are a strict fact-checker. List every factual claim in the SCRIPT (names, dates, numbers, events, causes, superlatives), at least one per sentence; do not skip or merge sentences. For each, decide if the SOURCES directly support it. Claims clearly framed as debated/tradition/legend only need the sources to mention that debate or tradition. Mark as unsupported: anything stated as certain that the sources (or the script's own Debated lines) treat as uncertain, and embellished absolutes or durations (every, never, for centuries, completely, untouched) that the sources do not state. Return JSON {\"claims\":[{\"claim\":...,\"supported\":true/false,\"note\":...}]}."},
              {"role": "user", "content": "SOURCES:" + text + "\n\nSCRIPT:\n" + script}], strong=True)
     if not r: return None, []
-    bad = [c for c in r.get("claims", []) if not c.get("supported")]
-    return r.get("claims", []), bad
+    if len(r.get("claims", [])) < MIN_CLAIMS:
+        return None, []  # the check skipped too much of the script: not a pass
+    return r.get("claims", []), [c for c in r.get("claims", []) if not c.get("supported")]
 
 report = {"topic": topic, "sources": sources, "rounds": []}
 for rnd in range(5):
