@@ -58,12 +58,19 @@ def ask(messages, want_json=True):
         if want_json: body["response_format"] = {"type": "json_object"}
         req = urllib.request.Request("https://models.github.ai/inference/chat/completions", data=json.dumps(body).encode(),
                                      headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json"})
+        raw = ""
         try:
-            r = json.load(urllib.request.urlopen(req, timeout=240))
-            c = r["choices"][0]["message"]["content"]
-            return json.loads(c) if want_json else c
+            raw = urllib.request.urlopen(req, timeout=300).read().decode()
+            c = json.loads(raw)["choices"][0]["message"]["content"]
+            if want_json:
+                c = c.strip()
+                if c.startswith("```"): c = c.split("\n", 1)[1].rsplit("```", 1)[0]
+                return json.loads(c)
+            return c
+        except urllib.error.HTTPError as e:
+            log("model failed", model, e.code, e.read().decode()[:400])
         except Exception as e:
-            log("model failed", model, str(e)[:300])
+            log("model failed", model, str(e)[:200], raw[:400])
     return None
 
 RULES = f"""You write scripts for a Facebook history documentary page, "Untold History Mysteries". Audience: general English-speaking viewers.
