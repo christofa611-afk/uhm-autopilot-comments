@@ -18,4 +18,4 @@ To stop it: Actions > "First comments and missed-post check" > ... > Disable wor
 - If no day passes, `tools/reserve.py` uses the oldest Claude-checked script in `reserve/`. If the reserve is empty the slot stays empty and the hourly check emails you. Nothing unchecked is posted.
 - A generated day that fails the video gate is moved to `gen-reports/rejected/` and that date is written again on the next run.
 - `keepalive.yml` runs weekly so GitHub never disables the scheduled workflows.
-- The Facebook token's data access must be renewed before 1 April 2027 (save a new one as `PAGE_TOKEN`).
+- The `PAGE_TOKEN` secret is a user token that never expires. Its Page permissions are on Meta's list of permissions that don't lapse with data access, so no renewal is planned. It stops working only if Facebook invalidates it (password change, logging out all sessions, removing the app, losing the Page role); the hourly check then emails you.
