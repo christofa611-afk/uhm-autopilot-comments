@@ -4,422 +4,330 @@
  "series_tag": "S04 • EP. 10",
  "segments": [
   {
-   "text": "In the middle of the Sahara stands a mud-brick tower almost thirty metres tall, its walls bristling with wooden beams. For five hundred years it has guided caravans to one city: Agadez.",
+   "text": "In the spring of 1783, a British officer in New York began writing names in a ledger. Beside each name went an age, a description, and a former owner. It was the ticket to freedom for about three thousand people.",
    "amb": "wind",
    "highlight": [
-    "thirty metres",
-    "five hundred",
-    "Agadez"
+    "1783",
+    "ledger",
+    "three thousand"
    ],
    "shots": [
-    "the tall mud-brick minaret of the Grand Mosque of Agadez with wooden beams sticking out, blue sky",
-    "camel caravan arriving at Agadez from the desert, dust, sunset"
-   ]
+    "large handwritten ledger listing names in columns, 1783, candlelight",
+    "New York harbor in 1783 with British ships loading passengers, painterly"
+   ],
+   "overlay": "ACT ONE • THE PROMISE"
   },
   {
-   "text": "Agadez was a crossroads where routes from North Africa, the Niger River and Lake Chad met. Whoever controlled it controlled the desert trade. And that raised a hard question: protection, or freedom?",
+   "text": "It is called the Book of Negroes, and many of the people in it were heading to a place called Birchtown, in Nova Scotia. For a few years, it is often said, Birchtown was the largest free Black community in North America.",
    "amb": "fire",
    "highlight": [
-    "crossroads",
-    "controlled",
-    "freedom"
+    "Book of Negroes",
+    "Birchtown",
+    "Nova Scotia"
    ],
    "shots": [
-    "old map of Saharan trade routes through Agadez, candlelight",
-    "old town of Agadez, Niger, with mud-brick houses and narrow lanes, aerial view"
+    "large handwritten ledger listing names in columns, 1783, candlelight",
+    "small settlement of rough log cabins among rocks and spruce trees near Shelburne, Nova Scotia, 1784, painterly"
    ]
   },
   {
-   "text": "Last episode, we explored the water laws that kept desert travellers alive. Now we go to a city that existed because of those travellers.",
+   "text": "Last episode, Toussaint Louverture changed sides to win freedom in Haiti. Today, thousands who changed sides in the American Revolution, and what the British promise was really worth.",
+   "amb": "wind",
+   "highlight": [
+    "Last episode",
+    "changed sides"
+   ],
+   "shots": [
+    "historian reading old ledgers at a desk, lamplight",
+    "Black Loyalist soldiers in British uniforms during the American Revolution, painterly"
+   ]
+  },
+  {
+   "text": "Start with the war. In 1775 Virginia's British governor, Lord Dunmore, offered freedom to enslaved people of rebel owners who joined the British army. In 1779 the British commander-in-chief widened the offer in the Philipsburg Proclamation.",
    "amb": "fire",
    "highlight": [
-    "water",
-    "city",
-    "travellers"
+    "1775",
+    "Dunmore",
+    "1779"
    ],
    "shots": [
-    "camel caravan arriving at Agadez from the desert, dust, sunset",
-    "Ténéré desert of Niger, flat golden sand to the horizon"
-   ],
-   "overlay": "ACT ONE • THE CROSSROADS"
-  },
-  {
-   "text": "Agadez sits at the southern edge of the Aïr Mountains, in what is now Niger. The Aïr is a highland of volcanic peaks with valleys that catch rain, making it a rare green refuge in the Sahara.",
-   "amb": "wind",
-   "highlight": [
-    "Aïr",
-    "Niger",
-    "refuge"
-   ],
-   "shots": [
-    "Aïr Mountains of Niger with dark volcanic peaks rising from the desert",
-    "old town of Agadez, Niger, with mud-brick houses and narrow lanes, aerial view"
+    "British proclamation of 1779 with a royal seal, candlelight",
+    "Black Loyalist soldiers in British uniforms during the American Revolution, painterly"
    ]
   },
   {
-   "text": "People have lived in the Aïr for thousands of years. Ancient rock engravings show giraffes, elephants and cattle from a time when the Sahara was greener.",
+   "text": "Tens of thousands of enslaved people fled toward British lines during the war, though many did not survive it. Some served as soldiers, pilots, guides, cooks and laborers. One unit was called the Black Pioneers.",
+   "amb": "wind",
+   "highlight": [
+    "fled",
+    "Black Pioneers"
+   ],
+   "shots": [
+    "Black Loyalist soldiers in British uniforms during the American Revolution, painterly",
+    "Black Loyalist carpenter working on a wooden house in Nova Scotia, 1780s, painterly"
+   ]
+  },
+  {
+   "text": "When Britain lost, a question arose. What would happen to them? The peace treaty said the British should not carry away American property, including enslaved people.",
    "amb": "fire",
    "highlight": [
-    "thousands",
-    "engravings",
-    "greener"
+    "property"
    ],
    "shots": [
-    "ancient rock engravings of giraffes in the Aïr Mountains, Niger",
-    "Aïr Mountains of Niger with dark volcanic peaks rising from the desert"
+    "George Washington in 1783 meeting a British general, painterly",
+    "British general Sir Guy Carleton in red coat at a desk, painterly portrait"
    ]
   },
   {
-   "text": "When the Sahara dried, roughly five thousand years ago, the Aïr remained a place where people and herds could survive, a natural fortress and oasis in one.",
+   "text": "In May 1783, George Washington met the British commander Sir Guy Carleton and demanded their return. Carleton refused. He said the British had promised them freedom, and he would keep that promise.",
    "amb": "wind",
    "highlight": [
-    "dried",
-    "five thousand",
-    "fortress"
+    "May 1783",
+    "refused"
    ],
    "shots": [
-    "Aïr Mountains of Niger with dark volcanic peaks rising from the desert",
-    "ancient rock engravings of giraffes in the Aïr Mountains, Niger"
-   ]
-  },
-  {
-   "text": "The Tuareg, Berber-speaking nomadic peoples, became the dominant power in the region. They controlled the routes, guided caravans, and protected or raided them.",
-   "amb": "wind",
-   "highlight": [
-    "Tuareg",
-    "routes",
-    "raided"
+    "George Washington in 1783 meeting a British general, painterly",
+    "British general Sir Guy Carleton in red coat at a desk, painterly portrait"
    ],
-   "shots": [
-    "Tuareg men in indigo robes and veils with camels at a market",
-    "camel caravan arriving at Agadez from the desert, dust, sunset"
-   ]
+   "overlay": "ACT TWO • THE LEDGER"
   },
   {
-   "text": "Tuareg society was organised into confederations, each with noble families, vassal groups and craftspeople. Women held notable status, often owning property, and the men, not the women, wore the veil.",
+   "text": "To show he was being fair, he ordered a register of every Black person leaving New York on British ships. If the Americans later claimed compensation, there would be a record. That register is the Book of Negroes.",
    "amb": "fire",
    "highlight": [
-    "confederations",
-    "women",
-    "veil"
+    "register",
+    "record"
    ],
    "shots": [
-    "Tuareg men in indigo robes and veils with camels at a market",
-    "Tuareg silversmith crafting jewellery by hand in a workshop"
+    "large handwritten ledger listing names in columns, 1783, candlelight",
+    "New York harbor in 1783 with British ships loading passengers, painterly"
    ]
   },
   {
-   "text": "Agadez rose as a city in the fifteenth century. Tradition says the Tuareg confederations chose a sultan from outside their own rival groups, to serve as a neutral arbiter.",
+   "text": "Today it is a priceless document. It lists people by name, with their ages, short notes on their appearance and health, and often when and from whom they escaped. For many Black families in Canada, the United States and Sierra Leone, it is the first written trace of an ancestor.",
+   "amb": "wind",
+   "highlight": [
+    "by name",
+    "escaped"
+   ],
+   "shots": [
+    "large handwritten ledger listing names in columns, 1783, candlelight",
+    "historian reading old ledgers at a desk, lamplight"
+   ]
+  },
+  {
+   "text": "Among the names is Harry Washington, who had escaped from George Washington's own Mount Vernon. And Boston King, a carpenter from South Carolina, who later wrote his memoirs.",
    "amb": "fire",
    "highlight": [
-    "fifteenth",
-    "sultan",
-    "neutral"
+    "Harry Washington",
+    "Boston King"
    ],
    "shots": [
-    "Sultan of Agadez in white robes and turban on horseback with attendants, ceremony",
-    "old town of Agadez, Niger, with mud-brick houses and narrow lanes, aerial view"
-   ],
-   "overlay": "ACT TWO • THE SULTAN"
-  },
-  {
-   "text": "That is a fascinating decision. Rather than one group ruling the others, they created a neutral office above them, to settle disputes and manage trade. The Sultanate of Agadez still exists today, in a ceremonial role.",
-   "amb": "wind",
-   "highlight": [
-    "neutral",
-    "disputes",
-    "today"
-   ],
-   "shots": [
-    "Sultan of Agadez in white robes and turban on horseback with attendants, ceremony",
-    "Tuareg men in indigo robes and veils with camels at a market"
+    "large handwritten ledger listing names in columns, 1783, candlelight",
+    "Black Loyalist carpenter working on a wooden house in Nova Scotia, 1780s, painterly"
    ]
   },
   {
-   "text": "The sultan's power depended on the Tuareg's support. He collected taxes from caravans, judged disputes, and represented the city to outside powers.",
+   "text": "About three thousand Black Loyalists sailed to Nova Scotia in 1783. The largest group went to the new town of Shelburne on the south coast.",
+   "amb": "wind",
+   "highlight": [
+    "Nova Scotia",
+    "Shelburne"
+   ],
+   "shots": [
+    "Shelburne harbor in Nova Scotia in 1784 with wooden houses and ships, painterly",
+    "New York harbor in 1783 with British ships loading passengers, painterly"
+   ],
+   "overlay": "ACT THREE • BIRCHTOWN"
+  },
+  {
+   "text": "But they were not allowed to settle in Shelburne itself. They were placed a few miles away, in a separate settlement named after a British officer, Samuel Birch. Birchtown.",
    "amb": "fire",
    "highlight": [
-    "support",
-    "taxes",
-    "judged"
+    "separate",
+    "Birchtown"
    ],
    "shots": [
-    "Sultan of Agadez in white robes and turban on horseback with attendants, ceremony",
-    "busy market in Agadez with camels, salt, cloth and traders"
+    "small settlement of rough log cabins among rocks and spruce trees near Shelburne, Nova Scotia, 1784, painterly",
+    "Shelburne harbor in Nova Scotia in 1784 with wooden houses and ships, painterly"
    ]
   },
   {
-   "text": "Imagine Agadez at its height. Merchants from Cairo, Tripoli, Gao and Kano in its markets. Camels by the thousand. Languages from across the desert mixing in its lanes.",
+   "text": "By 1784 Birchtown had about fifteen hundred residents, a remarkable number for a free Black town in that era. That is why it is often called the largest in North America at the time. Some historians add a caution: records are incomplete, and other communities existed.",
    "amb": "wind",
    "highlight": [
-    "Cairo",
-    "Kano",
-    "languages"
+    "fifteen hundred",
+    "caution"
    ],
    "shots": [
-    "busy market in Agadez with camels, salt, cloth and traders",
-    "old town of Agadez, Niger, with mud-brick houses and narrow lanes, aerial view"
+    "small settlement of rough log cabins among rocks and spruce trees near Shelburne, Nova Scotia, 1784, painterly",
+    "historian reading old ledgers at a desk, lamplight"
    ]
   },
   {
-   "text": "Our sources include Leo Africanus, a traveller who visited around 1510 and described Agadez's merchants and markets, as well as the city's own chronicles and Tuareg traditions.",
-   "amb": "wind",
-   "highlight": [
-    "Leo Africanus",
-    "1510",
-    "chronicles"
-   ],
-   "shots": [
-    "sixteenth century traveller Leo Africanus in robes writing his description of Africa",
-    "historian writing notes at a desk with old books and maps, lamplight"
-   ]
-  },
-  {
-   "text": "Leo Africanus wrote that the people of Agadez were mostly foreign merchants and craftsmen, and that the king was surrounded by guards. He was impressed by the city's wealth, despite its harsh setting.",
+   "text": "The town had its own leaders. Stephen Blucke, a free-born man, commanded the Black militia. Moses Wilkinson, a blind preacher, drew crowds to his Methodist meetings.",
    "amb": "fire",
    "highlight": [
-    "merchants",
-    "guards",
-    "wealth"
+    "Stephen Blucke",
+    "Moses Wilkinson"
    ],
    "shots": [
-    "sixteenth century traveller Leo Africanus in robes writing his description of Africa",
-    "Sultan of Agadez in white robes and turban on horseback with attendants, ceremony"
+    "Black Loyalist militia colonel in a blue coat, dignified, painterly portrait",
+    "blind Methodist preacher speaking to a crowd in the woods, 1780s, painterly"
    ]
   },
   {
-   "text": "Around 1500, the Songhai emperor Askia Muhammad conquered Agadez and made it pay tribute. The city's trade passed through Songhai control for decades.",
+   "text": "Here is where the promise broke. White Loyalists received their land grants first. Black Loyalists waited for years. When grants came, many were small, rocky, or never given at all.",
+   "amb": "wind",
+   "highlight": [
+    "promise broke",
+    "rocky"
+   ],
+   "shots": [
+    "rocky barren land with stunted trees in southern Nova Scotia",
+    "small settlement of rough log cabins among rocks and spruce trees near Shelburne, Nova Scotia, 1784, painterly"
+   ]
+  },
+  {
+   "text": "Without land, many had to work for white settlers for low wages, or sign long labor contracts. The first winters were so hard that some families lived in pit houses, dug into the ground with a roof of logs.",
    "amb": "fire",
    "highlight": [
-    "1500",
-    "Askia",
-    "tribute"
+    "low wages",
+    "pit houses"
    ],
    "shots": [
-    "Songhai emperor Askia Muhammad in rich robes with a court, fifteenth century",
-    "old town of Agadez, Niger, with mud-brick houses and narrow lanes, aerial view"
+    "simple pit house dug into the ground with a log roof in snowy Nova Scotia woods, painterly",
+    "snowstorm over a small Nova Scotia settlement, 1780s, painterly"
    ]
   },
   {
-   "text": "What was traded? Salt from Bilma and other Saharan pans. Dates. Leather goods. Cloth. Horses. Goods from North Africa and the Mediterranean. And, tragically, enslaved people crossing the desert northward.",
+   "text": "In 1784, tension exploded. Disbanded white soldiers in Shelburne, angry that Black laborers worked for less, attacked Black residents and pulled down houses. It is often described as the first recorded race riot in Canada.",
    "amb": "wind",
    "highlight": [
-    "salt",
-    "dates",
-    "enslaved"
+    "1784",
+    "race riot"
    ],
    "shots": [
-    "slabs of salt from Bilma loaded on camels, Niger",
-    "busy market in Agadez with camels, salt, cloth and traders"
+    "angry crowd of disbanded soldiers in a colonial Nova Scotia town, 1784, painterly",
+    "Shelburne harbor in Nova Scotia in 1784 with wooden houses and ships, painterly"
    ],
-   "overlay": "ACT THREE • THE TRADE"
+   "overlay": "ACT FOUR • WHAT THEY DID NEXT"
   },
   {
-   "text": "Agadez was also a gateway for pilgrims crossing toward Mecca, and for scholars carrying books between the Niger and North Africa. Ideas travelled with the salt.",
-   "amb": "wind",
-   "highlight": [
-    "pilgrims",
-    "scholars",
-    "ideas"
-   ],
-   "shots": [
-    "camel caravan arriving at Agadez from the desert, dust, sunset",
-    "old map of Saharan trade routes through Agadez, candlelight"
-   ]
-  },
-  {
-   "text": "Caravans to Bilma were especially famous. Each year, huge salt caravans, called the azalai or taghlamt, crossed the Ténéré desert east of the Aïr to bring back salt.",
+   "text": "Then came hunger. In 1789 a famine hit the region. Boston King wrote that many people in Birchtown sold their belongings, and even their clothes, just to eat.",
    "amb": "fire",
    "highlight": [
-    "Bilma",
-    "azalai",
-    "Ténéré"
+    "1789",
+    "famine"
    ],
    "shots": [
-    "Bilma oasis in Niger with salt pans and palm trees",
-    "Ténéré desert of Niger, flat golden sand to the horizon"
+    "snowstorm over a small Nova Scotia settlement, 1780s, painterly",
+    "Black Loyalist carpenter working on a wooden house in Nova Scotia, 1780s, painterly"
    ]
   },
   {
-   "text": "The Ténéré is one of the harshest parts of the Sahara, a sea of flat sand. Caravans timed their crossing carefully and moved in huge groups for safety.",
+   "text": "So when an offer came to leave, many accepted. In 1792, about twelve hundred Black Loyalists from Nova Scotia sailed for Sierra Leone in West Africa. Birchtown lost half its people almost overnight.",
    "amb": "wind",
    "highlight": [
-    "harshest",
-    "timed",
-    "safety"
+    "1792",
+    "Sierra Leone",
+    "half"
    ],
    "shots": [
-    "Ténéré desert of Niger, flat golden sand to the horizon",
-    "camel caravan arriving at Agadez from the desert, dust, sunset"
+    "sailing fleet leaving Halifax harbor in 1792, painterly",
+    "small settlement of rough log cabins among rocks and spruce trees near Shelburne, Nova Scotia, 1784, painterly"
    ]
   },
   {
-   "text": "At the Ténéré's heart once stood a single acacia tree, the Tree of Ténéré, the only tree for hundreds of kilometres, used as a landmark by caravans. In 1973, a truck driver knocked it down. Its remains are now in a museum in Niamey.",
+   "text": "The ones who left took their churches with them. Preachers like Moses Wilkinson and Boston King sailed too, and Methodist and Baptist congregations from Nova Scotia were rebuilt on the other side of the ocean.",
    "amb": "fire",
    "highlight": [
-    "Tree of Ténéré",
-    "1973",
-    "museum"
+    "churches",
+    "other side"
    ],
    "shots": [
-    "Ténéré desert of Niger, flat golden sand to the horizon",
-    "historian writing notes at a desk with old books and maps, lamplight"
+    "blind Methodist preacher speaking to a crowd in the woods, 1780s, painterly",
+    "sailing fleet leaving Halifax harbor in 1792, painterly"
    ]
   },
   {
-   "text": "Now the dilemma. Caravans that paid for Tuareg protection travelled safely. Those that did not risked being raided. Protection was a service, and a tax, and sometimes it looked like both.",
+   "text": "Those who stayed kept the community going. Their descendants are among the oldest Black families in Canada.",
    "amb": "fire",
    "highlight": [
-    "protection",
-    "raided",
-    "tax"
+    "descendants"
    ],
    "shots": [
-    "Tuareg men in indigo robes and veils with camels at a market",
-    "camel caravan arriving at Agadez from the desert, dust, sunset"
-   ],
-   "overlay": "ACT FOUR • PROTECTION OR FREEDOM"
-  },
-  {
-   "text": "For the Tuareg, protection payments were fair compensation for guiding, guarding and allowing passage through their lands. From their point of view, caravans were guests who owed something for safe passage.",
-   "amb": "wind",
-   "highlight": [
-    "compensation",
-    "guarding",
-    "guests"
-   ],
-   "shots": [
-    "Tuareg men in indigo robes and veils with camels at a market",
-    "camel caravan arriving at Agadez from the desert, dust, sunset"
+    "small settlement of rough log cabins among rocks and spruce trees near Shelburne, Nova Scotia, 1784, painterly",
+    "modern Black Loyalist Heritage Centre building in Birchtown, Nova Scotia"
    ]
   },
   {
-   "text": "For merchants, paying for protection reduced risk but cut profits. Refusing kept profits but risked everything. Most paid.",
+   "text": "Today Birchtown is home to the Black Loyalist Heritage Centre, opened in 2015. It holds a digital version of the Book of Negroes, where visitors can search for the names.",
    "amb": "wind",
    "highlight": [
-    "merchants",
-    "risk",
-    "paid"
+    "2015",
+    "search for the names"
    ],
    "shots": [
-    "busy market in Agadez with camels, salt, cloth and traders",
-    "camel caravan arriving at Agadez from the desert, dust, sunset"
+    "modern Black Loyalist Heritage Centre building in Birchtown, Nova Scotia",
+    "large handwritten ledger listing names in columns, 1783, candlelight"
    ]
   },
   {
-   "text": "In return, the system kept the desert routes open for centuries. Agadez's Grand Mosque, built in 1515 and rebuilt in the 1840s, still stands as the tallest mud-brick minaret in the world.",
+   "text": "In 2007 the Canadian novelist Lawrence Hill published a bestselling novel called The Book of Negroes, which brought the ledger and its people to millions of readers.",
    "amb": "fire",
    "highlight": [
-    "routes",
-    "1515",
-    "tallest"
+    "Lawrence Hill"
    ],
    "shots": [
-    "the tall mud-brick minaret of the Grand Mosque of Agadez with wooden beams sticking out, blue sky",
-    "old town of Agadez, Niger, with mud-brick houses and narrow lanes, aerial view"
+    "large handwritten ledger listing names in columns, 1783, candlelight",
+    "historian reading old ledgers at a desk, lamplight"
    ]
   },
   {
-   "text": "Every year, the minaret is carefully replastered with fresh mud, using the protruding beams as permanent scaffolding. Its survival is a community effort.",
+   "text": "So what was the British promise worth? It was real: thousands of people became legally free. But freedom without land, fair wages or equal treatment was not what they had been promised.",
+   "amb": "wind",
+   "highlight": [
+    "promise worth"
+   ],
+   "shots": [
+    "small settlement of rough log cabins among rocks and spruce trees near Shelburne, Nova Scotia, 1784, painterly",
+    "rocky barren land with stunted trees in southern Nova Scotia"
+   ]
+  },
+  {
+   "text": "Next episode, we follow the twelve hundred who left, the petition one man carried to London, and the ships that sailed from Halifax to found a city in Africa.",
    "amb": "fire",
    "highlight": [
-    "replastered",
-    "scaffolding",
-    "community"
+    "petition",
+    "London"
    ],
    "shots": [
-    "the tall mud-brick minaret of the Grand Mosque of Agadez with wooden beams sticking out, blue sky",
-    "old town of Agadez, Niger, with mud-brick houses and narrow lanes, aerial view"
-   ]
-  },
-  {
-   "text": "Agadez's historic centre became a UNESCO World Heritage Site in 2013, praised for its earthen architecture and its role in trans-Saharan trade.",
-   "amb": "wind",
-   "highlight": [
-    "UNESCO",
-    "2013",
-    "earthen"
+    "sailing fleet leaving Halifax harbor in 1792, painterly",
+    "historian reading old ledgers at a desk, lamplight"
    ],
-   "shots": [
-    "old town of Agadez, Niger, with mud-brick houses and narrow lanes, aerial view",
-    "the tall mud-brick minaret of the Grand Mosque of Agadez with wooden beams sticking out, blue sky"
-   ]
-  },
-  {
-   "text": "Tuareg silversmiths in Agadez still make the famous Agadez cross, a silver pendant passed from fathers to sons. Its origins are debated, but it has become a symbol of Tuareg identity.",
-   "amb": "fire",
-   "highlight": [
-    "silversmiths",
-    "cross",
-    "identity"
-   ],
-   "shots": [
-    "Agadez silver cross pendant, Tuareg jewellery, close up",
-    "Tuareg silversmith crafting jewellery by hand in a workshop"
-   ]
-  },
-  {
-   "text": "In the twentieth century, French colonial rule and later Tuareg rebellions reshaped the region. The old caravan economy declined as trucks replaced camels.",
-   "amb": "wind",
-   "highlight": [
-    "colonial",
-    "rebellions",
-    "trucks"
-   ],
-   "shots": [
-    "old town of Agadez, Niger, with mud-brick houses and narrow lanes, aerial view",
-    "Tuareg men in indigo robes and veils with camels at a market"
-   ]
-  },
-  {
-   "text": "Today, Agadez remains a crossroads, for migrants heading north toward the Mediterranean. The routes have changed purpose, but the city's role as a gateway continues.",
-   "amb": "wind",
-   "highlight": [
-    "migrants",
-    "gateway",
-    "continues"
-   ],
-   "shots": [
-    "old town of Agadez, Niger, with mud-brick houses and narrow lanes, aerial view",
-    "Ténéré desert of Niger, flat golden sand to the horizon"
-   ]
-  },
-  {
-   "text": "Next episode, a king crosses the desert from Lake Chad to Mecca. In the 1570s, Mai Idris Alooma of Bornu made the pilgrimage, and brought home new ideas and weapons.",
-   "amb": "wind",
-   "highlight": [
-    "Mecca",
-    "Idris Alooma",
-    "Bornu"
-   ],
-   "shots": [
-    "camel caravan arriving at Agadez from the desert, dust, sunset",
-    "old map of Saharan trade routes through Agadez, candlelight"
-   ],
-   "overlay": "NEXT • THE ROAD TO MECCA"
+   "overlay": "NEXT • FREETOWN"
   },
   {
    "text": "If real history grips you more than fiction, follow Untold History Mysteries.",
-   "amb": "fire",
+   "amb": "wind",
    "highlight": [
     "follow"
    ],
    "shots": [
-    "Tuareg men in indigo robes and veils with camels at a market",
-    "camel caravan arriving at Agadez from the desert, dust, sunset"
+    "small settlement of rough log cabins among rocks and spruce trees near Shelburne, Nova Scotia, 1784, painterly",
+    "large handwritten ledger listing names in columns, 1783, candlelight"
    ]
   },
   {
-   "text": "For now, one question. Would you pay strangers to protect you, knowing they might be the danger if you refused?",
-   "amb": "fire",
+   "text": "For now, one question. If you were promised freedom and land, but only freedom arrived, would you stay and fight for the rest, or leave?",
+   "amb": "wind",
    "highlight": [
-    "pay",
-    "protect",
-    "danger"
+    "one question"
    ],
    "shots": [
-    "Tuareg men in indigo robes and veils with camels at a market",
-    "camel caravan arriving at Agadez from the desert, dust, sunset"
+    "small settlement of rough log cabins among rocks and spruce trees near Shelburne, Nova Scotia, 1784, painterly",
+    "large handwritten ledger listing names in columns, 1783, candlelight"
    ]
   }
  ]
