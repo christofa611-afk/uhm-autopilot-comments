@@ -89,9 +89,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Seven. How many hands did that bowl pass through?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. How many hands did that bowl pass through?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "hands",
     "bowl"
    ],
@@ -100,5 +101,6 @@
     "Swahili traders in white robes meeting southern African traders on a riverbank, cloth and gold"
    ]
   }
- ]
+ ],
+ "hook_text": "Chinese porcelain, found 10,000 km from China."
 }

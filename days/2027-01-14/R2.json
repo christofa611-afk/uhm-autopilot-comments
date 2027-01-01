@@ -101,9 +101,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Eight. Why is Khami so much less famous?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Why is Khami so much less famous?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "less",
     "famous"
    ],
@@ -112,5 +113,6 @@
     "Hill Complex of Great Zimbabwe, stone walls built among huge granite boulders on a hilltop, morning mist"
    ]
   }
- ]
+ ],
+ "hook_text": "After Great Zimbabwe, a new stone city rose."
 }

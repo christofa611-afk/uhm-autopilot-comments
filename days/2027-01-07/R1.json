@@ -79,9 +79,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode One. How did they keep it standing for eight hundred years?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. How did they keep it standing for eight hundred years?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "standing",
     "eight",
     "hundred"
@@ -91,5 +92,6 @@
     "aerial view of the Great Enclosure of Great Zimbabwe, elliptical stone walls among green trees"
    ]
   }
- ]
+ ],
+ "hook_text": "Nearly a million stone blocks. No mortar at all."
 }

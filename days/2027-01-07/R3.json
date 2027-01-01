@@ -80,9 +80,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode One. What would you name a nation after?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. What would you name a nation after?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "name",
     "nation"
    ],
@@ -91,5 +92,6 @@
     "massive curved dry stone granite wall of Great Zimbabwe, chevron pattern along the top, golden light"
    ]
   }
- ]
+ ],
+ "hook_text": "A country named itself after a ruin."
 }

@@ -91,9 +91,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Nine. Salt or gold, which really drove him north?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Salt or gold, which really drove him north?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "salt",
     "gold"
    ],
@@ -102,5 +103,6 @@
     "the Zambezi River valley with green hills and a wide river, aerial view"
    ]
   }
- ]
+ ],
+ "hook_text": "A prince sought salt and founded a gold kingdom."
 }

@@ -1,0 +1,338 @@
+[
+ {
+  "day": "2027-01-05",
+  "slot": "R1",
+  "slot_utc": "2027-01-05T12:30:00Z",
+  "version": "B",
+  "hook_text": "He took the throne. He said God told him to.",
+  "script_first_line": "A general overthrew the Songhai king's son and said God told him to."
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "R2",
+  "slot_utc": "2027-01-05T16:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "In 2012, librarians smuggled hundreds of thousands of manuscripts out of Timbuktu."
+ },
+ {
+  "day": "2027-01-05",
+  "slot": "R3",
+  "slot_utc": "2027-01-05T23:30:00Z",
+  "version": "B",
+  "hook_text": "Someone secretly rewrote this history.",
+  "script_first_line": "A famous West African chronicle was secretly rewritten centuries after it was first written."
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "R1",
+  "slot_utc": "2027-01-06T12:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "Mali took about three hundred years to disappear. Historians still argue about what killed it."
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "R2",
+  "slot_utc": "2027-01-06T16:30:00Z",
+  "version": "B",
+  "hook_text": "They crossed the Sahara to end an empire.",
+  "script_first_line": "A Moroccan army crossed the Sahara with muskets and ended West Africa's greatest empire."
+ },
+ {
+  "day": "2027-01-06",
+  "slot": "R3",
+  "slot_utc": "2027-01-06T23:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "The Mali Empire fell centuries ago, but millions of people still speak its language."
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "R1",
+  "slot_utc": "2027-01-07T12:30:00Z",
+  "version": "B",
+  "hook_text": "Nearly a million stone blocks. No mortar at all.",
+  "script_first_line": "Nearly a million granite blocks, walls over ten metres high, and no mortar at all."
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "R2",
+  "slot_utc": "2027-01-07T16:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "A German explorer looked at African stone ruins and decided they belonged to the Queen of Sheba."
+ },
+ {
+  "day": "2027-01-07",
+  "slot": "R3",
+  "slot_utc": "2027-01-07T23:30:00Z",
+  "version": "B",
+  "hook_text": "A country named itself after a ruin.",
+  "script_first_line": "A country named itself after a ruin, and put a stone bird on its flag."
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "R1",
+  "slot_utc": "2027-01-08T12:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "This golden rhinoceros is about eight hundred years old, and it was almost kept from the public."
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "R2",
+  "slot_utc": "2027-01-08T16:30:00Z",
+  "version": "B",
+  "hook_text": "Many South Africans never learned this kingdom existed.",
+  "script_first_line": "For decades, many South Africans never learned that an African gold kingdom existed in their own country."
+ },
+ {
+  "day": "2027-01-08",
+  "slot": "R3",
+  "slot_utc": "2027-01-08T23:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "A king moved to the top of a hill, and southern Africa changed forever."
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "R1",
+  "slot_utc": "2027-01-09T12:30:00Z",
+  "version": "B",
+  "hook_text": "A gold kingdom was abandoned. Power moved north.",
+  "script_first_line": "Around 1290, a gold kingdom on the Limpopo was abandoned, and power moved north."
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "R2",
+  "slot_utc": "2027-01-09T16:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "A tiny fly helped decide where southern Africa's greatest city was built."
+ },
+ {
+  "day": "2027-01-09",
+  "slot": "R3",
+  "slot_utc": "2027-01-09T23:30:00Z",
+  "version": "B",
+  "hook_text": "They used fire to cut stone.",
+  "script_first_line": "The builders of Great Zimbabwe used fire to cut stone."
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "R1",
+  "slot_utc": "2027-01-10T12:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "Inside Great Zimbabwe stands a solid stone tower with no door, no stairs, and nothing inside."
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "R2",
+  "slot_utc": "2027-01-10T16:30:00Z",
+  "version": "B",
+  "hook_text": "A passage only one person wide. Then the tower.",
+  "script_first_line": "To reach Great Zimbabwe's mysterious tower, you had to squeeze through a passage only one person wide."
+ },
+ {
+  "day": "2027-01-10",
+  "slot": "R3",
+  "slot_utc": "2027-01-10T23:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "Treasure hunters destroyed more of Great Zimbabwe's history than time ever did."
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "R1",
+  "slot_utc": "2027-01-11T12:30:00Z",
+  "version": "B",
+  "hook_text": "Cecil Rhodes kept a sacred Zimbabwean bird.",
+  "script_first_line": "Cecil Rhodes kept a sacred Zimbabwean bird in his Cape Town mansion."
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "R2",
+  "slot_utc": "2027-01-11T16:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "One carved bird from Great Zimbabwe travelled to Berlin, to Russia, back to Berlin, and finally home."
+ },
+ {
+  "day": "2027-01-11",
+  "slot": "R3",
+  "slot_utc": "2027-01-11T23:30:00Z",
+  "version": "B",
+  "hook_text": "This national symbol was carved 800 years ago.",
+  "script_first_line": "Zimbabwe's national symbol is a bird carved in stone eight hundred years ago."
+ },
+ {
+  "day": "2027-01-12",
+  "slot": "R1",
+  "slot_utc": "2027-01-12T12:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "An East African coin from the Middle Ages was found on a beach in Australia."
+ },
+ {
+  "day": "2027-01-12",
+  "slot": "R2",
+  "slot_utc": "2027-01-12T16:30:00Z",
+  "version": "B",
+  "hook_text": "Ibn Battuta: one of the world's most beautiful cities.",
+  "script_first_line": "Ibn Battuta called this African city one of the most beautiful in the world."
+ },
+ {
+  "day": "2027-01-12",
+  "slot": "R3",
+  "slot_utc": "2027-01-12T23:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "A city's own chronicle said its founder came from Persia. Archaeology says otherwise."
+ },
+ {
+  "day": "2027-01-13",
+  "slot": "R1",
+  "slot_utc": "2027-01-13T12:30:00Z",
+  "version": "B",
+  "hook_text": "Chinese porcelain, found 10,000 km from China.",
+  "script_first_line": "Chinese porcelain was found at Great Zimbabwe, more than ten thousand kilometres from China."
+ },
+ {
+  "day": "2027-01-13",
+  "slot": "R2",
+  "slot_utc": "2027-01-13T16:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "In 1414, an African giraffe arrived at the court of the Ming emperor in China."
+ },
+ {
+  "day": "2027-01-13",
+  "slot": "R3",
+  "slot_utc": "2027-01-13T23:30:00Z",
+  "version": "B",
+  "hook_text": "A Swahili coast coin, found inside Great Zimbabwe.",
+  "script_first_line": "A coin from the Swahili coast was found inside Great Zimbabwe."
+ },
+ {
+  "day": "2027-01-14",
+  "slot": "R1",
+  "slot_utc": "2027-01-14T12:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "Around 1450, thousands of people walked away from Great Zimbabwe."
+ },
+ {
+  "day": "2027-01-14",
+  "slot": "R2",
+  "slot_utc": "2027-01-14T16:30:00Z",
+  "version": "B",
+  "hook_text": "After Great Zimbabwe, a new stone city rose.",
+  "script_first_line": "After Great Zimbabwe, a new stone city rose in the southwest with even more decorative walls."
+ },
+ {
+  "day": "2027-01-14",
+  "slot": "R3",
+  "slot_utc": "2027-01-14T23:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "When Europeans saw Great Zimbabwe's empty ruins, they assumed its builders had vanished."
+ },
+ {
+  "day": "2027-01-15",
+  "slot": "R1",
+  "slot_utc": "2027-01-15T12:30:00Z",
+  "version": "B",
+  "hook_text": "A prince sought salt and founded a gold kingdom.",
+  "script_first_line": "A prince went north looking for salt and founded a kingdom of gold."
+ },
+ {
+  "day": "2027-01-15",
+  "slot": "R2",
+  "slot_utc": "2027-01-15T16:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "In the Mutapa kingdom, dead kings could still speak."
+ },
+ {
+  "day": "2027-01-15",
+  "slot": "R3",
+  "slot_utc": "2027-01-15T23:30:00Z",
+  "version": "B",
+  "hook_text": "They approached this king on their knees.",
+  "script_first_line": "Visitors to the Mutapa king approached on their knees, clapping in rhythm."
+ },
+ {
+  "day": "2027-01-16",
+  "slot": "R1",
+  "slot_utc": "2027-01-16T12:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "Portugal came to Mozambique in 1505 to take the gold of Monomotapa."
+ },
+ {
+  "day": "2027-01-16",
+  "slot": "R2",
+  "slot_utc": "2027-01-16T16:30:00Z",
+  "version": "B",
+  "hook_text": "Every Portuguese captain had to pay this king.",
+  "script_first_line": "Every new Portuguese captain in Mozambique had to pay the Mutapa king."
+ },
+ {
+  "day": "2027-01-16",
+  "slot": "R3",
+  "slot_utc": "2027-01-16T23:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "Why did Portugal want African gold so badly? The answer is India."
+ },
+ {
+  "day": "2027-01-17",
+  "slot": "R1",
+  "slot_utc": "2027-01-17T12:30:00Z",
+  "version": "B",
+  "hook_text": "He baptised a king within weeks of arriving.",
+  "script_first_line": "In 1561, a Jesuit priest baptised the king of Monomotapa within weeks of arriving."
+ },
+ {
+  "day": "2027-01-17",
+  "slot": "R2",
+  "slot_utc": "2027-01-17T16:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "Why would an African king accept baptism after just a few weeks?"
+ },
+ {
+  "day": "2027-01-17",
+  "slot": "R3",
+  "slot_utc": "2027-01-17T23:30:00Z",
+  "version": "B",
+  "hook_text": "One priest's death gave Portugal its excuse for war.",
+  "script_first_line": "A priest's death in 1561 gave Portugal its excuse for war."
+ },
+ {
+  "day": "2027-01-18",
+  "slot": "R1",
+  "slot_utc": "2027-01-18T12:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "In 1571, Portugal sent an army to seize the gold of Monomotapa."
+ },
+ {
+  "day": "2027-01-18",
+  "slot": "R2",
+  "slot_utc": "2027-01-18T16:30:00Z",
+  "version": "B",
+  "hook_text": "Portugal expected gold veins waiting to be seized.",
+  "script_first_line": "Portugal expected to find rich gold veins waiting to be seized in Monomotapa."
+ },
+ {
+  "day": "2027-01-18",
+  "slot": "R3",
+  "slot_utc": "2027-01-18T23:30:00Z",
+  "version": "A",
+  "hook_text": "",
+  "script_first_line": "Why did Europeans take so long to conquer tropical Africa?"
+ }
+]

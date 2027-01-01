@@ -79,9 +79,10 @@
    ]
   },
   {
-   "text": "Full story in Season One, Episode Thirteen. What would you risk to save a library?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. What would you risk to save a library?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "risk",
     "library"
    ],

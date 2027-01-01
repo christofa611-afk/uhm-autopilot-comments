@@ -88,9 +88,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Eleven. How often is a war's excuse its real reason?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. How often is a war's excuse its real reason?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "excuse",
     "reason"
    ],
@@ -99,5 +100,6 @@
     "old sixteenth century Portuguese map of the African coast with compass roses, candlelight"
    ]
   }
- ]
+ ],
+ "hook_text": "One priest's death gave Portugal its excuse for war."
 }

@@ -89,9 +89,10 @@
    ]
   },
   {
-   "text": "Full story in Season One, Episode Thirteen. Faith, or politics?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Faith, or politics?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "faith",
     "politics"
    ],
@@ -100,5 +101,6 @@
     "group of West African scholars in white robes reading manuscripts in a courtyard, Timbuktu"
    ]
   }
- ]
+ ],
+ "hook_text": "He took the throne. He said God told him to."
 }

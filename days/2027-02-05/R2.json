@@ -112,9 +112,10 @@
    ]
   },
   {
-   "text": "Full story in Season Four, Episode Two. Which star do you know by name?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Which star do you know by name?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "star",
     "name"
    ],

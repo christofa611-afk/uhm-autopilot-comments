@@ -78,9 +78,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Two. What else might be missing from your textbooks?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. What else might be missing from your textbooks?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "missing",
     "textbooks"
    ],
@@ -89,5 +90,6 @@
     "small golden rhinoceros figurine made of thin gold foil, one horn, on dark velvet, museum lighting"
    ]
   }
- ]
+ ],
+ "hook_text": "Many South Africans never learned this kingdom existed."
 }

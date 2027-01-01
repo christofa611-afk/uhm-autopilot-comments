@@ -77,9 +77,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Four. Have you ever felt a building change your mood?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Have you ever felt a building change your mood?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "building",
     "mood"
    ],
@@ -88,5 +89,6 @@
     "conical stone tower inside the Great Enclosure of Great Zimbabwe, narrow passage, dramatic light"
    ]
   }
- ]
+ ],
+ "hook_text": "A passage only one person wide. Then the tower."
 }

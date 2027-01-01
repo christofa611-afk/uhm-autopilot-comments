@@ -90,9 +90,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Five. Should it go home?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Should it go home?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "go",
     "home"
    ],
@@ -101,5 +102,6 @@
     "grand colonial Cape Dutch mansion with white gables, Cape Town, nineteenth century"
    ]
   }
- ]
+ ],
+ "hook_text": "Cecil Rhodes kept a sacred Zimbabwean bird."
 }

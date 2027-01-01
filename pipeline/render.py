@@ -179,6 +179,10 @@ f"Style: AI,DejaVu Sans,{26 if REEL else 24},&H00E0E0E0,&H00FFFFFF,&H00000000,&H
 f"Style: Card,DejaVu Sans,{60 if REEL else 54},&H0040C8FF,&H00FFFFFF,&H00000000,&HA0000000,1,0,0,0,100,100,1,0,3,18,0,8,60,60,{560 if REEL else 120},1",
 "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
 GOLD = "{\\c&H40C8FF&}"; WHITE = "{\\c&HFFFFFF&}"
+HOOK = (S.get("hook_text") or "").strip()  # hook test version B: one full line held for HOOK_S
+HOOK_S = 3.0 if HOOK else 0.0
+if HOOK:
+    ass.append(f"Dialogue: 1,{ts(0)},{ts(HOOK_S)},Cap,,0,0,0,,{{\\fad(0,60)}}{HOOK.upper() if REEL else HOOK}")
 for seg, (st, en) in zip(S["segments"], seg_t):
     hl = {h.lower().strip(".,") for h in seg.get("highlight", [])}
     words = seg["text"].split()
@@ -199,7 +203,9 @@ for seg, (st, en) in zip(S["segments"], seg_t):
             parts.append((GOLD + w_ + WHITE) if is_hl else w_)
         txt = " ".join(parts)
         if REEL: txt = txt.upper()
-        ass.append(f"Dialogue: 1,{ts(t0)},{ts(t0+d)},Cap,,0,0,0,,{{\\fad(60,40)}}{txt}")
+        a0, a1 = max(t0, HOOK_S), t0 + d
+        if a1 > a0 and (a0 == t0 or a1 - a0 > 0.25):
+            ass.append(f"Dialogue: 1,{ts(a0)},{ts(a1)},Cap,,0,0,0,,{{\\fad(60,40)}}{txt}")
         t0 += d
     if seg.get("overlay"):
         ass.append(f"Dialogue: 2,{ts(st)},{ts(min(en, st+3.5))},Card,,0,0,0,,{{\\fad(150,150)}}{seg['overlay']}")

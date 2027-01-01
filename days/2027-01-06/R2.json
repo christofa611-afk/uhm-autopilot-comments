@@ -79,9 +79,10 @@
    ]
   },
   {
-   "text": "Full story in the Season One finale. Was this the end of the Sahel empires?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Was this the end of the Sahel empires?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "end",
     "empires"
    ],
@@ -90,5 +91,6 @@
     "sixteenth century Moroccan army with musketeers crossing the Sahara, camels, dust"
    ]
   }
- ]
+ ],
+ "hook_text": "They crossed the Sahara to end an empire."
 }

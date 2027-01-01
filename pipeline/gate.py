@@ -35,7 +35,7 @@ for k, m in meta.items():
     first = s["segments"][0]["text"].lower()
     if any(first.startswith(x) for x in SLOW): fails.append("slow opening")
     if not s["segments"][-1]["text"].strip().endswith("?"): fails.append("no open-loop question ending")
-    alltext = " ".join([x["text"] for x in s["segments"]] + [" ".join(x["shots"]) for x in s["segments"]] + [m["title"], m["caption"], m["pinned_comment"]]).lower()
+    alltext = " ".join([x["text"] for x in s["segments"]] + [" ".join(x["shots"]) for x in s["segments"]] + [m["title"], m["caption"], m["pinned_comment"], s.get("hook_text", "")]).lower()
     for pat in BAIT:
         if re.search(pat, alltext): fails.append("engagement bait: " + pat)
     for pat in GRAPHIC:

@@ -100,9 +100,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Twelve. How many wars were fought over legends?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. How many wars were fought over legends?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "wars",
     "legends"
    ],
@@ -111,5 +112,6 @@
     "sixteenth century Portuguese soldiers in morion helmets marching through African bush in heat, exhausted"
    ]
   }
- ]
+ ],
+ "hook_text": "Portugal expected gold veins waiting to be seized."
 }

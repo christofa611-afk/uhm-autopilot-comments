@@ -89,9 +89,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Seven. What does one small coin tell you about a whole economy?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. What does one small coin tell you about a whole economy?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "coin",
     "economy"
    ],
@@ -100,5 +101,6 @@
     "archaeologist brushing soil from a pottery fragment in a trench, southern Africa"
    ]
   }
- ]
+ ],
+ "hook_text": "A Swahili coast coin, found inside Great Zimbabwe."
 }

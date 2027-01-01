@@ -111,9 +111,10 @@
    ]
   },
   {
-   "text": "Full story in Season Four, Episode Six. Would you stay together or split up?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Would you stay together or split up?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "together",
     "split"
    ],

@@ -77,9 +77,10 @@
    ]
   },
   {
-   "text": "Full story in Season One, Episode Thirteen. How would you know if your history had been edited?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. How would you know if your history had been edited?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "history",
     "edited"
    ],
@@ -88,5 +89,6 @@
     "close up of a reed pen dipped in black ink beside a half-written page"
    ]
   }
- ]
+ ],
+ "hook_text": "Someone secretly rewrote this history."
 }

@@ -87,9 +87,10 @@
    ]
   },
   {
-   "text": "Full story in Season Four, Episode Eight. Would you go home or stay?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Would you go home or stay?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "home",
     "stay"
    ],

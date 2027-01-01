@@ -100,9 +100,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Ten. Who really held the power here?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Who really held the power here?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "power",
     "here"
    ],
@@ -111,5 +112,6 @@
     "southern African royal court in a stockade of wooden poles, king seated, attendants kneeling"
    ]
   }
- ]
+ ],
+ "hook_text": "Every Portuguese captain had to pay this king."
 }

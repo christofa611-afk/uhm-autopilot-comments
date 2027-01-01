@@ -91,9 +91,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Three. Would you stay, or move?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Would you stay, or move?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "stay",
     "move"
    ],
@@ -102,5 +103,6 @@
     "wide green Zimbabwean plateau with granite kopjes and msasa trees, golden hour"
    ]
   }
- ]
+ ],
+ "hook_text": "A gold kingdom was abandoned. Power moved north."
 }

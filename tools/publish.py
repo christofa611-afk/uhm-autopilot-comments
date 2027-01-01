@@ -87,3 +87,5 @@ for k, v in posted.items():
         plan.append({"label": f"{DAY} {k}", "slot_utc": v["slot_utc"], "post_id": v["post_id"], "text": meta[k]["pinned_comment"]})
 plan.sort(key=lambda x: x["slot_utc"])
 json.dump(plan, open("comments.json", "w"), indent=1, ensure_ascii=False)
+if os.path.exists("hooktest/plan.json"):
+    subprocess.run([sys.executable, "tools/hooklog.py"])

@@ -111,9 +111,10 @@
    ]
   },
   {
-   "text": "Season Five is coming. Which kingdom do you want us to explore first?",
+   "text": "Season Five is coming. Follow Untold History Mysteries for the true stories history books left out. Which kingdom do you want us to explore first?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "Season Five",
     "first"
    ],

@@ -90,9 +90,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Three. Could you build a city with only fire and stone?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. Could you build a city with only fire and stone?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "fire",
     "stone"
    ],
@@ -101,5 +102,6 @@
     "aerial view of the Great Enclosure of Great Zimbabwe, elliptical stone walls among green trees"
    ]
   }
- ]
+ ],
+ "hook_text": "They used fire to cut stone."
 }

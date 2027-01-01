@@ -89,9 +89,10 @@
    ]
   },
   {
-   "text": "Full story in Season Two, Episode Five. What symbol would you choose for your country?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. What symbol would you choose for your country?",
    "amb": "fire",
    "highlight": [
+    "follow",
     "symbol",
     "country"
    ],
@@ -100,5 +101,6 @@
     "carved soapstone bird on top of a stone pillar, Great Zimbabwe, dramatic sky"
    ]
   }
- ]
+ ],
+ "hook_text": "This national symbol was carved 800 years ago."
 }
