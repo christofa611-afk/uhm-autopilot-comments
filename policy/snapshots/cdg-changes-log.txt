@@ -1,0 +1,64 @@
+Title: CDG Corrections and adjustments | Transparency Center
+URL Source: https://transparency.meta.com/features/approach-to-ranking/cdgs-changes-corrections/
+[![Image 1: Meta](https://static.xx.fbcdn.net/rsrc.php/y9/r/tL_v571NdZ0.svg)](https://transparency.meta.com/)
+[Transparency Center](https://transparency.meta.com/)
+[Home](https://transparency.meta.com/)
+[Features](https://transparency.meta.com/features/)
+# Content Distribution Guidelines: Changes, corrections, and adjustments
+We summarize changes we’ve made to the [Content Distribution Guidelines](https://transparency.meta.com/features/approach-to-ranking/types-of-content-we-demote/) and detail any specific adjustments to the types of content we demote.
+7/2025: Removed fourteen guidelines and updated one
+This quarter, we made the following changes:
+* We removed the guidelines for Ad Farms, Links to Websites Requiring Unnecessary User Data, Low Quality Comments, Low Quality Events, Pages Predicted to be Spam, Sensationalist Health Content and Commercial Health Posts, Domains with Limited Original Content, Inauthentic Sharing, Links to Domains and Pages with High "Click-Gap", Unoriginal News Articles, Content Posted by Repeat Violators of Our Policies, Posts that Indicate Suspicious Virality, and Unsafe Reporting about Suicide.
+* We removed the guideline for Comments that are likely to be Reported or Hidden because because we take a [personalized ranking](https://transparency.meta.com/features/ranking-and-content/) approach to this type of content.
+* We updated the guideline for Content Likely Violating Our Community Standards to reflect our approach to terrorism.
+12/2024: Updated our guidelines for probable violating content
+This quarter, we made the following changes:
+* We updated the guideline for Content Likely Violating Our Community Standards to reflect our approach to spam.
+10/2024: Updated our guidelines for probable violating content
+This quarter, we made the following changes:
+* We updated the guideline for Content Likely Violating Our Community Standards because we have not utilized the demotion on fake accounts since 2022, and this update was missing from the change log.
+6/2024: Updated our guidelines for probable violating content
+This quarter, we made the following changes:
+* We updated the guideline for Content Likely Violating Our Community Standards to reflect our approach to scams.
+3/2024: Updated our guidelines for probable violating content
+This quarter, we made the following changes:
+* We updated the guideline for Content Likely Violating Our Community Standards to reflect our approach to Eating Disorder and Self Harm content
+12/2023: Updated our guidelines for inauthentic sharing
+This quarter, we made the following changes:
+* We updated the guideline for Inauthentic Sharing because we no longer demote posts to groups and link posts that have been shared at high frequency.
+10/2023: Removed three guidelines
+This quarter, we made the following changes:
+* We removed the guideline for Low Quality Videos, because we no longer reduce the distribution of these videos.
+* We removed the guideline for Pages Posting Unoriginal Videos, because we no longer reduce the distribution of these pages.
+* We removed the guideline for Content Borderline to the Community Standards, because we take a [personalized ranking](https://transparency.fb.com/features/ranking-and-content/) approach to this type of content.
+6/2023: Updated our guidelines for probable violating and borderline content
+This quarter we made the following changes _(note: individual changes to each guideline can be found in that guideline’s changelog)_:
+* We updated the guideline for [Content Borderline to the Community Standards](https://transparency.fb.com/features/approach-to-ranking/content-distribution-guidelines/content-borderline-to-the-community-standards/) because we no longer demote borderline vaccine content.
+* We updated the guideline for [Content Likely Violating our Community Standards](https://transparency.fb.com/features/approach-to-ranking/content-distribution-guidelines/content-likely-violating-our-community-standards/) because we no longer globally reduce the distribution of COVID-19 related content. See more details [here.](https://about.fb.com/news/2022/07/oversight-board-advise-covid-19-misinformation-measures/)
+3/2023: Removed one guideline
+This quarter we made the following changes _(note: individual changes to each guideline can be found in that guideline’s changelog)_:
+* We removed the guideline for Posts from Broadly Untrusted News Publishers, because we are no longer use it as a ranking signal.
+12/2022: Consolidated inauthentic behavior guidelines and clarified language around personalized demotions
+This quarter we made the following changes _(note: individual changes to each guideline can be found in that guideline’s changelog)_:
+* We consolidated three overlapping guidelines into one for improved clarity. Posts from People who Hypershare into Groups and Posts from Pages that Artificially Inflate Their Distribution are now part of the [Inauthentic Sharing](https://transparency.fb.com/features/approach-to-ranking/content-distribution-guidelines/inauthentic-sharing) guideline.
+* We updated the guideline for [Content Posted by Repeat Violators of our Policies](https://transparency.fb.com/features/approach-to-ranking/content-distribution-guidelines/content-posted-by-repeat-violators-of-our-policies) to include cases where we may take action on a single strike if it is a severe violation.
+* We updated language on the [Our Approach to Ranking](https://transparency.fb.com/features/ranking-and-content/) page under "Types of Content We Demote" to mention personalized demotions.
+9/2022: Removed three guidelines
+This quarter we made the following changes:
+* We removed the guideline for Links to Suspected Cloaking Domains, because we no longer reduce the distribution of these links.
+* We removed the guideline for Low Quality Browsing Experiences, because we no longer reduce the distribution of these links.
+* We removed the guideline for Posts from People who Likely Have Multiple Accounts, because this is already covered by the Community Standards.
+6/2022: Removed the guideline on the demotion of links to sexual or shocking landing pages and clarified language of several guidelines
+This quarter we made the following changes _(note: individual changes to each guideline can be found in that guideline’s changelog)_:
+* We removed the guideline for Links to Landing Pages Containing Sexual/Shocking Content, because we no longer reduce the distribution of these links.
+* We made minor edits to the language of several guidelines to provide more clarity on what content is demoted and why.
+3/2022: Updated our guideline for content likely violating our Community Standards and removed a guideline affecting news articles lacking clear authorship
+This quarter we made the following changes _(note: individual changes to each guideline can be found in that guideline’s changelog)_:
+* We updated the guideline for [Content Likely Violating our Community Standards](https://transparency.fb.com/features/approach-to-ranking/content-distribution-guidelines/content-likely-violating-our-community-standards/) to include new demotions on false claims about Covid-19 and posts containing restricted goods or services.
+* We deprecated the guideline for News Articles Lacking Transparent Authorship, because we no longer reduce the distribution of news articles that do not have an authorship byline.
+12/2021: Revised our definitions of content we identify as borderline and likely violating our Community Standards, as well as sensational health and unoriginal video content
+This quarter we made the following changes _(note: individual changes to each guideline can be found in that guideline’s changelog)_:
+* We updated the guideline for [Content Likely Violating our Community Standards](https://transparency.fb.com/features/approach-to-ranking/content-distribution-guidelines/content-likely-violating-our-community-standards/) to include new demotions on violence and incitement, bullying and harassment, and spam from public groups.
+* We made changes to [Content Borderline to the Community Standards](https://transparency.fb.com/features/approach-to-ranking/content-distribution-guidelines/content-borderline-to-the-community-standards/) to include new demotions that focus on hostile speech, and removed language around violence-inducing conspiracy networks because this content is no longer reduced, it is removed.
+* We changed the text of the guideline on [Sensationalist Health Content and Commercial Health Posts](https://transparency.fb.com/features/approach-to-ranking/content-distribution-guidelines/sensationalist-health-content-commercial-health-posts/) to more accurately reflect the demotions that the guideline represents.
+* We added a new guideline, [Pages Posting Unoriginal Videos](https://transparency.fb.com/features/approach-to-ranking/content-distribution-guidelines/pages-posting-unoriginal-videos/), to summarize new demotions that act on pages posting videos that are not primarily filmed or produced by the Page.

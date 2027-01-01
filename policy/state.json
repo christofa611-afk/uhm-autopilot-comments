@@ -1,0 +1,27 @@
+{
+ "cdg-changes-log": {
+  "hash": "24006027754fe9468b9ea7730a8f88d97812ba40e4ed7579f740c2d5f65edfdd",
+  "checked": "2027-01-01",
+  "url": "https://transparency.meta.com/features/approach-to-ranking/cdgs-changes-corrections/"
+ },
+ "types-of-content-we-demote": {
+  "hash": "7e36400d19003f1dab73620cac3e07ea18bc4c5a9106981efdbe83f8b49ff9da",
+  "checked": "2027-01-01",
+  "url": "https://transparency.meta.com/features/approach-to-ranking/types-of-content-we-demote/"
+ },
+ "engagement-bait": {
+  "hash": "5cf3540d5e85423b82d824c29cfb093e753508f283da290a9109e12938202e15",
+  "checked": "2027-01-01",
+  "url": "https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/"
+ },
+ "low-quality-content": {
+  "hash": "307c3d61a7c7434b4f2c6191a1ed92cffe1b628d7cf8e6c4b503c8c6e708adf8",
+  "checked": "2027-01-01",
+  "url": "https://transparency.meta.com/enforcement/taking-action/repeatedly-posting-low-quality-content/"
+ },
+ "community-standards": {
+  "hash": "972b9d352048e8014e47f70f0d65bdacaaacc1293ed146c79fd71216510ff9ef",
+  "checked": "2027-01-01",
+  "url": "https://transparency.meta.com/policies/community-standards/"
+ }
+}

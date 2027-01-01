@@ -1,0 +1,17 @@
+Title: Types of content we demote | Transparency Center
+URL Source: https://transparency.meta.com/features/approach-to-ranking/types-of-content-we-demote/
+Types of Content We Demote
+Similar to how our Community Standards indicate the types of content that we don’t allow on Facebook, our Content Distribution Guidelines describe the types of content we think may either be problematic or low quality, so we reduce its distribution in Feed for everyone. These reductions, also called demotions, are rooted in our commitment to the values of Responding to People’s Direct Feedback, Incentivizing Publishers to Invest in High-Quality Content, and Fostering a Safer Community. We want people to be able to enjoy and share content without being disrupted by problematic or low quality content.
+Reduced distribution may vary depending on the number of times the poster or commenter has violated our rules previously, the degree of confidence of our systems' predictions, among other things. While the majority of our reduced distribution enforcements are applied around the world equally, we also recognize that in certain situations we cannot always take a one-size-fits-all approach to enforcement. For example, we may [temporarily adjust our enforcements](https://transparency.meta.com/features/systems-in-response-to-heightened-risk/) in a specific region or during a critical event.
+Additionally, Facebook uses personalized ranking in various ways. Of note, we use personalization to reduce the distribution of content that doesn’t violate our policies but may get close. For example, we may reduce the distribution of “borderline” content, such as a photo of a person posing in a sexually suggestive manner, speech that includes profanity, borderline hate speech, or gory images. We make this content less visible for those who prefer not to see it. Read more about our personalized ranking approach [here](https://transparency.meta.com/features/ranking-and-content/).
+As these guidelines develop, we will continue to provide transparency about how we define and treat problematic or low quality content. A summary of updates we make to the Guidelines can be found on our [Changes, Corrections and Adjustments](https://transparency.meta.com/features/approach-to-ranking/cdgs-changes-corrections/) page.
+Responding to People’s Direct Feedback
+We’re always eager to receive people’s feedback about what they do and don’t like seeing on Facebook and make changes to Feed in response.
+* [Clickbait Links](https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/clickbait-links/)
+* [Engagement Bait](https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/)
+Incentivizing Creators to Invest in High-Quality and Accurate Content
+We want people to have interesting, new material to engage with in the long term, so we create incentives that encourage the creation of this type of content.
+* [Fact-Checked Misinformation](https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/misinformation/)
+Fostering a Safer Community
+Some content may be problematic for our community, whether or not it’s intended that way. We make this content difficult to encounter for people who aren’t actively trying to see it.
+* [Content Likely Violating Our Community Standards](https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/content-likely-violating-our-community-standards/)

@@ -1,0 +1,8 @@
+Title: Repeatedly posting low-quality content | Transparency Center
+URL Source: https://transparency.meta.com/enforcement/taking-action/repeatedly-posting-low-quality-content/
+To foster more authentic engagement, we demote posts from accounts, Pages and publishers that repeatedly share engagement bait or unoriginal or repurposed content.
+Accounts and Pages repeatedly posting engagement bait
+When accounts and Pages repeatedly post [engagement bait](https://www.facebook.com/business/help/259911614709806?id=208060977200861), it creates a low-quality experience. To help us minimize this and promote meaningful conversations, we’ve reviewed and categorized hundreds of thousands of engagement bait posts over the years. These reviews have helped our technology detect different types of engagement bait, and demote posts that repeatedly use engagement bait to artificially gain reach in News Feed.
+When publishers repeatedly post unoriginal or repurposed content from other sources, without adding new value, we demote it. If publishers continue to post this content, we implement new demotions for a set period of time to encourage publishers to comply with our standards.
+Publishers repeatedly posting unoriginal or repurposed content
+While many engagement bait posts try to boost content that’s irrelevant or meaningless, others can benefit people. This includes posts that circulate a missing child report, raise money for a cause or ask for travel tips. We know this content drives authentic engagement, so we’ve extensively trained our technology to avoid demoting posts like calls for help, advice or recommendations. We will continue to refine our technology over time to avoid false positives.

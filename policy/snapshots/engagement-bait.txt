@@ -1,0 +1,6 @@
+Title: Engagement Bait | Transparency Center
+URL Source: https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/
+Warning: This page maybe requiring CAPTCHA, please make sure you are authorized to access this page.
+**What:**Posts that explicitly request engagement (such as votes, shares, comments, tags, likes, or other reactions) for purposes other than a specific call to action (such as seeking help to find missing people or property, raising money, or sharing a petition) on Facebook. For example, this does not include posts that ask people to engage in order to show they do or do not support an issue, or to share time-sensitive information regarding natural disasters and life-threatening events.
+**Why:**Feedback shows people dislike spammy posts on Facebook that ask them to interact by liking, sharing, commenting, and taking other actions on posts.
+![Image 1: Engagement bait](https://lookaside.fbsbx.com/elementpath/media/?media_id=538547707208524&version=1754894048&transcode_extension=webp)
