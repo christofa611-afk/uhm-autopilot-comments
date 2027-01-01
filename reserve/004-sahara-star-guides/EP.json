@@ -1,7 +1,7 @@
 {
- "id": "S04E02_EP",
+ "id": "UF04_EP",
  "kind": "episode",
- "series_tag": "S04 • EP. 02",
+ "series_tag": "Untold Files • No. 04",
  "segments": [
   {
    "text": "In the Sahara at night, there are no roads, no signs and no lights. Yet for centuries, caravans crossed it in the dark and arrived exactly where they meant to. Their map was the sky.",
@@ -30,7 +30,7 @@
    ]
   },
   {
-   "text": "Last episode, Ibn Battuta crossed the Sahara behind a half-blind guide who knew the way better than anyone. Today we try to understand what was in that guide's head.",
+   "text": "In 1352, the traveler Ibn Battuta crossed the Sahara behind a guide who was blind in one eye, and who still knew the way better than anyone. Today we try to understand what was in the heads of guides like him.",
    "amb": "fire",
    "highlight": [
     "Ibn Battuta",
@@ -57,7 +57,7 @@
    ]
   },
   {
-   "text": "But travelling at night removes the landmarks you can see by day. So the stars became the main guide.",
+   "text": "But traveling at night removes the landmarks you can see by day. So the stars became the main guide.",
    "amb": "fire",
    "highlight": [
     "landmarks",
@@ -70,7 +70,7 @@
    ]
   },
   {
-   "text": "A note on sources. Much of this knowledge was passed down orally, not written. We rely on traveller accounts, Arabic star texts, and modern studies with Tuareg and other Saharan guides.",
+   "text": "A note on sources. Much of this knowledge was passed down orally, not written. We rely on traveler accounts, Arabic star texts, and modern studies with Tuareg and other Saharan guides.",
    "amb": "wind",
    "highlight": [
     "orally",
@@ -149,7 +149,7 @@
    ]
   },
   {
-   "text": "In the southern Sahara, guides also watched southern stars, like Canopus, the second brightest star in the night sky, which rises low in the south and was famous among Arab travellers as Suhail.",
+   "text": "In the southern Sahara, guides also watched southern stars, like Canopus, the second brightest star in the night sky, which rises low in the south and was famous among Arab travelers as Suhail.",
    "amb": "fire",
    "highlight": [
     "Canopus",
@@ -162,7 +162,7 @@
    ]
   },
   {
-   "text": "Saharan peoples had their own names for stars and constellations, often linked to camels, journeys and seasons. The Tuareg, for example, have names for groups of stars that guide travellers.",
+   "text": "Saharan peoples had their own names for stars and constellations, often linked to camels, journeys and seasons. The Tuareg, for example, have names for groups of stars that guide travelers.",
    "amb": "fire",
    "highlight": [
     "names",
@@ -215,7 +215,7 @@
    "overlay": "ACT THREE • READING THE LAND"
   },
   {
-   "text": "Guides also used fixed landmarks wherever they existed: a distinctive rock, a mountain on the horizon, an old well, or small piles of stones left by earlier travellers to mark the route.",
+   "text": "Guides also used fixed landmarks wherever they existed: a distinctive rock, a mountain on the horizon, an old well, or small piles of stones left by earlier travelers to mark the route.",
    "amb": "wind",
    "highlight": [
     "landmarks",
@@ -241,7 +241,7 @@
    ]
   },
   {
-   "text": "Sand colour, texture and the type of stones underfoot changed between regions. Guides were said to taste or smell sand to know where they were. Some accounts may be exaggerated, but the idea of reading the ground closely is real.",
+   "text": "Sand color, texture and the type of stones underfoot changed between regions. Guides were said to taste or smell sand to know where they were. Some accounts may be exaggerated, but the idea of reading the ground closely is real.",
    "amb": "wind",
    "highlight": [
     "colour",
@@ -280,7 +280,7 @@
    ]
   },
   {
-   "text": "Modern researchers who have travelled with Saharan guides describe extraordinary accuracy. Guides can find small wells and camps across featureless terrain after days of travel.",
+   "text": "Modern researchers who have traveled with Saharan guides describe extraordinary accuracy. Guides can find small wells and camps across featureless terrain after days of travel.",
    "amb": "fire",
    "highlight": [
     "researchers",
@@ -307,7 +307,7 @@
    ]
   },
   {
-   "text": "Is it instinct? No. It is knowledge, built over a lifetime and passed down through generations. A guide began learning as a child, travelling with elders, memorising routes, stars, wells and landmarks.",
+   "text": "Is it instinct? No. It is knowledge, built over a lifetime and passed down through generations. A guide began learning as a child, traveling with elders, memorizing routes, stars, wells and landmarks.",
    "amb": "wind",
    "highlight": [
     "instinct",
@@ -320,7 +320,7 @@
    ]
   },
   {
-   "text": "Today, many travellers use GPS. Yet some guides warn that GPS can fail, batteries can die, and devices cannot tell you which well is dry this season. Human knowledge still matters.",
+   "text": "Today, many travelers use GPS. Yet some guides warn that GPS can fail, batteries can die, and devices cannot tell you which well is dry this season. Human knowledge still matters.",
    "amb": "fire",
    "highlight": [
     "GPS",
@@ -357,20 +357,6 @@
     "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette",
     "Tuareg men in indigo robes riding camels across the Sahara at dawn"
    ]
-  },
-  {
-   "text": "Next episode, a legend. Around 525 BCE, an entire Persian army is said to have marched into the Egyptian desert and vanished in a sandstorm. Did it happen?",
-   "amb": "wind",
-   "highlight": [
-    "525",
-    "Persian",
-    "vanished"
-   ],
-   "shots": [
-    "Sahara sand dunes shaped by the wind with long ripples, low sun",
-    "night sky full of stars over Sahara dunes, Milky Way, a lone camel silhouette"
-   ],
-   "overlay": "NEXT • THE LOST ARMY"
   },
   {
    "text": "If real history grips you more than fiction, follow Untold History Mysteries.",
