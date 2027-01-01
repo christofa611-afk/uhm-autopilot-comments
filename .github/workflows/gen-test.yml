@@ -1,0 +1,34 @@
+name: Test script generation (no publishing)
+on:
+  workflow_dispatch: {}
+permissions:
+  contents: write
+  models: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Model endpoint check (prints status only)
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          for m in openai/gpt-4.1 openai/gpt-4o-mini; do
+            curl -s -m 120 -o /tmp/r.txt -w "$m HTTP %{http_code} %{content_type}\n" https://models.github.ai/inference/chat/completions \
+              -H "Authorization: Bearer $GITHUB_TOKEN" -H "Content-Type: application/json" -H "Accept: application/vnd.github+json" \
+              -d "{\"model\":\"$m\",\"messages\":[{\"role\":\"user\",\"content\":\"Reply with the word ready.\"}]}"
+            head -c 300 /tmp/r.txt; echo
+          done
+      - name: Generate into gen-test/ only
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/generate.py --test || true
+      - name: Save to the gen-test branch
+        run: |
+          mkdir -p gen-test gen-reports
+          git config user.name "uhm-bot"; git config user.email "uhm-bot@users.noreply.github.com"
+          git checkout -q -B gen-test
+          git add -f gen-test gen-reports; git commit -qm "Generation test" || true
+          git push -q -f origin gen-test
