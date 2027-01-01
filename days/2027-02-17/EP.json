@@ -4,418 +4,337 @@
  "series_tag": "S04 • EP. 14",
  "segments": [
   {
-   "text": "Fourteen journeys. Deserts, oceans and rivers. Some travellers came home, and some never did. And in almost every story, survival came down to one decision made before the danger arrived.",
+   "text": "In the 1930s, a linguist recorded an elderly woman in coastal Georgia singing a short song. Nobody around her knew what the words meant. Sixty years later, researchers found the same song, still sung, in a village in Sierra Leone.",
    "amb": "wind",
    "highlight": [
-    "fourteen",
-    "survival",
-    "one decision"
+    "song",
+    "Sierra Leone"
    ],
    "shots": [
-    "camel caravan crossing Sahara dunes at sunset, wide shot",
-    "Swahili dhow with a triangular sail on the Indian Ocean at sunrise"
+    "1930s linguist with a disc recording machine interviewing an elderly woman on a porch, painterly",
+    "elderly African American woman singing on a porch in coastal Georgia, 1930s, painterly"
+   ],
+   "overlay": "ACT ONE • THE COAST"
+  },
+  {
+   "text": "The woman was Gullah Geechee, part of a community on the coast of South Carolina and Georgia that kept more of Africa alive than almost anywhere else in the United States.",
+   "amb": "fire",
+   "highlight": [
+    "Gullah Geechee"
+   ],
+   "shots": [
+    "Sea Islands of South Carolina with marsh grass, tidal creeks and live oaks draped in moss",
+    "elderly African American woman singing on a porch in coastal Georgia, 1930s, painterly"
    ]
   },
   {
-   "text": "Today, we find out what those decisions had in common.",
-   "amb": "fire",
-   "highlight": [
-    "decisions",
-    "common"
-   ],
-   "shots": [
-    "old map of Africa with sea routes and caravan routes drawn, candlelight",
-    "night sky full of stars over Sahara dunes with a camel caravan silhouette"
-   ]
-  },
-  {
-   "text": "This is the finale of Against the Odds. We will go back through the season and pull out the lessons that repeat, because they repeat for a reason.",
-   "amb": "fire",
-   "highlight": [
-    "finale",
-    "lessons",
-    "repeat"
-   ],
-   "shots": [
-    "old map of Africa with sea routes and caravan routes drawn, candlelight",
-    "historian writing notes at a desk with old books and maps, lamplight"
-   ],
-   "overlay": "ACT ONE • TRUST THE PEOPLE WHO KNOW"
-  },
-  {
-   "text": "A quick note on sources. Across this season we used travellers' accounts, ships' records, royal chronicles and modern research. Where a story was legend or debated, like Cambyses' lost army, we said so.",
+   "text": "This is our season finale. We began with Juan Garrido in 1513 and followed Africans and their descendants across the Atlantic. We end with a question: how did Africa stay alive in America?",
    "amb": "wind",
    "highlight": [
-    "sources",
-    "chronicles",
-    "debated"
+    "season finale",
+    "1513"
    ],
    "shots": [
-    "historian writing notes at a desk with old books and maps, lamplight",
-    "old map of Africa with sea routes and caravan routes drawn, candlelight"
+    "map of the Atlantic linking Sierra Leone and the South Carolina coast, candlelight",
+    "historian reading old recordings and transcripts at a desk, lamplight"
    ]
   },
   {
-   "text": "Lesson one: trust local knowledge. Ibn Battuta crossed the Sahara with a hired guide, and travellers depended on scouts sent ahead to the wells. Without them, the desert was a trap.",
+   "text": "The Gullah Geechee live in the Lowcountry, the coastal strip from North Carolina to northern Florida, and on the Sea Islands offshore. Gullah is the name more often used in South Carolina, Geechee in Georgia.",
+   "amb": "fire",
+   "highlight": [
+    "Lowcountry",
+    "Sea Islands"
+   ],
+   "shots": [
+    "Sea Islands of South Carolina with marsh grass, tidal creeks and live oaks draped in moss",
+    "small wooden praise house on a Sea Island at dusk"
+   ]
+  },
+  {
+   "text": "In the 1700s this coast became one of the richest places in British North America, because of rice. Rice fields needed complex systems of dikes, gates and canals, and huge amounts of labor.",
    "amb": "wind",
    "highlight": [
-    "local knowledge",
-    "guide",
-    "wells"
+    "rice",
+    "dikes"
    ],
    "shots": [
-    "Tuareg guide in indigo veil reading the desert horizon",
-    "camel caravan crossing Sahara dunes at sunset, wide shot"
+    "flooded rice fields in the South Carolina Lowcountry with workers, eighteenth century, painterly",
+    "Sea Islands of South Carolina with marsh grass, tidal creeks and live oaks draped in moss"
    ]
   },
   {
-   "text": "The star navigators of the Sahara, and the pilots of the Indian Ocean, held knowledge built over generations. They read the sky, the wind and the sand the way we read a map.",
+   "text": "Planters valued Africans from the rice-growing regions of West Africa, from Senegambia to Sierra Leone, sometimes called the Rice Coast. Some historians argue that enslaved Africans brought the knowledge that made Carolina rice possible. Others think that is overstated. The debate continues.",
    "amb": "fire",
    "highlight": [
-    "star navigators",
-    "pilots",
-    "generations"
+    "Rice Coast",
+    "debate"
    ],
    "shots": [
-    "night sky full of stars over Sahara dunes with a camel caravan silhouette",
-    "Swahili dhow with a triangular sail on the Indian Ocean at sunrise"
+    "rice fields in Sierra Leone with farmers working, green hills",
+    "flooded rice fields in the South Carolina Lowcountry with workers, eighteenth century, painterly"
    ]
   },
   {
-   "text": "And when outsiders searched for the end of the Niger, they paid with their lives for a route that the river's own people already knew.",
+   "text": "On the isolated islands, enslaved people often far outnumbered white residents, and many plantations were run by overseers. That isolation, cruel as it was, allowed African languages and customs to blend and survive.",
    "amb": "wind",
    "highlight": [
-    "outsiders",
-    "Niger",
-    "already knew"
+    "isolation",
+    "survive"
    ],
    "shots": [
-    "the Niger River flowing wide through the Sahel at sunset, aerial view",
-    "historian writing notes at a desk with old books and maps, lamplight"
+    "Sea Islands of South Carolina with marsh grass, tidal creeks and live oaks draped in moss",
+    "flooded rice fields in the South Carolina Lowcountry with workers, eighteenth century, painterly"
+   ],
+   "overlay": "ACT TWO • THE LANGUAGE"
+  },
+  {
+   "text": "The result was Gullah, a creole language. It is based on English, but its sounds, grammar and many words have African roots.",
+   "amb": "fire",
+   "highlight": [
+    "creole",
+    "African roots"
+   ],
+   "shots": [
+    "handwritten notes of Gullah words beside African words, lamplight",
+    "Sea Islands of South Carolina with marsh grass, tidal creeks and live oaks draped in moss"
    ]
   },
   {
-   "text": "Even the great legend of the season, the Persian army said to have vanished in the sand, is a warning about the desert more than a documented event. People who did not know the land were the ones who disappeared from the record.",
+   "text": "For a long time, outsiders dismissed it as broken English. Then an African American linguist named Lorenzo Dow Turner spent years recording Gullah speakers.",
    "amb": "wind",
    "highlight": [
-    "legend",
-    "warning",
-    "record"
+    "Lorenzo Dow Turner"
    ],
    "shots": [
-    "camel caravan crossing Sahara dunes at sunset, wide shot",
-    "historian writing notes at a desk with old books and maps, lamplight"
+    "1930s linguist with a disc recording machine interviewing an elderly woman on a porch, painterly",
+    "handwritten notes of Gullah words beside African words, lamplight"
    ]
   },
   {
-   "text": "The pattern is clear. The people who survived were usually the ones who listened to those who lived there.",
+   "text": "In 1949 he published Africanisms in the Gullah Dialect. He identified thousands of words and personal names linked to African languages, including Mende, Vai, Wolof, Kikongo, Yoruba and others.",
    "amb": "fire",
    "highlight": [
-    "pattern",
-    "survived",
-    "listened"
+    "1949",
+    "thousands of words"
    ],
    "shots": [
-    "Tuareg guide in indigo veil reading the desert horizon",
-    "desert well with travellers drawing water by rope, Sahara"
+    "handwritten notes of Gullah words beside African words, lamplight",
+    "1930s linguist with a disc recording machine interviewing an elderly woman on a porch, painterly"
    ]
   },
   {
-   "text": "Local knowledge was also shared knowledge. Guides taught apprentices, pilots taught younger sailors, and families passed down the location of wells. It was a library without books.",
-   "amb": "fire",
-   "highlight": [
-    "shared",
-    "apprentices",
-    "library"
-   ],
-   "shots": [
-    "Tuareg guide in indigo veil reading the desert horizon",
-    "night sky full of stars over Sahara dunes with a camel caravan silhouette"
-   ]
-  },
-  {
-   "text": "Lesson two: timing beats strength. Swahili and Arab sailors did not fight the monsoon. They waited for it, and let the season carry them across the ocean and home again.",
+   "text": "Some Gullah words entered American English. Many scholars link goober, for peanut, to Kikongo, and gumbo to Bantu words for okra.",
    "amb": "wind",
    "highlight": [
-    "timing",
-    "monsoon",
-    "waited"
+    "goober",
+    "gumbo"
    ],
    "shots": [
-    "Swahili dhow with a triangular sail on the Indian Ocean at sunrise",
-    "old map of Africa with sea routes and caravan routes drawn, candlelight"
-   ],
-   "overlay": "ACT TWO • TIMING"
-  },
-  {
-   "text": "Songhai used the same idea on the Niger. When floods stopped armies on land, its canoe fleets moved. When the dry season came, its cavalry rode.",
-   "amb": "fire",
-   "highlight": [
-    "Songhai",
-    "floods",
-    "cavalry"
-   ],
-   "shots": [
-    "fleet of long wooden war canoes with paddlers on the Niger River, fifteenth century West Africa",
-    "the Niger River flowing wide through the Sahel at sunset, aerial view"
+    "bowl of red rice and okra stew on a wooden table in the Lowcountry",
+    "handwritten notes of Gullah words beside African words, lamplight"
    ]
   },
   {
-   "text": "Caravans did the same, crossing in the cooler months and moving between wells on careful schedules. The calendar was as important as the camel.",
+   "text": "Gullah culture also kept material traditions. The sweetgrass basket is the most famous. It is made by coiling bundles of grass and binding them with strips of palm.",
+   "amb": "fire",
+   "highlight": [
+    "sweetgrass basket"
+   ],
+   "shots": [
+    "Gullah woman weaving a sweetgrass basket on a roadside stand in Mount Pleasant, South Carolina",
+    "coiled fanner basket used to winnow rice, close-up, warm light"
+   ],
+   "overlay": "ACT THREE • THE BASKETS AND THE SONG"
+  },
+  {
+   "text": "On the plantations, large flat baskets called fanners were used to toss rice in the air, so the wind blew the husks away. Very similar baskets are still made in Senegal and Sierra Leone.",
    "amb": "wind",
    "highlight": [
-    "cooler months",
-    "schedules",
-    "calendar"
+    "fanners",
+    "Senegal"
    ],
    "shots": [
-    "camel caravan crossing Sahara dunes at sunset, wide shot",
-    "desert well with travellers drawing water by rope, Sahara"
+    "coiled fanner basket used to winnow rice, close-up, warm light",
+    "rice fields in Sierra Leone with farmers working, green hills"
    ]
   },
   {
-   "text": "The lesson for anyone, in any age, is the same. Strength helps, but knowing when to move and when to wait often matters more.",
+   "text": "Today, sweetgrass baskets are sold at roadside stands near Charleston, and some hang in the Smithsonian.",
    "amb": "fire",
    "highlight": [
-    "strength",
-    "move",
-    "wait"
+    "Charleston",
+    "Smithsonian"
    ],
    "shots": [
-    "night sky full of stars over Sahara dunes with a camel caravan silhouette",
-    "fleet of long wooden war canoes with paddlers on the Niger River, fifteenth century West Africa"
+    "Gullah woman weaving a sweetgrass basket on a roadside stand in Mount Pleasant, South Carolina",
+    "Sea Islands of South Carolina with marsh grass, tidal creeks and live oaks draped in moss"
    ]
   },
   {
-   "text": "Lesson three: know when to turn back. In 1488, Bartolomeu Dias rounded the southern tip of Africa, but his exhausted crew pushed him to return. He listened, and the ships survived.",
-   "amb": "fire",
-   "highlight": [
-    "turn back",
-    "Dias",
-    "survived"
-   ],
-   "shots": [
-    "stormy seas off the Cape of Good Hope with a Portuguese caravel, 1488",
-    "old map of Africa with sea routes and caravan routes drawn, candlelight"
-   ],
-   "overlay": "ACT THREE • HARD CHOICES"
-  },
-  {
-   "text": "Zheng He's great fleets reached East Africa and then went home. Within a few decades, the Ming court stopped the voyages. Exploration always carried a cost someone had to accept.",
+   "text": "Now, back to the song. In the 1930s, Turner recorded Amelia Dawley in Harris Neck, Georgia. She sang five lines in a language no one nearby understood.",
    "amb": "wind",
    "highlight": [
-    "Zheng He",
-    "home",
-    "cost"
+    "Amelia Dawley",
+    "five lines"
    ],
    "shots": [
-    "huge Chinese treasure ship with red sails off the East African coast, fifteenth century",
-    "Swahili dhow with a triangular sail on the Indian Ocean at sunrise"
+    "elderly African American woman singing on a porch in coastal Georgia, 1930s, painterly",
+    "1930s linguist with a disc recording machine interviewing an elderly woman on a porch, painterly"
    ]
   },
   {
-   "text": "The survivors of the São João in 1552 faced the hardest choice of the season: stay together and move slowly, or split up and risk the coast alone. The accounts show both choices carried terrible risks.",
+   "text": "Turner recognized some words as Mende, a language of Sierra Leone. But the meaning remained unclear for decades.",
    "amb": "fire",
    "highlight": [
-    "São João",
-    "together",
-    "split"
+    "Mende"
    ],
    "shots": [
-    "survivors walking along a wild South African coastline, distant figures, 1552",
-    "old map of Africa with sea routes and caravan routes drawn, candlelight"
+    "handwritten notes of Gullah words beside African words, lamplight",
+    "1930s linguist with a disc recording machine interviewing an elderly woman on a porch, painterly"
    ]
   },
   {
-   "text": "And Fernão Lopes, alone on St Helena, chose to stay on the island rather than return to a life he could not face. Survival is not always about going home.",
+   "text": "In the 1990s, the anthropologist Joseph Opala, the ethnomusicologist Cynthia Schmidt and the linguist Tazieff Koroma searched Mende villages for the song.",
    "amb": "wind",
    "highlight": [
-    "Fernão Lopes",
-    "St Helena",
-    "going home"
+    "1990s",
+    "searched"
    ],
    "shots": [
-    "remote volcanic island of St Helena rising from the Atlantic",
-    "historian writing notes at a desk with old books and maps, lamplight"
+    "village of Senehun Ngola in Sierra Leone with thatched houses and palms",
+    "historian reading old recordings and transcripts at a desk, lamplight"
    ]
   },
   {
-   "text": "Each of these choices was made with incomplete information. That is what makes them so human. Nobody in these stories knew how their journey would end when they made their decision.",
+   "text": "In the village of Senehun Ngola, they found a woman named Baindu Jabati who knew it. It was a funeral song, sung by women at a grave. Her grandmother had taught it to her.",
    "amb": "fire",
    "highlight": [
-    "incomplete",
-    "human",
-    "decision"
+    "Senehun Ngola",
+    "funeral song"
    ],
    "shots": [
-    "survivors walking along a wild South African coastline, distant figures, 1552",
-    "stormy seas off the Cape of Good Hope with a Portuguese caravel, 1488"
-   ]
+    "elderly Mende woman singing in a village in Sierra Leone, modern",
+    "village of Senehun Ngola in Sierra Leone with thatched houses and palms"
+   ],
+   "overlay": "ACT FOUR • THE RETURN"
   },
   {
-   "text": "Lesson four: rules that share resources keep people alive. The water laws of the desert gave travellers a right to drink, even at wells that belonged to others.",
-   "amb": "fire",
-   "highlight": [
-    "water laws",
-    "right",
-    "wells"
-   ],
-   "shots": [
-    "desert well with travellers drawing water by rope, Sahara",
-    "camel caravan crossing Sahara dunes at sunset, wide shot"
-   ],
-   "overlay": "ACT FOUR • SHARED RULES"
-  },
-  {
-   "text": "Agadez grew as a crossroads because traders could trust the protection and the customs there. Mai Idris Alooma's pilgrimage from Bornu linked his kingdom to the wider Islamic world.",
+   "text": "In 1997, Amelia Dawley's daughter, Mary Moran, who had learned the song from her mother, traveled to Sierra Leone. The villagers greeted her with the song. The two families sang it together.",
    "amb": "wind",
    "highlight": [
-    "Agadez",
-    "protection",
-    "Bornu"
+    "1997",
+    "Mary Moran"
    ],
    "shots": [
-    "mud-brick minaret of Agadez rising over the town, Niger",
-    "pilgrim caravan with banners crossing the desert toward Mecca, sixteenth century"
+    "African American family greeted by villagers with songs in Sierra Leone, 1997",
+    "elderly Mende woman singing in a village in Sierra Leone, modern"
    ]
   },
   {
-   "text": "In the harshest places on Earth, hospitality was not a luxury. It was a survival system. A traveller you helped today might be the one who helped you next year.",
+   "text": "It was a song that had crossed the Atlantic in the memory of captives, probably in the 1700s, and survived for about two hundred years in one Georgia family. The story was told in the documentary The Language You Cry In.",
    "amb": "fire",
    "highlight": [
-    "hospitality",
-    "survival system",
-    "helped"
+    "two hundred years",
+    "The Language You Cry In"
    ],
    "shots": [
-    "desert well with travellers drawing water by rope, Sahara",
-    "Tuareg guide in indigo veil reading the desert horizon"
+    "map of the Atlantic linking Sierra Leone and the South Carolina coast, candlelight",
+    "elderly African American woman singing on a porch in coastal Georgia, 1930s, painterly"
    ]
   },
   {
-   "text": "Those rules were enforced by reputation. A clan that refused water to a stranger would be remembered for it, and might be refused in turn.",
+   "text": "Sierra Leone and the Gullah have other links. In 1988 Sierra Leone's president visited the Sea Islands, and in 1989 Gullah leaders made a homecoming visit to Sierra Leone.",
    "amb": "wind",
    "highlight": [
-    "reputation",
-    "refused",
-    "remembered"
+    "1988",
+    "homecoming"
    ],
    "shots": [
-    "Tuareg guide in indigo veil reading the desert horizon",
-    "desert well with travellers drawing water by rope, Sahara"
+    "historic Penn School buildings on St. Helena Island, South Carolina, with oak trees",
+    "village of Senehun Ngola in Sierra Leone with thatched houses and palms"
    ]
   },
   {
-   "text": "So what did all fourteen stories have in common? Preparation, patience, humility and cooperation. None of them depended on luck alone, even when luck played its part.",
+   "text": "On St. Helena Island, the Penn School opened in 1862, during the Civil War, to teach people who had just been freed. It later became the Penn Center, a home for Gullah history, and in the 1960s Martin Luther King Jr. held planning retreats there.",
    "amb": "wind",
    "highlight": [
-    "preparation",
-    "patience",
-    "cooperation"
+    "1862",
+    "Martin Luther King Jr."
    ],
    "shots": [
-    "old map of Africa with sea routes and caravan routes drawn, candlelight",
-    "night sky full of stars over Sahara dunes with a camel caravan silhouette"
+    "historic Penn School buildings on St. Helena Island, South Carolina, with oak trees",
+    "Sea Islands of South Carolina with marsh grass, tidal creeks and live oaks draped in moss"
    ]
   },
   {
-   "text": "And one more thing. Almost every survivor in this season depended on someone else: a guide, a pilot, a host at a well, or a crew who said enough.",
+   "text": "Gullah food carried memory too. Rice with nearly every meal, okra stews, red rice, and one-pot dishes that echo the cooking of West Africa are part of the Lowcountry table to this day.",
    "amb": "fire",
    "highlight": [
-    "survivor",
-    "depended",
-    "someone else"
+    "okra",
+    "red rice"
    ],
    "shots": [
-    "Tuareg guide in indigo veil reading the desert horizon",
-    "Swahili dhow with a triangular sail on the Indian Ocean at sunrise"
+    "bowl of red rice and okra stew on a wooden table in the Lowcountry",
+    "flooded rice fields in the South Carolina Lowcountry with workers, eighteenth century, painterly"
    ]
   },
   {
-   "text": "That is why these stories are worth remembering. They are not just about heroes. They are about systems of knowledge that ordinary people built and passed on.",
+   "text": "In 2006 Congress created the Gullah Geechee Cultural Heritage Corridor to help protect this culture. It faces new threats today, from development, rising land prices and the loss of family land on the islands.",
+   "amb": "fire",
+   "highlight": [
+    "2006",
+    "threats"
+   ],
+   "shots": [
+    "Sea Islands of South Carolina with marsh grass, tidal creeks and live oaks draped in moss",
+    "historic Penn School buildings on St. Helena Island, South Carolina, with oak trees"
+   ]
+  },
+  {
+   "text": "So how did Africa stay alive in America? In words, in rice, in baskets and in songs. Just as Palenque kept its language, the Maroons their abeng, and Freetown its Krio. People carried what they could not be stripped of: memory.",
    "amb": "wind",
    "highlight": [
-    "remembering",
-    "knowledge",
-    "ordinary people"
+    "memory"
    ],
    "shots": [
-    "historian writing notes at a desk with old books and maps, lamplight",
-    "camel caravan crossing Sahara dunes at sunset, wide shot"
+    "Gullah woman weaving a sweetgrass basket on a roadside stand in Mount Pleasant, South Carolina",
+    "Gullah elders singing in a small church, South Carolina, twentieth century, painterly"
    ]
   },
   {
-   "text": "If this season taught us anything, it is that history is full of practical genius that never made it into the textbooks.",
+   "text": "Thank you for crossing the Atlantic with us this season. Next season, Kingdoms Forgotten, we go back to Africa itself, starting with Kush, the kingdom that ruled Egypt.",
    "amb": "fire",
    "highlight": [
-    "practical genius",
-    "textbooks"
+    "Kingdoms Forgotten",
+    "Kush"
    ],
    "shots": [
-    "old map of Africa with sea routes and caravan routes drawn, candlelight",
-    "night sky full of stars over Sahara dunes with a camel caravan silhouette"
-   ]
-  },
-  {
-   "text": "Next season, we go back to the heart of the series: the great kingdoms of Africa. Kush and its pyramids at Meroë. Aksum and its towering stelae. The walls of Benin. The coral city of Kilwa.",
-   "amb": "fire",
-   "highlight": [
-    "Kush",
-    "Aksum",
-    "Kilwa"
-   ],
-   "shots": [
-    "pyramids of Meroë in Sudan at sunrise",
-    "ancient stone stelae of Aksum in Ethiopia"
+    "steep pyramids of Meroë in the Sudanese desert at sunrise",
+    "map of the Atlantic linking Sierra Leone and the South Carolina coast, candlelight"
    ],
    "overlay": "NEXT • SEASON 5"
   },
   {
-   "text": "Some of these kingdoms traded with Rome, India and China. Some built structures that still stand. And almost all of them are missing from the history most people were taught.",
-   "amb": "wind",
-   "highlight": [
-    "Rome",
-    "still stand",
-    "missing"
-   ],
-   "shots": [
-    "walls and earthworks of the old Benin kingdom at dawn, painterly",
-    "ruins of the Great Mosque of Kilwa Kisiwani by the sea"
-   ]
-  },
-  {
-   "text": "We start with the kingdom that once ruled Egypt itself.",
-   "amb": "fire",
-   "highlight": [
-    "ruled Egypt"
-   ],
-   "shots": [
-    "pyramids of Meroë in Sudan at sunrise",
-    "old map of Africa with sea routes and caravan routes drawn, candlelight"
-   ]
-  },
-  {
    "text": "If real history grips you more than fiction, follow Untold History Mysteries.",
-   "amb": "fire",
+   "amb": "wind",
    "highlight": [
     "follow"
    ],
    "shots": [
-    "camel caravan crossing Sahara dunes at sunset, wide shot",
-    "Swahili dhow with a triangular sail on the Indian Ocean at sunrise"
+    "Gullah elders singing in a small church, South Carolina, twentieth century, painterly",
+    "bowl of red rice and okra stew on a wooden table in the Lowcountry"
    ]
   },
   {
-   "text": "Thank you for travelling with us through this season. Before you go, one question. Which decision from this season would you have made differently?",
-   "amb": "fire",
+   "text": "For now, one last question. What song, word or recipe from your family has traveled the farthest to reach you?",
+   "amb": "wind",
    "highlight": [
-    "thank you",
-    "decision",
-    "differently"
+    "one last question"
    ],
    "shots": [
-    "camel caravan crossing Sahara dunes at sunset, wide shot",
-    "Swahili dhow with a triangular sail on the Indian Ocean at sunrise"
+    "Gullah elders singing in a small church, South Carolina, twentieth century, painterly",
+    "bowl of red rice and okra stew on a wooden table in the Lowcountry"
    ]
   }
  ]

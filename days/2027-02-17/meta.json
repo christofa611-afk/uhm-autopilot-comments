@@ -1,58 +1,62 @@
 {
- "EP": {
-  "slot_sast": "2027-02-17 21:00",
-  "slot_utc": "2027-02-17T19:00:00Z",
-  "format": "episode",
-  "title": "What Survival Teaches: 14 African Journeys Through Desert, Ocean and River | S04 EP14",
-  "caption": "Journeys across the Sahara, the Indian Ocean and the Niger River.\nThe Season 4 finale. From Sahara caravans and monsoon sailors to the São João survivors, Dias at the Cape and Songhai's river fleets: four lessons that repeat across every journey.\n\nAgainst the Odds • Season 4, Episode 14 (finale).\nNext: Season 5, the great kingdoms of Africa.\n\nWhich decision from this season would you have made differently?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
-  "hashtags": [
-   "#BlackHistory",
-   "#AfricanHistory",
-   "#Survival",
-   "#UntoldHistory"
-  ],
-  "pinned_comment": "One more detail: Season 5 begins with Kush, the kingdom whose pharaohs ruled Egypt as the 25th Dynasty. Follow the Page for the next chapter."
- },
  "R1": {
   "slot_sast": "2027-02-17 14:30",
   "slot_utc": "2027-02-17T12:30:00Z",
   "format": "reel",
-  "title": "The Desert Guides and Ocean Pilots Who Kept African Travelers Alive | S04 EP14",
-  "caption": "Journeys across the Sahara, the Indian Ocean and the Niger River.\nLesson one from Against the Odds: trust local knowledge.\nDocumented: travelers' accounts.\nFull story in the Season Four finale.\n\nWho would you trust with your life in the desert?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "title": "The Language You Cry In: The Song That Linked Georgia and Sierra Leone | S04 EP14",
+  "caption": "Coastal Georgia, in today's United States, and Sierra Leone.\nA funeral song remembered across an ocean.\nDocumented: Turner's 1930s recording and the 1990s fieldwork.\nFull story in Season Four, Episode Fourteen.\n\nWhat song from your family traveled the farthest?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
   "hashtags": [
    "#BlackHistory",
    "#AfricanHistory",
-   "#Survival",
+   "#SierraLeone",
+   "#BlackHistoryMonth",
    "#UntoldHistory"
   ],
-  "pinned_comment": "One more detail: Ibn Battuta crossed the Sahara with a hired guide. Follow the Page for the next chapter."
+  "pinned_comment": "One more detail: The documentary about the song is called The Language You Cry In. Follow the Page for the next chapter."
  },
  "R2": {
   "slot_sast": "2027-02-17 18:30",
   "slot_utc": "2027-02-17T16:30:00Z",
   "format": "reel",
-  "title": "Monsoon Sailors and River Fleets: Why Timing Beat Strength in African History | S04 EP14",
-  "caption": "Journeys across the Sahara, the Indian Ocean and the Niger River.\nLesson two from Against the Odds: wait for the season that favours you.\nDocumented: trade and chronicle sources.\nFull story in the Season Four finale.\n\nAre you better at waiting, or acting?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "title": "Sweetgrass Baskets: The Gullah Craft With a Twin in West Africa | S04 EP14",
+  "caption": "The Lowcountry of South Carolina, in today's United States, and Senegal.\nA craft carried across the Atlantic.\nDocumented: plantation records and museum collections.\nFull story in Season Four, Episode Fourteen.\n\nWhich craft in your family is the oldest?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
   "hashtags": [
    "#BlackHistory",
    "#AfricanHistory",
-   "#Survival",
+   "#SouthCarolina",
+   "#BlackHistoryMonth",
    "#UntoldHistory"
   ],
-  "pinned_comment": "One more detail: Dhows sailed with the monsoon both ways. Follow the Page for the next chapter."
+  "pinned_comment": "One more detail: Sweetgrass basket stands line Highway 17 near Mount Pleasant, South Carolina. Follow the Page for the next chapter."
+ },
+ "EP": {
+  "slot_sast": "2027-02-17 21:00",
+  "slot_utc": "2027-02-17T19:00:00Z",
+  "format": "episode",
+  "title": "How Africa Stayed Alive in America: The Gullah Geechee of the Sea Islands | S04 EP14",
+  "caption": "The Sea Islands of South Carolina and Georgia, in today's United States, and Sierra Leone.\nSeason finale. On the rice coast of the Carolinas and Georgia, the Gullah Geechee kept African words, crafts and songs alive, including a Mende funeral song traced back to one village in Sierra Leone.\n\nAcross the Atlantic • Season 4, Episode 14: How Africa Stayed Alive in America (Finale).\nDocumented: Lorenzo Dow Turner's 1949 study, the 1990s fieldwork. Debated: how much African expertise shaped Carolina rice.\n\nWhat song, word or recipe from your family traveled the farthest?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "hashtags": [
+   "#BlackHistory",
+   "#AfricanHistory",
+   "#SouthCarolina",
+   "#BlackHistoryMonth",
+   "#UntoldHistory"
+  ],
+  "pinned_comment": "One more detail: Congress created the Gullah Geechee Cultural Heritage Corridor in 2006. Follow the Page for the next chapter."
  },
  "R3": {
   "slot_sast": "2027-02-18 01:30",
   "slot_utc": "2027-02-17T23:30:00Z",
   "format": "reel",
-  "title": "Kush, Aksum, Benin and Kilwa: The African Kingdoms Coming in Season 5 | S04 EP14",
-  "caption": "Kingdoms in today's Sudan, Ethiopia, Nigeria and Tanzania.\nA first look at the next season of Untold History.\nDocumented: archaeology and written sources.\n\nWhich kingdom do you want us to explore first?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "title": "Goober and Gumbo: The African Words Hidden in American English | S04 EP14",
+  "caption": "The Sea Islands of South Carolina and Georgia, in today's United States.\nGullah and its African roots.\nDocumented: Lorenzo Dow Turner, 1949.\nFull story in Season Four, Episode Fourteen.\n\nWhich of your words came from another language?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
   "hashtags": [
    "#BlackHistory",
    "#AfricanHistory",
-   "#AncientAfrica",
+   "#SouthCarolina",
+   "#BlackHistoryMonth",
    "#UntoldHistory"
   ],
-  "pinned_comment": "One more detail: Kush's pharaohs ruled Egypt as the 25th Dynasty. Season 5 starts next. Follow the Page for the next chapter."
+  "pinned_comment": "One more detail: Turner's book is called Africanisms in the Gullah Dialect. Follow the Page for the next chapter."
  }
 }
