@@ -1,62 +1,62 @@
 {
- "EP": {
-  "slot_sast": "2027-02-05 21:00",
-  "slot_utc": "2027-02-05T19:00:00Z",
-  "format": "episode",
-  "title": "How Sahara Caravan Guides Navigated by the Stars Without a Compass | S04 EP02",
-  "caption": "The Sahara, across today's Mali, Niger and Algeria.\nSaharan guides crossed the desert at night using the Pole Star and sequences of rising stars, and by day read dunes, sand, plants and the sun. Their knowledge, learned from childhood, is now disappearing.\n\nAgainst the Odds • Season 4, Episode 2: Navigating by Stars in the Sahara.\nDocumented: traveller accounts, Arabic star texts, modern field studies. Debated: some stories of guides tasting sand.\n\nIf your GPS died in the desert tonight, would you know which way to walk?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
-  "hashtags": [
-   "#BlackHistory",
-   "#AfricanHistory",
-   "#Mali",
-   "#Sahara",
-   "#UntoldHistory"
-  ],
-  "pinned_comment": "One more detail: Many star names used today, like Aldebaran and Altair, come from Arabic. Follow the Page for the next chapter."
- },
  "R1": {
   "slot_sast": "2027-02-05 14:30",
   "slot_utc": "2027-02-05T12:30:00Z",
   "format": "reel",
-  "title": "How Sahara Guides Crossed the Desert at Night Using Only the Stars | S04 EP02",
-  "caption": "The Sahara, across today's Mali, Niger and Algeria.\nThe star compass of the Sahara.\nDocumented: traveller accounts and field studies.\nFull story in Season Four, Episode Two.\n\nCould you find north tonight without your phone?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "title": "Estevanico: The Enslaved Moroccan Who Guided Survivors Across Texas | S04 EP02",
+  "caption": "Texas and northern Mexico, in today's United States and Mexico.\nFour survivors, one guide, eight years.\nDocumented: Cabeza de Vaca's account, 1542.\nFull story in Season Four, Episode Two.\n\nWho was really leading the journey?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
   "hashtags": [
    "#BlackHistory",
    "#AfricanHistory",
-   "#Mali",
-   "#Sahara",
+   "#Texas",
+   "#BlackHistoryMonth",
    "#UntoldHistory"
   ],
-  "pinned_comment": "One more detail: Guides switched between rising stars through the night. Follow the Page for the next chapter."
+  "pinned_comment": "One more detail: Cabeza de Vaca published his account in 1542, and it is still the main source for the journey. Follow the Page for the next chapter."
  },
  "R2": {
   "slot_sast": "2027-02-05 18:30",
   "slot_utc": "2027-02-05T16:30:00Z",
   "format": "reel",
-  "title": "Aldebaran, Altair, Betelgeuse: The Arabic Origins of Famous Star Names | S04 EP02",
-  "caption": "The medieval Islamic world, from Baghdad to Timbuktu in today's Mali.\nIslamic astronomy and the night sky.\nDocumented: medieval star catalogues.\nFull story in Season Four, Episode Two.\n\nWhich star do you know by name?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "title": "Estevanico's Giant Cross: The Signal That Sent Spain Hunting for Cíbola | S04 EP02",
+  "caption": "New Mexico, in today's United States.\nA cross as tall as a man.\nDocumented: Fray Marcos de Niza's report. Debated: what Estevanico actually found.\nFull story in Season Four, Episode Two.\n\nWhat do you think the giant cross meant?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
   "hashtags": [
    "#BlackHistory",
    "#AfricanHistory",
-   "#Mali",
-   "#Astronomy",
+   "#NewMexico",
+   "#BlackHistoryMonth",
    "#UntoldHistory"
   ],
-  "pinned_comment": "One more detail: Astronomy manuscripts survive in Timbuktu's libraries. Follow the Page for the next chapter."
+  "pinned_comment": "One more detail: Hawikuh's ruins still stand on Zuni land in western New Mexico. Follow the Page for the next chapter."
+ },
+ "EP": {
+  "slot_sast": "2027-02-05 21:00",
+  "slot_utc": "2027-02-05T19:00:00Z",
+  "format": "episode",
+  "title": "Estevanico: The Moroccan-Born Explorer Who Crossed America Before Coronado | S04 EP02",
+  "caption": "Florida, Texas, northern Mexico and New Mexico.\nAn enslaved man from Morocco became the guide of the Narváez expedition's last four survivors, walked from Texas to Mexico's Pacific side, then scouted the road to Cíbola in 1539.\n\nAcross the Atlantic • Season 4, Episode 2: Estevanico Crosses a Continent.\nDocumented: Cabeza de Vaca, 1542; Marcos de Niza, 1539. Debated: how he died, and the theory that he faked his death.\n\nWho was really leading that journey?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "hashtags": [
+   "#BlackHistory",
+   "#AfricanHistory",
+   "#Morocco",
+   "#BlackHistoryMonth",
+   "#UntoldHistory"
+  ],
+  "pinned_comment": "One more detail: Cabeza de Vaca says Estevanico came from Azemmour, on Morocco's Atlantic coast. Follow the Page for the next chapter."
  },
  "R3": {
   "slot_sast": "2027-02-06 01:30",
   "slot_utc": "2027-02-05T23:30:00Z",
   "format": "reel",
-  "title": "Why Some Sahara Guides Still Trust Their Knowledge Over a GPS | S04 EP02",
-  "caption": "The Sahara, where Tuareg guides still work in today's Niger, Mali and Algeria.\nTraditional navigation in the age of satellites.\nDocumented: modern field research.\nFull story in Season Four, Episode Two.\n\nWhat knowledge are we losing to technology?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
+  "title": "How Stranded Spanish Soldiers Built Rafts From Stirrups in 1528 | S04 EP02",
+  "caption": "Florida and Texas, in today's United States.\nStirrups into nails, shirts into sails.\nDocumented: Cabeza de Vaca's account.\nFull story in Season Four, Episode Two.\n\nWhat would you have built with nothing but your gear?\n\nVisuals are AI-generated historical reconstructions.\n\nFollow Untold History Mysteries for a true story every day.",
   "hashtags": [
    "#BlackHistory",
    "#AfricanHistory",
-   "#Niger",
-   "#Tuareg",
+   "#Florida",
+   "#BlackHistoryMonth",
    "#UntoldHistory"
   ],
-  "pinned_comment": "One more detail: Researchers are recording this knowledge with elders. Follow the Page for the next chapter."
+  "pinned_comment": "One more detail: The Spaniards named the Texas island where they washed up Malhado, the Island of Misfortune. Follow the Page for the next chapter."
  }
 }
