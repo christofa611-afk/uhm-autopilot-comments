@@ -82,15 +82,16 @@ MODELS = models()
 log("models", MODELS)
 
 import time
-def ask(messages, want_json=True):
+def ask(messages, want_json=True, strong=False):
     for attempt in range(4):  # free-tier models are sometimes busy (503): wait and try again
         if attempt: time.sleep(45 * attempt)
-        r = ask_once(messages, want_json)
+        r = ask_once(messages, want_json, strong)
         if r is not None: return r
     return None
 
-def ask_once(messages, want_json=True):
+def ask_once(messages, want_json=True, strong=False):
     for model in MODELS:
+        if strong and "lite" in model: continue  # the fact check never runs on the smallest model
         body = {"model": model, "messages": messages, "temperature": 0.3}
         if want_json: body["response_format"] = {"type": "json_object"}
         req = urllib.request.Request(API + "/chat/completions", data=json.dumps(body).encode(),
@@ -198,8 +199,8 @@ def problems(d):
 def factcheck(d):
     script = "\n".join(s["text"] for k in ["EP", "R1", "R2", "R3"] for s in d[k])
     script += "\n" + "\n".join(d["meta"][k]["caption"] + "\n" + d["meta"][k]["pinned_comment"] + "\n" + d["meta"][k]["title"] for k in d["meta"])
-    r = ask([{"role": "system", "content": "You are a strict fact-checker. List every factual claim in the SCRIPT (names, dates, numbers, events, causes, superlatives). For each, decide if the SOURCES directly support it. Claims clearly framed as debated/tradition/legend only need the sources to mention that debate or tradition. Return JSON {\"claims\":[{\"claim\":...,\"supported\":true/false,\"note\":...}]}."},
-             {"role": "user", "content": "SOURCES:" + text + "\n\nSCRIPT:\n" + script}])
+    r = ask([{"role": "system", "content": "You are a strict fact-checker. List every factual claim in the SCRIPT (names, dates, numbers, events, causes, superlatives). For each, decide if the SOURCES directly support it. Claims clearly framed as debated/tradition/legend only need the sources to mention that debate or tradition. Mark as unsupported: anything stated as certain that the sources (or the script's own Debated lines) treat as uncertain, and embellished absolutes or durations (every, never, for centuries, completely, untouched) that the sources do not state. Return JSON {\"claims\":[{\"claim\":...,\"supported\":true/false,\"note\":...}]}."},
+             {"role": "user", "content": "SOURCES:" + text + "\n\nSCRIPT:\n" + script}], strong=True)
     if not r: return None, []
     bad = [c for c in r.get("claims", []) if not c.get("supported")]
     return r.get("claims", []), bad
