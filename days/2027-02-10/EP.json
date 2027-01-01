@@ -4,372 +4,308 @@
  "series_tag": "S04 • EP. 07",
  "segments": [
   {
-   "text": "In early 1488, a small Portuguese expedition was blown out of sight of land for nearly two weeks in a storm. When it finally turned east to find Africa again, there was no coast. They had passed the southern tip of the continent without seeing it.",
+   "text": "In a small town in the hills of northern Colombia, people greet each other in a language you will not hear anywhere else on Earth. Its roots reach back to Central Africa, more than six thousand miles away.",
    "amb": "wind",
    "highlight": [
-    "1488",
-    "two weeks",
-    "passed"
+    "language",
+    "six thousand miles"
    ],
    "shots": [
-    "violent storm in the South Atlantic tossing a small caravel, huge waves, dark sky",
-    "open South Atlantic ocean with a tiny caravel far from land, empty horizon"
+    "village of San Basilio de Palenque in Colombia with colorful houses and dirt streets, tropical trees",
+    "Kongo kingdom village in Central Africa with thatched houses, painterly"
+   ],
+   "overlay": "ACT ONE • THE ESCAPE"
+  },
+  {
+   "text": "The town is San Basilio de Palenque. The language is Palenquero. And it survived because the town's founders fought for the right to be left alone.",
+   "amb": "fire",
+   "highlight": [
+    "San Basilio de Palenque",
+    "Palenquero"
+   ],
+   "shots": [
+    "village of San Basilio de Palenque in Colombia with colorful houses and dirt streets, tropical trees",
+    "elderly Afro-Colombian woman telling stories to children on a porch in Palenque"
    ]
   },
   {
-   "text": "Their commander, Bartolomeu Dias, wanted to sail on to India. His exhausted crew wanted to go home. What he decided next changed world history.",
+   "text": "Last episode, Palmares in Brazil was destroyed after almost a century. Today, a free town that survived, and still exists.",
+   "amb": "wind",
+   "highlight": [
+    "Last episode",
+    "still exists"
+   ],
+   "shots": [
+    "forested Montes de María hills near Cartagena, Colombia, with a hidden palisade, painterly",
+    "village of San Basilio de Palenque in Colombia with colorful houses and dirt streets, tropical trees"
+   ]
+  },
+  {
+   "text": "First, Cartagena. In the late 1500s it was one of the main Spanish ports in the Americas, and one of the busiest ports of entry for enslaved Africans.",
    "amb": "fire",
    "highlight": [
-    "Dias",
+    "Cartagena",
+    "port of entry"
+   ],
+   "shots": [
+    "walled colonial port of Cartagena de Indias with Spanish galleons in the harbor, 1600, painterly",
+    "late sixteenth century African leader in the Colombian hills, proud and determined, painterly portrait"
+   ]
+  },
+  {
+   "text": "Around 1599, tradition says, a man named Benkos Biohó escaped with others and fled into the swamps and hills south of the city. There they built a fortified settlement, a palenque.",
+   "amb": "wind",
+   "highlight": [
+    "1599",
+    "Benkos Biohó",
+    "palenque"
+   ],
+   "shots": [
+    "people escaping through swamps and forest near Cartagena at night, 1599, painterly",
+    "forested Montes de María hills near Cartagena, Colombia, with a hidden palisade, painterly"
+   ]
+  },
+  {
+   "text": "His name may point to his origins. Some historians link Biohó to the Bijagós islands, off today's Guinea-Bissau. Others disagree. It is a clue, not a proof.",
+   "amb": "fire",
+   "highlight": [
+    "Bijagós",
+    "clue"
+   ],
+   "shots": [
+    "Bijagós islands of Guinea-Bissau with palm trees and canoes on a calm sea",
+    "late sixteenth century African leader in the Colombian hills, proud and determined, painterly portrait"
+   ]
+  },
+  {
+   "text": "Spanish records confirm that escaped communities near Cartagena fought off expeditions in the early 1600s. Benkos became their best-known leader, and in the 1600s the Spanish negotiated a truce with him.",
+   "amb": "wind",
+   "highlight": [
+    "truce"
+   ],
+   "shots": [
+    "Spanish colonial soldiers with muskets marching in the Colombian jungle, painterly",
+    "forested Montes de María hills near Cartagena, Colombia, with a hidden palisade, painterly"
+   ],
+   "overlay": "ACT TWO • THE KING"
+  },
+  {
+   "text": "He is remembered as calling himself king of Arcabuco, the forest. The Spanish said the truce forbade him from entering Cartagena armed, or with that title.",
+   "amb": "fire",
+   "highlight": [
+    "king",
+    "forest"
+   ],
+   "shots": [
+    "late sixteenth century African leader in the Colombian hills, proud and determined, painterly portrait",
+    "walled colonial port of Cartagena de Indias with Spanish galleons in the harbor, 1600, painterly"
+   ]
+  },
+  {
+   "text": "In 1621 the Spanish arrested him in Cartagena and put him to death, breaking the truce. Much of this comes from later accounts and tradition, so the details are debated.",
+   "amb": "wind",
+   "highlight": [
+    "1621",
+    "debated"
+   ],
+   "shots": [
+    "walled colonial port of Cartagena de Indias with Spanish galleons in the harbor, 1600, painterly",
+    "late sixteenth century African leader in the Colombian hills, proud and determined, painterly portrait"
+   ]
+  },
+  {
+   "text": "Life in a palenque was hard and watchful. People cleared fields in the forest and grew maize, cassava, plantains and rice. They hunted and fished. Some raided plantations for tools and food, and some traded quietly with poor colonists who asked no questions.",
+   "amb": "fire",
+   "highlight": [
+    "watchful",
+    "traded quietly"
+   ],
+   "shots": [
+    "forested Montes de María hills near Cartagena, Colombia, with a hidden palisade, painterly",
+    "people escaping through swamps and forest near Cartagena at night, 1599, painterly"
+   ]
+  },
+  {
+   "text": "But the palenques did not end. Escapees kept founding communities in the Montes de María hills, and the Spanish kept failing to destroy them.",
+   "amb": "fire",
+   "highlight": [
+    "kept failing"
+   ],
+   "shots": [
+    "forested Montes de María hills near Cartagena, Colombia, with a hidden palisade, painterly",
+    "Spanish colonial soldiers with muskets marching in the Colombian jungle, painterly"
+   ]
+  },
+  {
+   "text": "By the late 1600s, the authorities in Cartagena were exhausted by the fighting. So they tried another way. The bishop of Cartagena acted as a go-between in long negotiations.",
+   "amb": "wind",
+   "highlight": [
     "exhausted",
-    "decided"
+    "bishop"
    ],
    "shots": [
-    "fifteenth century Portuguese navigator Bartolomeu Dias with a beard on the deck of a caravel, determined",
-    "fifteenth century Portuguese sailors on deck, exhausted and arguing, rough sea"
-   ]
+    "Spanish colonial bishop in robes at a desk in Cartagena, candlelight",
+    "forested Montes de María hills near Cartagena, Colombia, with a hidden palisade, painterly"
+   ],
+   "overlay": "ACT THREE • THE PEACE"
   },
   {
-   "text": "Last episode, survivors of the São João wreck faced the brutal coast of southern Africa. This is how Europeans first found the sea route around that coast.",
+   "text": "Around 1713, the settlement now known as San Basilio de Palenque reached an agreement with the colonial authorities. Its people were recognized as free, and the town was allowed to govern itself under the crown.",
    "amb": "fire",
    "highlight": [
-    "São João",
-    "route",
-    "coast"
+    "1713",
+    "free",
+    "govern itself"
    ],
    "shots": [
-    "rugged coast of Namibia with fog and desert meeting the sea",
-    "fifteenth century map showing Africa ending at a southern cape, candlelight"
-   ],
-   "overlay": "ACT ONE • THE MISSION"
-  },
-  {
-   "text": "For decades, Portugal had pushed further down the West African coast, as we saw in Season Three. King João the Second wanted the final prize: a sea route around Africa to India and its spices.",
-   "amb": "wind",
-   "highlight": [
-    "decades",
-    "João",
-    "India"
-   ],
-   "shots": [
-    "fifteenth century Portuguese King João II on a throne, ambitious",
-    "fifteenth century map showing Africa ending at a southern cape, candlelight"
+    "Spanish colonial decree with a wax seal, early eighteenth century, candlelight",
+    "village of San Basilio de Palenque in Colombia with colorful houses and dirt streets, tropical trees"
    ]
   },
   {
-   "text": "Nobody in Europe knew how far south Africa went. Some ancient maps showed it joined to another landmass, making the Indian Ocean a closed sea.",
-   "amb": "fire",
-   "highlight": [
-    "nobody",
-    "joined",
-    "closed"
-   ],
-   "shots": [
-    "fifteenth century map showing Africa ending at a southern cape, candlelight",
-    "historian writing notes at a desk with old books and maps, lamplight"
-   ]
-  },
-  {
-   "text": "In August 1487, Dias left Lisbon with two caravels and a supply ship. Our sources are later Portuguese chronicles, especially João de Barros, since Dias's own report does not survive.",
-   "amb": "wind",
-   "highlight": [
-    "1487",
-    "caravels",
-    "Barros"
-   ],
-   "shots": [
-    "two small Portuguese caravels and a supply ship sailing south along the African coast, 1487, distant view",
-    "Lisbon harbour in the late fifteenth century, ships arriving, crowds"
-   ]
-  },
-  {
-   "text": "A caravel was small, perhaps twenty to thirty metres long, with a crew of a few dozen. Food was salted meat, biscuit, wine and water, stored in barrels that spoiled over months at sea.",
-   "amb": "fire",
-   "highlight": [
-    "small",
-    "biscuit",
-    "spoiled"
-   ],
-   "shots": [
-    "two small Portuguese caravels and a supply ship sailing south along the African coast, 1487, distant view",
-    "fifteenth century Portuguese sailors on deck, exhausted and arguing, rough sea"
-   ]
-  },
-  {
-   "text": "They sailed south past the furthest point reached by earlier explorers, along the coast of what is now Namibia, leaving stone pillars called padrões to claim the land for Portugal.",
-   "amb": "fire",
-   "highlight": [
-    "Namibia",
-    "padrões",
-    "claim"
-   ],
-   "shots": [
-    "rugged coast of Namibia with fog and desert meeting the sea",
-    "stone padrão pillar topped with a cross on a rocky African headland, Portuguese"
-   ]
-  },
-  {
-   "text": "Then the storm hit. Around January 1488, strong winds drove the ships far out to sea, southward, for about thirteen days.",
-   "amb": "wind",
-   "highlight": [
-    "January",
-    "southward",
-    "thirteen"
-   ],
-   "shots": [
-    "violent storm in the South Atlantic tossing a small caravel, huge waves, dark sky",
-    "open South Atlantic ocean with a tiny caravel far from land, empty horizon"
-   ],
-   "overlay": "ACT TWO • THE STORM"
-  },
-  {
-   "text": "Think about the crew's experience. Cold, wet, tossed for days, with no idea where they were. Sailors of the time feared the far south, where sea monsters and boiling waters were said to wait.",
-   "amb": "wind",
-   "highlight": [
-    "cold",
-    "fear",
-    "monsters"
-   ],
-   "shots": [
-    "fifteenth century Portuguese sailors on deck, exhausted and arguing, rough sea",
-    "violent storm in the South Atlantic tossing a small caravel, huge waves, dark sky"
-   ]
-  },
-  {
-   "text": "When the weather eased, Dias turned east to find the coast again. Nothing. So he turned north. In early February, he finally sighted land, at a bay he named after the herders he saw, now called Mossel Bay.",
-   "amb": "fire",
-   "highlight": [
-    "east",
-    "north",
-    "Mossel Bay"
-   ],
-   "shots": [
-    "open South Atlantic ocean with a tiny caravel far from land, empty horizon",
-    "Mossel Bay on the South African coast with a beach and green hills, calm water"
-   ]
-  },
-  {
-   "text": "He realised the coast was now running east. Without knowing it, they had rounded the southern tip of Africa during the storm.",
-   "amb": "wind",
-   "highlight": [
-    "east",
-    "rounded",
-    "storm"
-   ],
-   "shots": [
-    "Mossel Bay on the South African coast with a beach and green hills, calm water",
-    "fifteenth century map showing Africa ending at a southern cape, candlelight"
-   ]
-  },
-  {
-   "text": "At Mossel Bay, they met Khoikhoi herders. The encounter went badly. There was a misunderstanding over water, and stones were thrown. Dias's crew fired a crossbow and a Khoikhoi man was killed.",
-   "amb": "fire",
-   "highlight": [
-    "Khoikhoi",
-    "water",
-    "killed"
-   ],
-   "shots": [
-    "Khoikhoi herders with cattle on the hills above a bay, fifteenth century, distant view",
-    "Mossel Bay on the South African coast with a beach and green hills, calm water"
-   ]
-  },
-  {
-   "text": "It was the first recorded violent encounter between Europeans and the people of southern Africa, and a grim sign of what was to come.",
+   "text": "It is often called the first free town in the Americas. Be careful with that word first. Other free communities were recognized earlier, including Yanga in Mexico and Jamaica's Maroons in their own way. But San Basilio is among the oldest that still stands.",
    "amb": "wind",
    "highlight": [
     "first",
-    "encounter",
-    "sign"
+    "careful"
    ],
    "shots": [
-    "Khoikhoi herders with cattle on the hills above a bay, fifteenth century, distant view",
-    "historian writing notes at a desk with old books and maps, lamplight"
+    "linguist recording an elder speaking with a microphone, modern",
+    "village of San Basilio de Palenque in Colombia with colorful houses and dirt streets, tropical trees"
    ]
   },
   {
-   "text": "The Khoikhoi had lived along this coast with their cattle for many centuries. To them, the strangers who arrived from the sea and took water without asking were the intruders.",
+   "text": "How the town's founders link to Benkos Biohó is debated too. Some historians see a direct line. Others think San Basilio was founded later, by other escapees, and adopted Benkos as its hero.",
    "amb": "fire",
    "highlight": [
-    "centuries",
-    "water",
-    "intruders"
+    "debated",
+    "hero"
    ],
    "shots": [
-    "Khoikhoi herders with cattle on the hills above a bay, fifteenth century, distant view",
-    "Mossel Bay on the South African coast with a beach and green hills, calm water"
+    "late sixteenth century African leader in the Colombian hills, proud and determined, painterly portrait",
+    "elderly Afro-Colombian woman telling stories to children on a porch in Palenque"
    ]
   },
   {
-   "text": "Dias sailed on east, along the coast. The crew were exhausted, short of food, and frightened. The supply ship had been left far behind. They were at the very edge of the known world.",
+   "text": "Either way, the people of Palenque stayed apart from the colonial world for centuries. And in that isolation, something remarkable survived.",
+   "amb": "wind",
+   "highlight": [
+    "survived"
+   ],
+   "shots": [
+    "village of San Basilio de Palenque in Colombia with colorful houses and dirt streets, tropical trees",
+    "forested Montes de María hills near Cartagena, Colombia, with a hidden palisade, painterly"
+   ],
+   "overlay": "ACT FOUR • THE LANGUAGE"
+  },
+  {
+   "text": "Palenquero is a creole language. Its grammar and words are built mostly on Spanish, but many words and features come from Kikongo, a language of the Kongo region of Central Africa.",
    "amb": "fire",
    "highlight": [
-    "exhausted",
-    "supply",
-    "edge"
+    "creole",
+    "Kikongo"
    ],
    "shots": [
-    "fifteenth century Portuguese sailors on deck, exhausted and arguing, rough sea",
-    "open South Atlantic ocean with a tiny caravel far from land, empty horizon"
-   ],
-   "overlay": "ACT THREE • THE DECISION"
-  },
-  {
-   "text": "Near what is now the Eastern Cape, the officers and crew demanded to turn back. Dias wanted to continue. Chronicles say he called a council, as Portuguese practice required.",
-   "amb": "wind",
-   "highlight": [
-    "Eastern Cape",
-    "turn back",
-    "council"
-   ],
-   "shots": [
-    "fifteenth century Portuguese ship officers holding a council in a cramped cabin, candlelight",
-    "fifteenth century Portuguese sailors on deck, exhausted and arguing, rough sea"
+    "handwritten notebook of Palenquero and Spanish words side by side, lamplight",
+    "Kongo kingdom village in Central Africa with thatched houses, painterly"
    ]
   },
   {
-   "text": "The council voted to return. Dias asked for a few more days. They agreed to sail on a little further. They reached a river, probably the Great Fish River, and the coast was clearly turning northeast toward India.",
+   "text": "That tells us something that no document says. Many of the town's founders, or their parents, came from Central Africa. They kept their speech alive and mixed it with Spanish to make something new.",
+   "amb": "wind",
+   "highlight": [
+    "Central Africa",
+    "something new"
+   ],
+   "shots": [
+    "Kongo kingdom village in Central Africa with thatched houses, painterly",
+    "elderly Afro-Colombian woman telling stories to children on a porch in Palenque"
+   ]
+  },
+  {
+   "text": "The town kept other traditions too. Lumbalú, a funeral ritual of songs and drums, honors the dead. Kuagros, social groups formed by age, link people for life and share work and support.",
    "amb": "fire",
    "highlight": [
-    "voted",
-    "few days",
-    "northeast"
+    "Lumbalú",
+    "kuagros"
    ],
    "shots": [
-    "fifteenth century Portuguese ship officers holding a council in a cramped cabin, candlelight",
-    "rugged coast of Namibia with fog and desert meeting the sea"
+    "Afro-Colombian drummers playing at a village gathering in Palenque, evening",
+    "elderly Afro-Colombian woman telling stories to children on a porch in Palenque"
    ]
   },
   {
-   "text": "Then Dias turned back. Barros writes that when he left the last pillar, he did so with great sorrow, as if leaving a son in exile forever.",
+   "text": "In the twentieth century, as roads reached the town, younger people began to speak Spanish instead, and Palenquero was in danger of disappearing.",
    "amb": "wind",
    "highlight": [
-    "turned",
-    "sorrow",
-    "exile"
+    "danger"
    ],
    "shots": [
-    "stone padrão pillar topped with a cross on a rocky African headland, Portuguese",
-    "fifteenth century Portuguese navigator Bartolomeu Dias with a beard on the deck of a caravel, determined"
+    "children in a small school classroom in rural Colombia learning a local language",
+    "village of San Basilio de Palenque in Colombia with colorful houses and dirt streets, tropical trees"
    ]
   },
   {
-   "text": "On the way home, they finally saw the great cape they had missed. Dias reportedly named it the Cape of Storms. King João, chronicles say, renamed it the Cape of Good Hope, for the hope of reaching India.",
+   "text": "Then the community fought back again. Teachers brought Palenquero into the local school. Linguists recorded the elders. And in 2005 UNESCO recognized the cultural space of San Basilio de Palenque as a masterpiece of humanity's oral and intangible heritage.",
    "amb": "fire",
    "highlight": [
-    "Storms",
-    "Good Hope",
-    "India"
+    "school",
+    "2005",
+    "UNESCO"
    ],
    "shots": [
-    "Cape of Good Hope headland with cliffs and crashing waves, dramatic sky",
-    "fifteenth century Portuguese King João II on a throne, ambitious"
+    "children in a small school classroom in rural Colombia learning a local language",
+    "linguist recording an elder speaking with a microphone, modern"
    ]
   },
   {
-   "text": "Historians note the cape is not actually Africa's southernmost point. That is Cape Agulhas, further east. But the Cape of Good Hope became the famous symbol of the passage.",
+   "text": "Colombia itself changed too. Its 1991 constitution recognized the country as multiethnic and multicultural, and a 1993 law recognized the collective rights of Black communities to their lands and cultures. For Palenque, it meant official support for what it had protected alone for centuries.",
    "amb": "wind",
    "highlight": [
-    "southernmost",
-    "Agulhas",
-    "symbol"
+    "1991",
+    "1993",
+    "collective rights"
    ],
    "shots": [
-    "Cape of Good Hope headland with cliffs and crashing waves, dramatic sky",
-    "historian writing notes at a desk with old books and maps, lamplight"
+    "village of San Basilio de Palenque in Colombia with colorful houses and dirt streets, tropical trees",
+    "children in a small school classroom in rural Colombia learning a local language"
    ]
   },
   {
-   "text": "On the return voyage, they found the supply ship again after nine months apart. Chronicles say only a few of its crew were still alive, and one man died of joy at seeing his comrades.",
+   "text": "Today you can see Palenqueras, women from the town, in bright dresses selling fruit on the streets of Cartagena. They are among the city's most photographed people, and their town is one of its most important stories.",
    "amb": "wind",
    "highlight": [
-    "supply ship",
-    "nine months",
-    "joy"
+    "Palenqueras"
    ],
    "shots": [
-    "two small Portuguese caravels and a supply ship sailing south along the African coast, 1487, distant view",
-    "fifteenth century Portuguese sailors on deck, exhausted and arguing, rough sea"
+    "Palenquera women in bright dresses carrying bowls of tropical fruit on their heads in Cartagena",
+    "walled colonial port of Cartagena de Indias with Spanish galleons in the harbor, 1600, painterly"
    ]
   },
   {
-   "text": "Dias returned to Lisbon in December 1488, after sixteen months. He had proved that Africa could be sailed around.",
+   "text": "A statue of Benkos Biohó now stands in the town square, one arm raised. He looks toward the hills where the story began.",
    "amb": "fire",
    "highlight": [
-    "December",
-    "sixteen",
-    "proved"
+    "statue"
    ],
    "shots": [
-    "Lisbon harbour in the late fifteenth century, ships arriving, crowds",
-    "fifteenth century Portuguese navigator Bartolomeu Dias with a beard on the deck of a caravel, determined"
-   ],
-   "overlay": "ACT FOUR • THE LEGACY"
+    "bronze statue of Benkos Biohó with one arm raised in a small town square",
+    "village of San Basilio de Palenque in Colombia with colorful houses and dirt streets, tropical trees"
+   ]
   },
   {
-   "text": "Nine years later, in 1497, Vasco da Gama followed his route and reached India. Dias helped prepare that voyage, but did not command it.",
+   "text": "Next episode, we go to Mississippi, and a West African prince who spent forty years enslaved, until one letter, written in Arabic, began his way home.",
    "amb": "wind",
    "highlight": [
-    "1497",
-    "da Gama",
-    "India"
+    "Mississippi",
+    "prince",
+    "Arabic"
    ],
    "shots": [
-    "Vasco da Gama's fleet sailing past the Cape of Good Hope, 1497, distant view",
-    "fifteenth century map showing Africa ending at a southern cape, candlelight"
-   ]
-  },
-  {
-   "text": "In 1500, Dias sailed with another fleet to India. Near the Cape he had found, a storm struck. His ship was lost with all hands. The Cape of Storms had lived up to its first name.",
-   "amb": "fire",
-   "highlight": [
-    "1500",
-    "lost",
-    "name"
+    "Mississippi cotton country with an antebellum house and oak trees, nineteenth century, painterly",
+    "linguist recording an elder speaking with a microphone, modern"
    ],
-   "shots": [
-    "violent storm in the South Atlantic tossing a small caravel, huge waves, dark sky",
-    "Cape of Good Hope headland with cliffs and crashing waves, dramatic sky"
-   ]
-  },
-  {
-   "text": "Was turning back the right decision? Some say Dias could have reached India himself. But with a broken crew, little food and no supply ship, pushing on might have killed them all. Knowing when to stop is also a survival skill.",
-   "amb": "wind",
-   "highlight": [
-    "right",
-    "broken",
-    "stop"
-   ],
-   "shots": [
-    "fifteenth century Portuguese navigator Bartolomeu Dias with a beard on the deck of a caravel, determined",
-    "fifteenth century Portuguese sailors on deck, exhausted and arguing, rough sea"
-   ]
-  },
-  {
-   "text": "A replica of his caravel stands in a museum at Mossel Bay today.",
-   "amb": "fire",
-   "highlight": [
-    "replica",
-    "museum"
-   ],
-   "shots": [
-    "Mossel Bay on the South African coast with a beach and green hills, calm water",
-    "two small Portuguese caravels and a supply ship sailing south along the African coast, 1487, distant view"
-   ]
-  },
-  {
-   "text": "Next episode, we hear from people left behind. Castaways abandoned or shipwrecked on islands, and how some of them survived alone for years.",
-   "amb": "wind",
-   "highlight": [
-    "left behind",
-    "castaways",
-    "years"
-   ],
-   "shots": [
-    "open South Atlantic ocean with a tiny caravel far from land, empty horizon",
-    "rugged coast of Namibia with fog and desert meeting the sea"
-   ],
-   "overlay": "NEXT • THE MAN LEFT ON AN ISLAND"
+   "overlay": "NEXT • THE PRINCE"
   },
   {
    "text": "If real history grips you more than fiction, follow Untold History Mysteries.",
@@ -378,21 +314,19 @@
     "follow"
    ],
    "shots": [
-    "fifteenth century Portuguese navigator Bartolomeu Dias with a beard on the deck of a caravel, determined",
-    "open South Atlantic ocean with a tiny caravel far from land, empty horizon"
+    "elderly Afro-Colombian woman telling stories to children on a porch in Palenque",
+    "handwritten notebook of Palenquero and Spanish words side by side, lamplight"
    ]
   },
   {
-   "text": "For now, one question. If you were a day from your greatest goal, but your crew was ready to collapse, would you turn back or push on?",
+   "text": "For now, one question. If your family had to hide for centuries to stay free, which part of your language would you protect first?",
    "amb": "fire",
    "highlight": [
-    "goal",
-    "crew",
-    "push"
+    "one question"
    ],
    "shots": [
-    "fifteenth century Portuguese navigator Bartolomeu Dias with a beard on the deck of a caravel, determined",
-    "open South Atlantic ocean with a tiny caravel far from land, empty horizon"
+    "elderly Afro-Colombian woman telling stories to children on a porch in Palenque",
+    "handwritten notebook of Palenquero and Spanish words side by side, lamplight"
    ]
   }
  ]
