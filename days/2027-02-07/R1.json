@@ -4,124 +4,94 @@
  "series_tag": "S04 • EP. 04",
  "segments": [
   {
-   "text": "Every year, the wind over the Indian Ocean turns around.",
+   "text": "America's first legally recognized free Black town was in Spanish Florida.",
    "amb": "wind",
    "highlight": [
-    "wind",
-    "turns"
+    "first",
+    "Florida"
    ],
    "shots": [
-    "dark monsoon clouds building over the Indian Ocean, strong wind driving the waves",
-    "Swahili dhow with a large triangular lateen sail on the Indian Ocean, turquoise water, medieval era"
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly",
+    "salt marsh and tidal creeks north of St. Augustine, Florida, at dawn"
    ]
   },
   {
-   "text": "From about November to March, it blows from the northeast. From April to September, from the southwest.",
+   "text": "It was called Fort Mose, founded in 1738 two miles north of St. Augustine.",
    "amb": "fire",
    "highlight": [
-    "northeast",
-    "southwest"
+    "Fort Mose",
+    "1738"
    ],
    "shots": [
-    "many dhows sailing together across the Indian Ocean before the wind, golden light",
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight"
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly",
+    "Spanish stone fortress Castillo de San Marcos in St. Augustine, Florida, eighteenth century, painterly"
    ]
   },
   {
-   "text": "Swahili sailors timed their voyages to that turn.",
+   "text": "Its people had escaped slavery in the Carolinas.",
    "amb": "wind",
    "highlight": [
-    "Swahili",
-    "timed"
+    "escaped"
    ],
    "shots": [
-    "Swahili dhow with a large triangular lateen sail on the Indian Ocean, turquoise water, medieval era",
-    "medieval Swahili ship captain, the nahodha, studying the sky on deck"
+    "people walking at night through pine forest and swamp in eighteenth century Georgia, moonlight, painterly",
+    "rice plantation fields in colonial South Carolina with a distant plantation house, painterly"
    ]
   },
   {
-   "text": "Sail too early, storms. Too late, stranded for half a year.",
+   "text": "A 1693 Spanish decree promised freedom to escapees who became Catholic.",
    "amb": "fire",
    "highlight": [
-    "storms",
-    "stranded"
+    "1693"
    ],
    "shots": [
-    "dhow struggling in a storm on the Indian Ocean, huge waves, dark sky",
-    "calm turquoise sea with a dhow waiting at anchor, still air, harbour"
+    "Spanish royal decree from 1693 with a wax seal, candlelight",
+    "small wooden Catholic chapel in a colonial village, eighteenth century, painterly"
    ]
   },
   {
-   "text": "The word monsoon comes from the Arabic mawsim, meaning season.",
+   "text": "Spain wanted to weaken Britain, and gain defenders on the border.",
    "amb": "wind",
    "highlight": [
-    "monsoon",
-    "mawsim"
+    "defenders"
    ],
    "shots": [
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight",
-    "historian writing notes at a desk with old books and maps, lamplight"
+    "eighteenth century Spanish governor in a powdered wig at a desk, candlelight",
+    "Spanish stone fortress Castillo de San Marcos in St. Augustine, Florida, eighteenth century, painterly"
    ]
   },
   {
-   "text": "This natural highway linked Africa to Arabia, India and China.",
+   "text": "The residents built a fort and formed a militia under Captain Francisco Menéndez.",
    "amb": "fire",
    "highlight": [
-    "highway",
-    "China"
+    "militia"
    ],
    "shots": [
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight",
-    "medieval Swahili harbour town of coral stone houses with dhows on the beach at low tide"
+    "free Black militiamen in eighteenth century Spanish colonial dress drilling with muskets, painterly",
+    "eighteenth century Black militia captain in a Spanish colonial uniform, dignified, painterly portrait"
    ]
   },
   {
-   "text": "Patience was a survival skill.",
+   "text": "In 1740 they helped drive off a British invasion.",
    "amb": "wind",
    "highlight": [
-    "patience",
-    "survival"
+    "1740"
    ],
    "shots": [
-    "calm turquoise sea with a dhow waiting at anchor, still air, harbour",
-    "medieval Swahili ship captain, the nahodha, studying the sky on deck"
+    "British ships and troops approaching St. Augustine in 1740, smoke in the distance, painterly",
+    "free Black militiamen in eighteenth century Spanish colonial dress drilling with muskets, painterly"
    ]
   },
   {
-   "text": "Missing the wind meant months of waiting.",
-   "amb": "wind",
-   "highlight": [
-    "missing",
-    "waiting"
-   ],
-   "shots": [
-    "calm turquoise sea with a dhow waiting at anchor, still air, harbour",
-    "medieval Swahili harbour town of coral stone houses with dhows on the beach at low tide"
-   ]
-  },
-  {
-   "text": "Storms came at the change of seasons.",
-   "amb": "fire",
-   "highlight": [
-    "storms",
-    "seasons"
-   ],
-   "shots": [
-    "dhow struggling in a storm on the Indian Ocean, huge waves, dark sky",
-    "dark monsoon clouds building over the Indian Ocean, strong wind driving the waves"
-   ]
-  },
-  {
-   "text": "Follow Untold History Mysteries for the true stories history books left out. Wait, or sail?",
+   "text": "Follow Untold History Mysteries for the true stories history books left out. If freedom came from a rival empire, would you take the deal?",
    "amb": "fire",
    "highlight": [
     "follow",
-    "wait",
-    "sail"
+    "deal"
    ],
    "shots": [
-    "calm turquoise sea with a dhow waiting at anchor, still air, harbour",
-    "dhow struggling in a storm on the Indian Ocean, huge waves, dark sky"
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly",
+    "eighteenth century Black militia captain in a Spanish colonial uniform, dignified, painterly portrait"
    ]
   }
  ]

@@ -4,386 +4,320 @@
  "series_tag": "S04 • EP. 04",
  "segments": [
   {
-   "text": "For about six months every year, the wind over the Indian Ocean blows from the northeast. Then it turns around and blows from the southwest. For two thousand years, sailors timed their entire lives to that turn.",
+   "text": "Two miles north of St. Augustine, in the salt marsh, there is an empty field. In 1738 it was a town. Its people had escaped from slavery in the British colonies, and Spain had declared them free.",
    "amb": "wind",
    "highlight": [
-    "six months",
-    "northeast",
-    "southwest"
+    "two miles",
+    "1738",
+    "free"
    ],
    "shots": [
-    "dark monsoon clouds building over the Indian Ocean, strong wind driving the waves",
-    "Swahili dhow with a large triangular lateen sail on the Indian Ocean, turquoise water, medieval era"
-   ]
+    "salt marsh and tidal creeks north of St. Augustine, Florida, at dawn",
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly"
+   ],
+   "overlay": "ACT ONE • THE ROAD SOUTH"
   },
   {
-   "text": "Sail too early, and you face storms. Sail too late, and you are stranded for half a year. This is the story of how Swahili sailors read the monsoon, and survived by waiting.",
+   "text": "The town was called Gracia Real de Santa Teresa de Mose. We know it as Fort Mose. It is often called the first free Black settlement legally recognized in what is now the United States.",
    "amb": "fire",
    "highlight": [
-    "early",
-    "late",
-    "waiting"
+    "Fort Mose",
+    "first"
    ],
    "shots": [
-    "dhow struggling in a storm on the Indian Ocean, huge waves, dark sky",
-    "calm turquoise sea with a dhow waiting at anchor, still air, harbour"
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly",
+    "modern park with a boardwalk over the marsh at Fort Mose, Florida"
    ]
   },
   {
-   "text": "Last episode, an army may have vanished in the desert because it misjudged nature. Now we go to sea, where the same lesson applies, and timing is everything.",
+   "text": "Last episode, Mathieu da Costa was a free Black interpreter whose story lives in a few legal papers. Fort Mose is better documented, and its story is about choosing freedom, and then defending it.",
+   "amb": "wind",
+   "highlight": [
+    "Last episode",
+    "defending"
+   ],
+   "shots": [
+    "historian reading old Spanish documents at a desk, lamplight",
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly"
+   ]
+  },
+  {
+   "text": "Start in the Carolinas. By the early 1700s, the colony of South Carolina ran on enslaved labor, much of it in the rice fields. Spanish Florida lay to the south, and the two empires were rivals.",
    "amb": "fire",
    "highlight": [
-    "army",
-    "nature",
-    "timing"
+    "South Carolina",
+    "rice"
    ],
    "shots": [
-    "dhow struggling in a storm on the Indian Ocean, huge waves, dark sky",
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight"
-   ],
-   "overlay": "ACT ONE • THE WIND"
-  },
-  {
-   "text": "The word monsoon comes from the Arabic mawsim, meaning season. In the Indian Ocean, it describes the seasonal reversal of winds caused by the different heating of land and sea.",
-   "amb": "wind",
-   "highlight": [
-    "mawsim",
-    "season",
-    "reversal"
-   ],
-   "shots": [
-    "dark monsoon clouds building over the Indian Ocean, strong wind driving the waves",
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight"
+    "rice plantation fields in colonial South Carolina with a distant plantation house, painterly",
+    "Spanish stone fortress Castillo de San Marcos in St. Augustine, Florida, eighteenth century, painterly"
    ]
   },
   {
-   "text": "Roughly from November to March, the northeast monsoon blows from Arabia and India toward East Africa. Roughly from April to September, the southwest monsoon blows the other way.",
+   "text": "In 1693 the Spanish king issued a decree. Enslaved people who escaped from the English colonies to Florida and accepted the Catholic faith would be given their freedom.",
+   "amb": "wind",
+   "highlight": [
+    "1693",
+    "freedom"
+   ],
+   "shots": [
+    "Spanish royal decree from 1693 with a wax seal, candlelight",
+    "small wooden Catholic chapel in a colonial village, eighteenth century, painterly"
+   ]
+  },
+  {
+   "text": "It was not pure kindness. Spain wanted to weaken its rival and gain loyal defenders on the border. But for people in the Carolina fields, it turned rumor into a real road south.",
    "amb": "fire",
    "highlight": [
-    "November",
-    "northeast",
-    "southwest"
+    "not pure kindness",
+    "road south"
    ],
    "shots": [
-    "many dhows sailing together across the Indian Ocean before the wind, golden light",
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight"
+    "eighteenth century Spanish governor in a powdered wig at a desk, candlelight",
+    "people walking at night through pine forest and swamp in eighteenth century Georgia, moonlight, painterly"
    ]
   },
   {
-   "text": "That pattern created a natural highway. A ship could sail from India or Arabia to East Africa with the northeast winds, trade, and then sail home with the southwest winds months later.",
+   "text": "Over the following decades, men, women and children made the journey, often on foot through forests and swamps, sometimes with help from Indigenous allies. It could take weeks.",
    "amb": "wind",
    "highlight": [
-    "highway",
-    "trade",
-    "home"
+    "on foot",
+    "weeks"
    ],
    "shots": [
-    "Swahili dhow with a large triangular lateen sail on the Indian Ocean, turquoise water, medieval era",
-    "medieval Indian port of Calicut with ships and warehouses, palm trees"
-   ]
+    "people walking at night through pine forest and swamp in eighteenth century Georgia, moonlight, painterly",
+    "salt marsh and tidal creeks north of St. Augustine, Florida, at dawn"
+   ],
+   "overlay": "ACT TWO • THE CAPTAIN"
   },
   {
-   "text": "Greek sailors knew this by the first century CE. A Greek guidebook called the Periplus of the Erythraean Sea describes trade down the East African coast. But local sailors had known it far longer.",
+   "text": "One of them became the town's leader. Francisco Menéndez was born in West Africa, identified in records as Mandinga, from the Mande-speaking peoples of the upper Niger and Senegambia.",
    "amb": "fire",
    "highlight": [
-    "Periplus",
-    "first century",
-    "longer"
+    "Francisco Menéndez",
+    "Mandinga"
    ],
    "shots": [
-    "historian writing notes at a desk with old books and maps, lamplight",
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight"
+    "eighteenth century Black militia captain in a Spanish colonial uniform, dignified, painterly portrait",
+    "free Black militiamen in eighteenth century Spanish colonial dress drilling with muskets, painterly"
    ]
   },
   {
-   "text": "Sources here include that Greek guidebook, medieval Arabic geographers like al-Masudi and Ibn Battuta, Swahili chronicles, and archaeology of the coastal towns.",
+   "text": "He had been enslaved in Carolina and escaped to Florida. At first, the governor there did not free him. Menéndez kept petitioning, year after year, to have the promise honored.",
    "amb": "wind",
    "highlight": [
-    "al-Masudi",
-    "chronicles",
-    "archaeology"
+    "petitioning"
    ],
    "shots": [
-    "historian writing notes at a desk with old books and maps, lamplight",
-    "ruins of Kilwa Kisiwani's Great Mosque with coral domes, Tanzania coast"
+    "eighteenth century Black militia captain in a Spanish colonial uniform, dignified, painterly portrait",
+    "historian reading old Spanish documents at a desk, lamplight"
    ]
   },
   {
-   "text": "The Swahili coast, stretching from Somalia to Mozambique, grew rich on this rhythm. Towns like Kilwa, Mombasa, Malindi, Lamu and Zanzibar became trading cities linking Africa to Arabia, Persia, India and China.",
-   "amb": "wind",
-   "highlight": [
-    "Swahili",
-    "Kilwa",
-    "China"
-   ],
-   "shots": [
-    "medieval Swahili harbour town of coral stone houses with dhows on the beach at low tide",
-    "ruins of Kilwa Kisiwani's Great Mosque with coral domes, Tanzania coast"
-   ],
-   "overlay": "ACT TWO • THE SHIPS"
-  },
-  {
-   "text": "Imagine a harbour at the start of the season: dozens of ships loading, merchants arguing over prices, families saying goodbye, and every captain watching the sky for the first steady wind.",
+   "text": "In 1738 a new governor, Manuel de Montiano, confirmed the freedom of the Carolina escapees and founded a settlement for them north of the city. Menéndez was named captain of its militia.",
    "amb": "fire",
    "highlight": [
-    "harbour",
-    "goodbye",
-    "steady"
+    "Montiano",
+    "captain"
    ],
    "shots": [
-    "medieval Swahili harbour town of coral stone houses with dhows on the beach at low tide",
-    "many dhows sailing together across the Indian Ocean before the wind, golden light"
+    "eighteenth century Spanish governor in a powdered wig at a desk, candlelight",
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly"
    ]
   },
   {
-   "text": "Their ships were dhows, with large triangular lateen sails that could sail across the wind as well as before it.",
+   "text": "The residents built a walled fort of earth and logs, with houses inside, a well and a small church. They farmed, fished and kept watch on the road from the north.",
+   "amb": "wind",
+   "highlight": [
+    "earth and logs",
+    "kept watch"
+   ],
+   "shots": [
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly",
+    "small wooden Catholic chapel in a colonial village, eighteenth century, painterly"
+   ]
+  },
+  {
+   "text": "The people of Mose came from many places. Spanish records name African origins such as Mandinga, Congo and Carabali. Some married Indigenous people or people of African descent in St. Augustine, and their children were baptized in the town's church. It was a new community, made of many old ones.",
+   "amb": "wind",
+   "highlight": [
+    "Mandinga",
+    "Congo",
+    "new community"
+   ],
+   "shots": [
+    "small wooden Catholic chapel in a colonial village, eighteenth century, painterly",
+    "free Black militiamen in eighteenth century Spanish colonial dress drilling with muskets, painterly"
+   ]
+  },
+  {
+   "text": "In its early years, about a hundred people lived there. They were the first line of defense for St. Augustine, and they knew what would happen to them if the British took it.",
    "amb": "fire",
    "highlight": [
-    "dhows",
-    "lateen",
-    "across"
+    "a hundred",
+    "first line"
    ],
    "shots": [
-    "Swahili dhow with a large triangular lateen sail on the Indian Ocean, turquoise water, medieval era",
-    "many dhows sailing together across the Indian Ocean before the wind, golden light"
+    "free Black militiamen in eighteenth century Spanish colonial dress drilling with muskets, painterly",
+    "Spanish stone fortress Castillo de San Marcos in St. Augustine, Florida, eighteenth century, painterly"
    ]
   },
   {
-   "text": "Many traditional East African boats were built with planks sewn together with coconut fibre rope rather than nails. Sewn hulls were flexible, easy to repair, and suited to coral coasts.",
+   "text": "In September 1739, the Stono Rebellion broke out near Charleston. Dozens of enslaved people rose up and marched south, reportedly toward Florida. It was the largest revolt in the British mainland colonies before the American Revolution.",
    "amb": "wind",
    "highlight": [
-    "sewn",
-    "coconut",
-    "flexible"
+    "1739",
+    "Stono",
+    "toward Florida"
    ],
    "shots": [
-    "close up of dhow planks sewn together with coconut fibre rope, craftsmen at work",
-    "Swahili dhow with a large triangular lateen sail on the Indian Ocean, turquoise water, medieval era"
-   ]
+    "rice plantation fields in colonial South Carolina with a distant plantation house, painterly",
+    "people walking at night through pine forest and swamp in eighteenth century Georgia, moonlight, painterly"
+   ],
+   "overlay": "ACT THREE • THE ATTACK"
   },
   {
-   "text": "Building and maintaining these ships was a skilled trade passed from father to son. Shipwrights worked mostly by eye and memory, without written plans, much like the desert guides we met in Episode Two.",
+   "text": "The British blamed Florida. In 1740 James Oglethorpe, the founder of Georgia, invaded with soldiers, Indigenous allies and warships, and besieged St. Augustine.",
    "amb": "fire",
    "highlight": [
-    "shipwrights",
-    "memory",
-    "guides"
+    "Oglethorpe",
+    "1740"
    ],
    "shots": [
-    "close up of dhow planks sewn together with coconut fibre rope, craftsmen at work",
-    "medieval Swahili ship captain, the nahodha, studying the sky on deck"
+    "British general James Oglethorpe in eighteenth century red coat, painterly portrait",
+    "British ships and troops approaching St. Augustine in 1740, smoke in the distance, painterly"
    ]
   },
   {
-   "text": "The captain, called the nahodha in Swahili, was the key decision maker. He read the sky, the clouds, the colour of the sea and the behaviour of birds and fish.",
+   "text": "The residents of Mose were evacuated into the city, and British and Carolina troops occupied the empty fort.",
+   "amb": "wind",
+   "highlight": [
+    "occupied"
+   ],
+   "shots": [
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly",
+    "British ships and troops approaching St. Augustine in 1740, smoke in the distance, painterly"
+   ]
+  },
+  {
+   "text": "Then, before dawn on June 26, 1740, Spanish soldiers, the Mose militia and Indigenous allies attacked. They took the fort back in heavy fighting. Many of the occupiers were killed or captured.",
    "amb": "fire",
    "highlight": [
-    "nahodha",
-    "sky",
-    "birds"
+    "June 26, 1740",
+    "took the fort back"
    ],
    "shots": [
-    "medieval Swahili ship captain, the nahodha, studying the sky on deck",
-    "night sky over the Indian Ocean with a dhow silhouette, stars reflected"
+    "free Black militiamen in eighteenth century Spanish colonial dress drilling with muskets, painterly",
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly"
    ]
   },
   {
-   "text": "At night, navigators used the stars. Some used a simple tool called a kamal, a wooden card on a knotted string, held at arm's length to measure the height of the Pole Star and estimate latitude.",
+   "text": "The siege failed. Oglethorpe withdrew. The free Black militia had helped save Spanish Florida.",
    "amb": "wind",
    "highlight": [
-    "stars",
-    "kamal",
-    "latitude"
+    "siege failed"
    ],
    "shots": [
-    "medieval navigator holding a kamal, a wooden card on a knotted string, to measure star height",
-    "night sky over the Indian Ocean with a dhow silhouette, stars reflected"
+    "Spanish stone fortress Castillo de San Marcos in St. Augustine, Florida, eighteenth century, painterly",
+    "free Black militiamen in eighteenth century Spanish colonial dress drilling with muskets, painterly"
    ]
   },
   {
-   "text": "Arab navigators wrote manuals of sailing directions. The most famous author was Ahmad ibn Majid, a fifteenth century pilot from the Arabian Peninsula, who described routes along the East African coast.",
+   "text": "What happened to their captain is almost unbelievable. In 1741 Menéndez sailed on a privateer to fight the British at sea. His ship was captured, and he was taken to the Bahamas, where the British sold him into slavery again.",
    "amb": "fire",
    "highlight": [
-    "manuals",
-    "ibn Majid",
-    "routes"
+    "1741",
+    "sold",
+    "again"
    ],
    "shots": [
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight",
-    "historian writing notes at a desk with old books and maps, lamplight"
+    "British privateer ship on the Caribbean sea, 1741, painterly",
+    "eighteenth century Black militia captain in a Spanish colonial uniform, dignified, painterly portrait"
+   ],
+   "overlay": "ACT FOUR • WHAT REMAINED"
+  },
+  {
+   "text": "And yet, by the 1750s, records show him back in Florida, at the head of the rebuilt Mose. How he got free a second time is not known.",
+   "amb": "wind",
+   "highlight": [
+    "back in Florida",
+    "not known"
+   ],
+   "shots": [
+    "eighteenth century Black militia captain in a Spanish colonial uniform, dignified, painterly portrait",
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly"
    ]
   },
   {
-   "text": "Now the central decision: wait or sail. The monsoon was not perfectly regular. Transitions between seasons brought calms and storms. The start and end of each season could shift.",
-   "amb": "wind",
-   "highlight": [
-    "decision",
-    "transitions",
-    "shift"
-   ],
-   "shots": [
-    "calm turquoise sea with a dhow waiting at anchor, still air, harbour",
-    "dhow struggling in a storm on the Indian Ocean, huge waves, dark sky"
-   ],
-   "overlay": "ACT THREE • WAIT OR SAIL"
-  },
-  {
-   "text": "Traditional Indian Ocean sailors often counted the sailing seasons using calendars based on days from the Persian New Year, Nairuz. Certain days were known as the opening and closing of the sea.",
-   "amb": "wind",
-   "highlight": [
-    "calendars",
-    "Nairuz",
-    "closing"
-   ],
-   "shots": [
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight",
-    "medieval Swahili ship captain, the nahodha, studying the sky on deck"
-   ]
-  },
-  {
-   "text": "The height of the southwest monsoon, from June to August, could bring very strong winds and rough seas in the Arabian Sea. Many sailors avoided sailing at its peak.",
+   "text": "The fort had been badly damaged in 1740. Its people lived in St. Augustine for years, until a new fort was built nearby in 1752.",
    "amb": "fire",
    "highlight": [
-    "June",
-    "strong",
-    "peak"
+    "1752"
    ],
    "shots": [
-    "dark monsoon clouds building over the Indian Ocean, strong wind driving the waves",
-    "dhow struggling in a storm on the Indian Ocean, huge waves, dark sky"
+    "Spanish stone fortress Castillo de San Marcos in St. Augustine, Florida, eighteenth century, painterly",
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly"
    ]
   },
   {
-   "text": "So captains chose their windows carefully: leaving with the steadier early or late winds, and avoiding the most violent weeks.",
+   "text": "In 1763 Spain handed Florida to Britain in the Treaty of Paris. The people of Mose refused to stay under British rule. They sailed with the Spanish to Cuba, and settled in Matanzas and Havana.",
    "amb": "wind",
    "highlight": [
-    "windows",
-    "steadier",
-    "avoiding"
+    "1763",
+    "Cuba"
    ],
    "shots": [
-    "medieval Swahili ship captain, the nahodha, studying the sky on deck",
-    "many dhows sailing together across the Indian Ocean before the wind, golden light"
+    "harbor of Havana and Matanzas in Cuba, 1763, with sailing ships, painterly",
+    "Spanish stone fortress Castillo de San Marcos in St. Augustine, Florida, eighteenth century, painterly"
    ]
   },
   {
-   "text": "Ibn Battuta himself sailed this coast in 1331, visiting Mogadishu, Mombasa and Kilwa. He called Kilwa one of the most beautiful and well-built towns in the world.",
+   "text": "Then the town disappeared from memory. The marsh covered its remains, and for two centuries almost no one knew where it had stood.",
    "amb": "fire",
    "highlight": [
-    "1331",
-    "Mogadishu",
-    "beautiful"
+    "two centuries"
    ],
    "shots": [
-    "ruins of Kilwa Kisiwani's Great Mosque with coral domes, Tanzania coast",
-    "medieval Swahili harbour town of coral stone houses with dhows on the beach at low tide"
+    "salt marsh and tidal creeks north of St. Augustine, Florida, at dawn",
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly"
    ]
   },
   {
-   "text": "Missing your window meant waiting months in a foreign port. That was not wasted time. Merchants traded, married, built partnerships, and spread religion and language.",
+   "text": "In the 1980s, archaeologists led by Kathleen Deagan excavated the site and found the remains of the second fort. Today it is a National Historic Landmark and a state park.",
+   "amb": "wind",
+   "highlight": [
+    "archaeologists",
+    "National Historic Landmark"
+   ],
+   "shots": [
+    "archaeologists excavating a site in a Florida marsh, modern",
+    "modern park with a boardwalk over the marsh at Fort Mose, Florida"
+   ]
+  },
+  {
+   "text": "A word on that word first. Free Black communities existed elsewhere in the Americas before 1738. What makes Mose special is that, inside today's United States, it was a town founded by law for free Black people, with its own militia.",
    "amb": "fire",
    "highlight": [
-    "months",
-    "partnerships",
-    "language"
+    "first",
+    "by law"
    ],
    "shots": [
-    "medieval Swahili harbour town of coral stone houses with dhows on the beach at low tide",
-    "medieval Swahili merchant in white robes and turban in a coral stone house"
+    "historian reading old Spanish documents at a desk, lamplight",
+    "modern park with a boardwalk over the marsh at Fort Mose, Florida"
    ]
   },
   {
-   "text": "In fact, that forced waiting helped create Swahili culture itself: a blend of African Bantu roots with Arabic, Persian and Indian influences, shaped by centuries of visitors waiting for the wind.",
+   "text": "Next episode, we go to the mountains of Jamaica and a woman the British could not defeat, whose people forced an empire to sign a treaty.",
    "amb": "wind",
    "highlight": [
-    "culture",
-    "Bantu",
-    "waiting"
+    "Jamaica",
+    "treaty"
    ],
    "shots": [
-    "medieval Swahili merchant in white robes and turban in a coral stone house",
-    "Lamu town on the Kenyan coast with dhows in the harbour, present day"
-   ]
-  },
-  {
-   "text": "What was traded? From Africa: gold, ivory, mangrove poles, iron, and sadly also enslaved people. Into Africa: cloth, beads, porcelain, and other goods.",
-   "amb": "fire",
-   "highlight": [
-    "gold",
-    "ivory",
-    "porcelain"
+    "misty Blue Mountains of Jamaica with dense forest, painterly",
+    "historian reading old Spanish documents at a desk, lamplight"
    ],
-   "shots": [
-    "ivory, gold, mangrove poles, Chinese porcelain and Indian cloth on a medieval dock",
-    "medieval Swahili harbour town of coral stone houses with dhows on the beach at low tide"
-   ],
-   "overlay": "ACT FOUR • THE LEGACY"
-  },
-  {
-   "text": "Shipwrecks did happen. Storms at the change of seasons, coral reefs and overloaded cargo all sank ships. The survivors' stories, and the cargoes found by archaeologists, remind us how real the risks were.",
-   "amb": "wind",
-   "highlight": [
-    "shipwrecks",
-    "reefs",
-    "risks"
-   ],
-   "shots": [
-    "dhow struggling in a storm on the Indian Ocean, huge waves, dark sky",
-    "ivory, gold, mangrove poles, Chinese porcelain and Indian cloth on a medieval dock"
-   ]
-  },
-  {
-   "text": "The monsoon trade connected East Africa to a world economy long before Europeans arrived. When the Portuguese came in 1498, they needed local pilots who knew the winds.",
-   "amb": "wind",
-   "highlight": [
-    "connected",
-    "1498",
-    "pilots"
-   ],
-   "shots": [
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight",
-    "Swahili dhow with a large triangular lateen sail on the Indian Ocean, turquoise water, medieval era"
-   ]
-  },
-  {
-   "text": "Vasco da Gama reached Malindi in 1498 and hired a local pilot to guide him across to India. Without monsoon knowledge from the Indian Ocean world, his voyage would have failed.",
-   "amb": "wind",
-   "highlight": [
-    "da Gama",
-    "Malindi",
-    "pilot"
-   ],
-   "shots": [
-    "Swahili dhow with a large triangular lateen sail on the Indian Ocean, turquoise water, medieval era",
-    "medieval Indian port of Calicut with ships and warehouses, palm trees"
-   ]
-  },
-  {
-   "text": "Today, dhows still sail on the monsoon in places like Lamu and Zanzibar, though engines have replaced many sails. Lamu Old Town is a UNESCO World Heritage Site.",
-   "amb": "fire",
-   "highlight": [
-    "Lamu",
-    "Zanzibar",
-    "UNESCO"
-   ],
-   "shots": [
-    "Lamu town on the Kenyan coast with dhows in the harbour, present day",
-    "Swahili dhow with a large triangular lateen sail on the Indian Ocean, turquoise water, medieval era"
-   ]
-  },
-  {
-   "text": "Next episode, the monsoon brings a remarkable visitor. In 1418, a giant Chinese fleet commanded by Admiral Zheng He reaches East Africa, and goes home with a giraffe.",
-   "amb": "wind",
-   "highlight": [
-    "1418",
-    "Zheng He",
-    "giraffe"
-   ],
-   "shots": [
-    "many dhows sailing together across the Indian Ocean before the wind, golden light",
-    "medieval Arab map of the Indian Ocean with East Africa, Arabia and India, candlelight"
-   ],
-   "overlay": "NEXT • ZHENG HE AT MALINDI"
+   "overlay": "NEXT • QUEEN NANNY"
   },
   {
    "text": "If real history grips you more than fiction, follow Untold History Mysteries.",
@@ -392,21 +326,19 @@
     "follow"
    ],
    "shots": [
-    "calm turquoise sea with a dhow waiting at anchor, still air, harbour",
-    "medieval Swahili ship captain, the nahodha, studying the sky on deck"
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly",
+    "eighteenth century Black militia captain in a Spanish colonial uniform, dignified, painterly portrait"
    ]
   },
   {
-   "text": "For now, one question. Would you have the patience to wait six months for the right wind, knowing that rushing could cost your life?",
+   "text": "For now, one question. If freedom came from a rival empire with its own motives, would you take the deal?",
    "amb": "fire",
    "highlight": [
-    "patience",
-    "wind",
-    "rushing"
+    "one question"
    ],
    "shots": [
-    "calm turquoise sea with a dhow waiting at anchor, still air, harbour",
-    "medieval Swahili ship captain, the nahodha, studying the sky on deck"
+    "small earth and log fort surrounded by salt marsh in Spanish Florida, 1738, painterly",
+    "eighteenth century Black militia captain in a Spanish colonial uniform, dignified, painterly portrait"
    ]
   }
  ]
