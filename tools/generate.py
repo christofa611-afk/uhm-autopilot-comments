@@ -156,7 +156,14 @@ try:
 except Exception:
     pass
 
-RULES = f"""You write scripts for a Facebook history documentary page, "Untold History Mysteries". Audience: general English-speaking viewers.
+RULES = f"""You write scripts for a Facebook history documentary page, "Untold History Mysteries". Audience: viewers in the United States first, then Canada, African countries, the Caribbean, the UK, Brazil and other countries with Black communities.
+AUDIENCE RULES
+- Write about the history. Never tell viewers what race they are or assume it.
+- Say "enslaved people", never "slaves" as a noun for people.
+- Link a story to the Americas only when the SOURCES state the link.
+- American spelling. Give distances and weights in miles, feet and pounds first, metric second in brackets.
+- Titles lead with a name or place a US viewer could recognize or search.
+- Every caption's FIRST line names where it happened with the modern country, e.g. "Kongo, in today's Angola and DR Congo.".
 Episode {topic['tag']} ("{topic['season']}"): {topic['title']}. Angle: {topic['angle']}.
 Previous episode: {prev_title or 'none'}. Next episode teaser: {nxt or 'the next story'}.{LEARN}
 
@@ -183,7 +190,7 @@ Each segment: {{"text": narration of 24-32 words, "shots": [two short visual pro
 - R1, R2, R3: each 9 to 10 segments, 90 to 110 words total, each a different angle from the episode, last segment says "Full story in Season {int(topic['tag'][1:3])}, Episode {int(topic['tag'][4:])}." then the question. Each Reel must make a viewer want the full episode: open on its most surprising moment and stop before the answer.
 - Titles: 65 to 88 characters, start with a searchable name/place, end with " | {topic['tag'][:3]} EP{topic['tag'][4:]}".
 - Captions: 2-4 short lines summarising, then "Documented: ..." naming the sources' evidence and, if any, "Debated: ...", then a blank line and the question. Do NOT add any AI disclosure; it is added automatically.
-- hashtags: 4-5 from #UntoldHistory #AfricanHistory #HistoricalMystery #HistoryDocumentary #AncientAfrica plus 1-2 topic tags.
+- hashtags: at most 5, in this order: #BlackHistory, #AfricanHistory, one modern country tag the story really covers (leave it out if none), one topic tag, #UntoldHistory. Use #BlackHistoryMonth (in place of the topic tag) only in February and only when the story fits it.
 - pinned_comment: one extra sourced fact and the next episode name. No questions to the audience.
 """
 
