@@ -9,13 +9,13 @@ usage: policywatch.py [--dry]   (--dry: report only, write nothing, open no issu
 import json, os, re, sys, glob, hashlib, difflib, html, urllib.request, datetime
 DRY = "--dry" in sys.argv
 PAGES = {
-    "community-standards": "https://transparency.meta.com/policies/community-standards/",
-    "content-distribution": "https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/",
+    "cdg-changes-log": "https://transparency.meta.com/features/approach-to-ranking/cdgs-changes-corrections/",
+    "types-of-content-we-demote": "https://transparency.meta.com/features/approach-to-ranking/types-of-content-we-demote/",
     "engagement-bait": "https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/engagement-bait/",
-    "unoriginal-content": "https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/unoriginal-content/",
     "inauthentic-sharing": "https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/inauthentic-sharing",
-    "branded-content": "https://transparency.meta.com/policies/other-policies/branded-content-policies/",
-    "ai-labels": "https://transparency.meta.com/governance/tracking-impact/labeling-ai-content/",
+    "pages-predicted-spam": "https://transparency.meta.com/features/approach-to-ranking/content-distribution-guidelines/pages-predicted-spam",
+    "low-quality-content": "https://transparency.meta.com/enforcement/taking-action/repeatedly-posting-low-quality-content/",
+    "community-standards": "https://transparency.meta.com/policies/community-standards/",
 }
 STATE = "policy/state.json"
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
@@ -23,8 +23,19 @@ GH = os.environ.get("GITHUB_TOKEN", ""); REPO = os.environ.get("GITHUB_REPOSITOR
 
 
 def fetch(url):
+    # Meta's pages are built by JavaScript, so a plain download is nearly empty; the free public
+    # reader r.jina.ai returns the rendered text. Try direct first.
+    try:
+        t = fetch_raw(url)
+        if len(t) >= 500: return t
+    except Exception:
+        pass
+    return fetch_raw("https://r.jina.ai/" + url)
+
+
+def fetch_raw(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (uhm-policy-watch)"})
-    raw = urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace")
+    raw = urllib.request.urlopen(req, timeout=90).read().decode("utf-8", "replace")
     raw = re.sub(r"(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>", " ", raw)
     txt = html.unescape(re.sub(r"(?s)<[^>]+>", "\n", raw))
     lines = [re.sub(r"\s+", " ", l).strip() for l in txt.splitlines()]
