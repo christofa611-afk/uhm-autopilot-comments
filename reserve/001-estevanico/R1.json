@@ -1,0 +1,100 @@
+{
+ "id": "UF01_R1",
+ "kind": "reel",
+ "series_tag": "Untold Files • No. 01",
+ "segments": [
+  {
+   "text": "Only four men survived an expedition of six hundred.",
+   "amb": "wind",
+   "highlight": [
+    "four",
+    "six hundred"
+   ],
+   "shots": [
+    "vast desert of northern Mexico with mountains, four small travelers walking, painterly",
+    "sixteenth century Spanish soldiers in armor wading through a Florida swamp, exhausted, painterly"
+   ]
+  },
+  {
+   "text": "One of them was an enslaved man born in Morocco, called Estevanico.",
+   "amb": "fire",
+   "highlight": [
+    "Estevanico",
+    "Morocco"
+   ],
+   "shots": [
+    "sixteenth century North African man from Morocco in traveler's clothes, confident, painterly portrait",
+    "walled coastal town of Azemmour in Morocco on a river mouth, sixteenth century"
+   ]
+  },
+  {
+   "text": "In 1528 the Spanish expedition landed in Florida, lost its ships, and built rafts from stirrups and shirts.",
+   "amb": "wind",
+   "highlight": [
+    "1528",
+    "rafts"
+   ],
+   "shots": [
+    "crude wooden rafts with makeshift sails on the Gulf of Mexico at dusk, painterly",
+    "Spanish sailing ships anchored off the flat green coast of Florida, 1528, painterly"
+   ]
+  },
+  {
+   "text": "The rafts washed up in Texas.",
+   "amb": "fire",
+   "highlight": [
+    "Texas"
+   ],
+   "shots": [
+    "sandy barrier island on the Texas Gulf coast, grey sea, windswept grass",
+    "crude wooden rafts with makeshift sails on the Gulf of Mexico at dusk, painterly"
+   ]
+  },
+  {
+   "text": "For eight years, four survivors walked west across Texas and northern Mexico.",
+   "amb": "wind",
+   "highlight": [
+    "eight years"
+   ],
+   "shots": [
+    "vast desert of northern Mexico with mountains, four small travelers walking, painterly",
+    "Indigenous village of the American Southwest with adobe houses, crowds gathering, painterly"
+   ]
+  },
+  {
+   "text": "Estevanico went ahead, spoke with each new people, and found the routes.",
+   "amb": "fire",
+   "highlight": [
+    "went ahead"
+   ],
+   "shots": [
+    "sixteenth century North African man from Morocco in traveler's clothes, confident, painterly portrait",
+    "Indigenous village of the American Southwest with adobe houses, crowds gathering, painterly"
+   ]
+  },
+  {
+   "text": "He was the scout, the diplomat and the interpreter.",
+   "amb": "wind",
+   "highlight": [
+    "scout",
+    "interpreter"
+   ],
+   "shots": [
+    "sixteenth century North African man from Morocco in traveler's clothes, confident, painterly portrait",
+    "sixteenth century travelers kneeling beside villagers in the American Southwest, respectful, painterly"
+   ]
+  },
+  {
+   "text": "Full story in Untold Files, Number One. So who was really leading the journey?",
+   "amb": "fire",
+   "highlight": [
+    "Number One",
+    "leading"
+   ],
+   "shots": [
+    "sixteenth century Spanish map of North America with blank interior, candlelight",
+    "old printed Spanish book from 1542 open on a wooden table, lamplight"
+   ]
+  }
+ ]
+}
