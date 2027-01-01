@@ -75,12 +75,21 @@ def models():
     def score(i):
         v = re.search(r"gemini-(\d+(?:\.\d+)?)", i)
         return (float(v.group(1)) if v else 0, "flash" in i)
-    good = [i for i in ids if re.fullmatch(r"gemini-\d+(\.\d+)?-(flash|pro)(-latest)?", i)]
-    return sorted(good, key=score, reverse=True)[:3] or ["gemini-2.5-flash", "gemini-2.0-flash"]
+    good = [i for i in ids if re.fullmatch(r"gemini-\d+(\.\d+)?-(flash|pro|flash-lite)(-latest)?", i)]
+    good = sorted(good, key=score, reverse=True)
+    return ([i for i in good if i.endswith("flash")][:3] + [i for i in good if i.endswith("pro")][:1] + [i for i in good if "lite" in i][:1]) or ["gemini-2.5-flash", "gemini-2.0-flash"]
 MODELS = models()
 log("models", MODELS)
 
+import time
 def ask(messages, want_json=True):
+    for attempt in range(4):  # free-tier models are sometimes busy (503): wait and try again
+        if attempt: time.sleep(45 * attempt)
+        r = ask_once(messages, want_json)
+        if r is not None: return r
+    return None
+
+def ask_once(messages, want_json=True):
     for model in MODELS:
         body = {"model": model, "messages": messages, "temperature": 0.4}
         if want_json: body["response_format"] = {"type": "json_object"}
