@@ -59,27 +59,7 @@ except RuntimeError:
 now = datetime.datetime.now(datetime.timezone.utc)
 plan = json.load(open("comments.json"))
 
-# Affiliate links (affiliate.json): nothing posts while the list is empty. At most one a day, only
-# on the evening episode, always with the disclosure, rotating links, and gated like any other text.
-AFF = json.load(open("affiliate.json")) if os.path.exists("affiliate.json") else {"links": []}
-AFF_LINKS = [l for l in AFF.get("links", []) if str(l.get("url", "")).startswith("https://")]
-def affiliate_comment(p, page_comments):
-    if not AFF_LINKS or not p["label"].endswith(" " + AFF.get("only_on", "EP")) or page_comments >= 2:
-        return
-    day = p["label"].split()[0]
-    if sum(1 for x in done if x.startswith("affiliate")) >= AFF.get("max_per_day", 1):
-        return
-    n = int(datetime.date.fromisoformat(day).toordinal()) if re.fullmatch(r"\d{4}-\d{2}-\d{2}", day) else 0
-    link = AFF_LINKS[n % len(AFF_LINKS)]
-    text = f"{link.get('text', 'Recommended').strip()} {link['url']}\n\n{AFF['disclosure']}"
-    if any(re.search(b, text.lower()) for b in BAIT):
-        problems.append(f"affiliate text for {p['label']} failed the bait check; not posted"); return
-    r = call("POST", f"{p['post_id']}/comments", message=text)
-    done.append(f"affiliate link on {p['label']}: {r.get('id')}")
 problems, done = [], []
-_g = {}
-exec(open("pipeline/gate.py").read().split("def probe")[0].replace("D, R = sys.argv[1], sys.argv[2]", "").replace('meta = json.load(open(f"{D}/meta.json"))', ""), _g)
-BAIT = _g["BAIT"] + _g["MISINFO"] + _g["HATE"]
 
 for p in plan:
     slot = ts(p["slot_utc"])
@@ -107,7 +87,6 @@ for p in plan:
         if not mine:
             r = call("POST", f"{pid}/comments", message=p["text"])
             done.append(f"commented on {p['label']}: {r.get('id')}")
-        affiliate_comment(p, len(mine))
     except RuntimeError as e:
         problems.append(f"{p['label']}: comment failed: {e}")
 
