@@ -22,8 +22,16 @@ except Exception:
 
 g = subprocess.run(["python3", "pipeline/gate.py", D, O], capture_output=True, text=True, env=dict(os.environ, UHM_EP_MIN="300"))
 print(g.stdout[-3000:], g.stderr[-2000:])
-if g.returncode != 0 or "FAIL" in g.stdout:
-    sys.exit("Policy gate failed: nothing scheduled for " + DAY)
+# Each video stands alone: the ones that pass the gate are scheduled, the ones that fail are skipped
+# (never published). Fewer than 4 passing makes the job fail so GitHub emails the owner.
+try:
+    rows = json.loads(g.stdout[g.stdout.index("["):])
+except Exception:
+    rows = []
+PASS = {r.get("key") for r in rows if r.get("gate") == "PASS"}
+FAILED = {r.get("key") or r.get("id", "").split("_")[-1]: r.get("fails") for r in rows if r.get("gate") != "PASS"}
+if not PASS:
+    sys.exit("Policy gate failed for every video: nothing scheduled for " + DAY)
 
 if os.path.exists(f"{D}/posted.json") and not DAY.startswith("test-"):
     done = json.load(open(f"{D}/posted.json"))
@@ -50,6 +58,9 @@ except Exception as e:
 taken = {int(x["scheduled_publish_time"]): x["id"] for x in sched if x.get("scheduled_publish_time")}
 for k, m in meta.items():
     if k in posted: continue
+    if k not in PASS:
+        posted[k] = {"slot_utc": m["slot_utc"], "video_id": "", "post_id": "", "skipped": "failed the policy gate: " + "; ".join(FAILED.get(k) or ["unknown"])}
+        print("skipped (gate)", k, FAILED.get(k)); continue
     when = int(datetime.datetime.fromisoformat(m["slot_utc"].replace("Z", "+00:00")).timestamp())
     if when in taken:
         posted[k] = {"slot_utc": m["slot_utc"], "video_id": "", "post_id": taken[when]}
@@ -83,9 +94,13 @@ if os.path.exists(PART): os.remove(PART)
 plan = json.load(open("comments.json"))
 have = {p["post_id"] for p in plan}
 for k, v in posted.items():
-    if v["post_id"] not in have:
+    if v.get("post_id") and v["post_id"] not in have:
         plan.append({"label": f"{DAY} {k}", "slot_utc": v["slot_utc"], "post_id": v["post_id"], "text": meta[k]["pinned_comment"]})
 plan.sort(key=lambda x: x["slot_utc"])
 json.dump(plan, open("comments.json", "w"), indent=1, ensure_ascii=False)
 if os.path.exists("hooktest/plan.json"):
     subprocess.run([sys.executable, "tools/hooklog.py"])
+
+if FAILED:
+    n = sum(1 for v in posted.values() if v.get("post_id"))
+    sys.exit(f"{DAY}: {len(FAILED)} video(s) failed the policy gate and were skipped; {n} scheduled" + (" (below the 3-a-day minimum)" if n < 3 else ""))

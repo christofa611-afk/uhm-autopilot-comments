@@ -114,6 +114,12 @@ for p in plan:
 if exp and datetime.datetime.fromtimestamp(exp, datetime.timezone.utc) - now < datetime.timedelta(days=14):
     problems.append(f"The PAGE_TOKEN secret ({token_note}) runs out within 14 days. Save the never-expiring Page token instead.")
 upcoming = [p for p in plan if now < ts(p["slot_utc"]) <= now + datetime.timedelta(hours=24)]
+# The Page should get at least 3 posts every day: warn when today or the next 2 days fall short.
+for dd in range(3):
+    day = (now + datetime.timedelta(days=dd)).date()
+    n = sum(1 for p in plan if ts(p["slot_utc"]).date() == day)
+    if n < 3 and (dd > 0 or now.hour < 12):
+        problems.append(f"{day}: only {n} post(s) scheduled, below the 3-a-day minimum (a script failed its checks and the reserve could not cover it, or production stalled).")
 last = max((ts(p["slot_utc"]) for p in plan), default=now)
 if last < now + datetime.timedelta(hours=30):
     # Normally at least ~36 h of posts are planned, so this catches a stalled production run within hours.

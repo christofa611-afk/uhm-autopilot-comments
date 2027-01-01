@@ -105,6 +105,7 @@ jobs:
           retention-days: 3
   publish:
     needs: [plan, render]
+    if: always() && needs.plan.outputs.day != ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -120,8 +121,8 @@ jobs:
           which ffmpeg || (sudo apt-get update -q && sudo apt-get install -y -q ffmpeg)
           mkdir -p out && sudo mkdir -p /opt/uhm/work && sudo chown -R $USER /opt/uhm
           for K in R1 R2 EP R3; do
-            cp art/out-$K/$K.mp4 art/out-$K/$K.log out/
-            mkdir -p /opt/uhm/work/$K && cp art/out-$K/caps_$K/caps.ass /opt/uhm/work/$K/
+            cp art/out-$K/$K.mp4 art/out-$K/$K.log out/ 2>/dev/null || echo "no render for $K (it will be skipped)"
+            mkdir -p /opt/uhm/work/$K && cp art/out-$K/caps_$K/caps.ass /opt/uhm/work/$K/ 2>/dev/null || true
           done
           python3 tools/publish.py ${{ needs.plan.outputs.day }} 2>&1 | tee publish.log; exit ${PIPESTATUS[0]}
       - name: Take out a generated day that failed the video gate (the next run rewrites that date)
@@ -137,7 +138,7 @@ jobs:
         if: failure()
         run: |
           D=${{ needs.plan.outputs.day }}
-          mkdir -p /tmp/m/$D && cp out/*.mp4 /tmp/m/$D/ && cd /tmp/m
+          mkdir -p /tmp/m/$D && (cp out/*.mp4 /tmp/m/$D/ || true) && cd /tmp/m
           git init -q && git checkout -q -b media
           git config user.name "uhm-bot"; git config user.email "uhm-bot@users.noreply.github.com"
           git add . && git commit -qm "Videos for $D (scheduling failed)"
