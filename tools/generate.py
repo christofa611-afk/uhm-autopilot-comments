@@ -1,20 +1,26 @@
-"""Write the next new day with GitHub Models, grounded in Wikipedia, then fact-check it.
-usage: generate.py [--test]   prints the date it wrote, or nothing (the encore fallback then runs).
-Needs GITHUB_TOKEN with models:read. Never publishes anything itself."""
+"""Write the next new day with a free Gemini API key, grounded in Wikipedia, then check it:
+policy patterns, structure, growth rules (hook gate), a near-copy check against every earlier day,
+and a second-pass fact check of every claim against the sources. Up to 3 revision rounds.
+usage: generate.py [--test]   prints the date it wrote, or nothing (the reserve fallback then runs).
+Needs the repository secret GEMINI_API_KEY (free tier). Never publishes anything itself."""
 import json, os, re, sys, glob, datetime, urllib.request, urllib.parse
 sys.path.insert(0, "writer")
 from common import write, m as mkmeta
 TEST = "--test" in sys.argv
-MODELS = ["openai/gpt-4.1", "openai/gpt-4o"]
-TOKEN = os.environ.get("GITHUB_TOKEN", "")
+KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+API = "https://generativelanguage.googleapis.com/v1beta/openai"
+if not KEY:
+    print("GEMINI_API_KEY is not set; no new day written", file=sys.stderr); sys.exit(0)
 now = datetime.datetime.now(datetime.timezone.utc)
 
 def log(*a): print(*a, file=sys.stderr)
 
 # ---- which date and topic ----
 days = sorted(os.path.basename(os.path.dirname(p)) for p in glob.glob("days/*/meta.json") if not os.path.basename(os.path.dirname(p)).startswith("test-"))
-last = datetime.date.fromisoformat(days[-1])
-target = max(last + datetime.timedelta(days=1), now.date() + datetime.timedelta(days=1))
+# earliest date from tomorrow on with no folder (fills a gap left by a rejected day first)
+target = now.date() + datetime.timedelta(days=1)
+while target.isoformat() in days:
+    target += datetime.timedelta(days=1)
 if not TEST and datetime.datetime.combine(target, datetime.time(23, 30), datetime.timezone.utc) > now + datetime.timedelta(days=27):
     sys.exit(0)
 used = set()
@@ -24,13 +30,11 @@ topics = json.load(open("plans/topics.json"))
 todo = [t for t in topics if t["tag"] not in used]
 if not todo:
     log("topic list finished"); sys.exit(0)
-topic = todo[0]
-prev_title = None
-for p in sorted(glob.glob("days/*/meta.json"), reverse=True):
-    if not os.path.exists(os.path.dirname(p) + "/rerun.json"):
-        prev_title = json.load(open(p))["EP"]["title"].split("|")[0].strip(); break
-nxt = todo[1]["title"] if len(todo) > 1 else None
-
+# a topic rejected twice, or without enough sources, is passed over so the list never stalls
+rej = {}
+for f in glob.glob("gen-reports/*.json"):
+    tg = os.path.basename(f)[:-5].split("-")[-1]; rej[tg] = rej.get(tg, 0) + 1
+todo = [t for t in todo if rej.get(t["tag"], 0) < 2]
 # ---- sources ----
 def wiki(title):
     q = urllib.parse.urlencode({"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": title, "format": "json"})
@@ -39,27 +43,49 @@ def wiki(title):
     for pg in pages.values():
         if pg.get("extract"): return pg["title"], pg["extract"]
     return None, ""
-sources, text = [], ""
-for w in topic["wiki"]:
+topic, sources, text = None, [], ""
+for cand in todo[:4]:
+    sources, text = [], ""
+    for w in cand["wiki"]:
+        try:
+            t, ex = wiki(w)
+        except Exception as e:
+            log("wiki failed", w, e); continue
+        if ex:
+            ex = re.split(r"\n== (See also|References|Notes|Further reading|External links) ==", ex)[0]
+            sources.append(f"https://en.wikipedia.org/wiki/{urllib.parse.quote(t.replace(' ', '_'))}")
+            text += f"\n\n### SOURCE: {t}\n{ex[:14000]}"
+    if len(text) >= 2000:
+        topic = cand; break
+    log("not enough source text for", cand["tag"])
+if not topic:
+    log("no topic with enough sources"); sys.exit(0)
+rest = [t for t in todo if t is not topic]
+nxt = rest[0]["title"] if rest else None
+prev_title = None
+for p in sorted(glob.glob("days/*/meta.json"), reverse=True):
+    prev_title = json.load(open(p))["EP"]["title"].split("|")[0].strip(); break
+
+def models():
     try:
-        t, ex = wiki(w)
+        req = urllib.request.Request(API + "/models", headers={"Authorization": f"Bearer {KEY}"})
+        ids = [m["id"].split("/")[-1] for m in json.load(urllib.request.urlopen(req, timeout=60))["data"]]
     except Exception as e:
-        log("wiki failed", w, e); continue
-    if ex:
-        ex = re.split(r"\n== (See also|References|Notes|Further reading|External links) ==", ex)[0]
-        sources.append(f"https://en.wikipedia.org/wiki/{urllib.parse.quote(t.replace(' ', '_'))}")
-        text += f"\n\n### SOURCE: {t}\n{ex[:14000]}"
-if len(text) < 2000:
-    log("not enough source text"); sys.exit(0)
+        log("model list failed", str(e)[:200]); ids = []
+    def score(i):
+        v = re.search(r"gemini-(\d+(?:\.\d+)?)", i)
+        return (float(v.group(1)) if v else 0, "flash" in i)
+    good = [i for i in ids if re.fullmatch(r"gemini-\d+(\.\d+)?-(flash|pro)(-latest)?", i)]
+    return sorted(good, key=score, reverse=True)[:3] or ["gemini-2.5-flash", "gemini-2.0-flash"]
+MODELS = models()
+log("models", MODELS)
 
 def ask(messages, want_json=True):
     for model in MODELS:
         body = {"model": model, "messages": messages, "temperature": 0.4}
         if want_json: body["response_format"] = {"type": "json_object"}
-        req = urllib.request.Request("https://models.github.ai/inference/chat/completions", data=json.dumps(body).encode(),
-                                     headers={"Authorization": f"Bearer {TOKEN}", "Content-Type": "application/json",
-                                              "Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28",
-                                              "User-Agent": "uhm-history-bot/1.0"})
+        req = urllib.request.Request(API + "/chat/completions", data=json.dumps(body).encode(),
+                                     headers={"Authorization": f"Bearer {KEY}", "Content-Type": "application/json"})
         raw = ""
         try:
             resp = urllib.request.urlopen(req, timeout=300)
@@ -86,12 +112,15 @@ HARD RULES
 - Use ONLY facts stated in the SOURCES below. Do not add any fact, number, name or date that is not in the SOURCES. If the sources disagree or say something is uncertain, say "debated" or "tradition says".
 - No graphic violence, injuries, blood, torture, chains, nudity or cruelty, in words or in visual prompts. Describe conflict through decisions, politics and outcomes.
 - No engagement bait (never "like", "share", "comment", "follow", "tag"). No hate. No sensational false claims.
-- First sentence is a 3-second hook, never starting with "In the year".
+- Hook gate: before writing, draft 5 different opening hooks for EACH video (silent-autoplay friendly: vivid, concrete, no spoiler, no cheap clickbait) and put them in "hooks"; open each video with the strongest one. The first sentence is a 3-second hook that starts straight in the scene, never with "In the year" or any preamble.
+- Retention: in the EP, bring a new revelation or turn at least every 5 segments (about every 30-45 seconds). End on irony, a takeaway or a natural question.
+- Original and transformative: tell this story in a fresh way; do not reuse sentences or the structure of earlier episodes.
 - Every video ends with an open question as its final sentence, ending with "?".
 
 OUTPUT: one JSON object:
 {{
  "EP": [segments],  "R1": [segments], "R2": [segments], "R3": [segments],
+ "hooks": {{"EP": [5 strings], "R1": [5], "R2": [5], "R3": [5]}},
  "meta": {{"EP": {{"title":..., "caption":..., "hashtags":[...], "pinned_comment":...}}, "R1": {{...}}, "R2": {{...}}, "R3": {{...}}}}
 }}
 Each segment: {{"text": narration of 24-32 words, "shots": [two short visual prompts for an AI video model: place, objects, era, light, camera; no text, no gore], "amb": "wind" or "fire", "highlight": [2-3 words or short phrases copied exactly from text], "overlay": optional}}.
@@ -111,6 +140,27 @@ g = {}
 exec(open("pipeline/gate.py").read().split("def probe")[0].replace("D, R = sys.argv[1], sys.argv[2]", "").replace('meta = json.load(open(f"{D}/meta.json"))', ""), g)
 PATS = sum((g[n] for n in ["BAIT", "HATE", "MISINFO", "GRAPHIC"] if n in g), [])
 
+import difflib
+def grams(t, n=6):
+    w = re.findall(r"[a-z']+", t.lower()); return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
+OLD = []
+for p in glob.glob("days/*/meta.json"):
+    dd = os.path.dirname(p)
+    try:
+        mt = json.load(open(p)); txt = " ".join(x["text"] for k in ("EP", "R1", "R2", "R3") for x in json.load(open(f"{dd}/{k}.json"))["segments"])
+        OLD.append((dd, [mt[k]["title"].split("|")[0].strip().lower() for k in mt], grams(txt)))
+    except Exception:
+        pass
+def nearcopy(d):
+    out = []
+    txt = " ".join(x["text"] for k in ("EP", "R1", "R2", "R3") for x in d[k]); g = grams(txt)
+    titles = [d["meta"][k]["title"].split("|")[0].strip().lower() for k in ("EP", "R1", "R2", "R3")]
+    for dd, ot, og in OLD:
+        if g and len(g & og) / len(g) > 0.08: out.append(f"too similar to earlier day {dd}: rewrite in fresh words")
+        for t in titles:
+            if any(difflib.SequenceMatcher(None, t, x).ratio() > 0.8 for x in ot): out.append(f"title '{t}' is too close to one used on {dd}")
+    return out[:5]
+
 def problems(d):
     out = []
     try:
@@ -128,6 +178,9 @@ def problems(d):
             for p in PATS:
                 if re.search(p, alltext): out.append(f"{k} contains a banned pattern {p}")
         if sum(1 for s in d["EP"] if str(s.get("overlay", "")).startswith("ACT")) < 4: out.append("EP needs four ACT overlays")
+        for k in ["EP", "R1", "R2", "R3"]:
+            if len(d.get("hooks", {}).get(k, [])) < 5: out.append(f"hooks: give 5 candidate hooks for {k}")
+        out += nearcopy(d)
     except Exception as e:
         out.append(f"bad structure: {e}")
     return out

@@ -1,28 +1,723 @@
 [
- {"tag":"S05E03","season":"Kingdoms Forgotten","title":"The Candaces of Meroë","wiki":["Kandake","Amanirenas","Meroë"],"angle":"Kushite ruling queens, and Amanirenas's war with Rome ending in the treaty of Samos (c. 21-20 BC)"},
- {"tag":"S05E04","season":"Kingdoms Forgotten","title":"Aksum, One of Four Great Powers","wiki":["Kingdom of Aksum","Adulis"],"angle":"why the Persian prophet Mani listed Aksum among the four great kingdoms of the world, and why it is forgotten"},
- {"tag":"S05E05","season":"Kingdoms Forgotten","title":"The Fallen Stele of Aksum","wiki":["Obelisk of Axum","Great Stele"],"angle":"how the giant stelae were carved and raised, why the largest fell, and the return of one from Rome"},
- {"tag":"S05E06","season":"Kingdoms Forgotten","title":"The Ark of the Covenant Claim","wiki":["Church of Our Lady Mary of Zion","Kebra Nagast"],"angle":"what the Ethiopian tradition claims, what the Kebra Nagast says, and why no outsider can verify it; clearly label it as tradition"},
- {"tag":"S05E07","season":"Kingdoms Forgotten","title":"Lalibela's Rock Churches","wiki":["Rock-Hewn Churches, Lalibela","Gebre Mesqel Lalibela"],"angle":"churches carved downward into solid rock in the 12th-13th century, how and why"},
- {"tag":"S05E08","season":"Kingdoms Forgotten","title":"Kilwa: The Coral City","wiki":["Kilwa Kisiwani","Husuni Kubwa"],"angle":"the Swahili city that controlled the gold trade, its coins, palace and decline"},
- {"tag":"S05E09","season":"Kingdoms Forgotten","title":"Ife's Bronze Heads","wiki":["Ife bronze head","Ife Empire"],"angle":"naturalistic copper-alloy heads from the 12th-15th centuries and how Europe first reacted to them"},
- {"tag":"S05E10","season":"Kingdoms Forgotten","title":"The Walls of Benin","wiki":["Walls of Benin","Kingdom of Benin"],"angle":"the earthworks of Benin, how big they were (estimates debated), and what they were for"},
- {"tag":"S05E11","season":"Kingdoms Forgotten","title":"The Benin Bronzes and the Royal Court","wiki":["Benin Bronzes","Oba of Benin"],"angle":"what the plaques recorded about court life, the 1897 removal (no violence on screen) and the debate about returns"},
- {"tag":"S05E12","season":"Kingdoms Forgotten","title":"Kanem-Bornu: 1,000 Years of One Dynasty","wiki":["Kanem–Bornu Empire","Sayfawa dynasty"],"angle":"how one dynasty lasted about a thousand years around Lake Chad"},
- {"tag":"S05E13","season":"Kingdoms Forgotten","title":"Nok: Africa's Oldest Sculptures","wiki":["Nok culture"],"angle":"terracotta sculptures and early iron working, and how little we know about their makers"},
- {"tag":"S05E14","season":"Kingdoms Forgotten","title":"Why These Kingdoms Were Forgotten","wiki":["Historiography of Africa","Kingdom of Kush","Kingdom of Aksum"],"angle":"finale: how colonial-era scholarship and lost sources erased these kingdoms from popular history"},
- {"tag":"S06E01","season":"Lost Cities","title":"Mapungubwe: The Kingdom Before Great Zimbabwe","wiki":["Kingdom of Mapungubwe","Golden Rhinoceros of Mapungubwe"],"angle":"the hilltop kingdom on the Limpopo and its golden rhinoceros"},
- {"tag":"S06E02","season":"Lost Cities","title":"Koumbi Saleh: Capital of Ancient Ghana","wiki":["Koumbi Saleh","Ghana Empire"],"angle":"al-Bakri's description of the twin city and the search for it"},
- {"tag":"S06E03","season":"Lost Cities","title":"The Timbuktu Manuscripts","wiki":["Timbuktu Manuscripts","Ahmed Baba Institute"],"angle":"centuries of scholarship on paper, and how families protected the manuscripts in 2012-13"},
- {"tag":"S06E04","season":"Lost Cities","title":"Makuria: The Christian Kingdom on the Nile","wiki":["Makuria","Baqt"],"angle":"the Nubian kingdom that held back an invasion and signed the Baqt treaty for six centuries"},
- {"tag":"S06E05","season":"Lost Cities","title":"Sungbo's Eredo: Africa's Giant Ditch","wiki":["Sungbo's Eredo"],"angle":"a rampart and ditch system about 160 km long in Nigeria, and the legends about who built it"},
- {"tag":"S06E06","season":"Lost Cities","title":"Igbo-Ukwu's Impossible Bronzes","wiki":["Igbo-Ukwu","Archaeology of Igbo-Ukwu"],"angle":"9th-10th century bronzes of astonishing detail, found by a man digging a cistern in 1938"},
- {"tag":"S06E07","season":"Lost Cities","title":"The Garima Gospels","wiki":["Garima Gospels"],"angle":"possibly among the oldest illustrated Christian manuscripts in the world, kept in an Ethiopian monastery; dates debated"},
- {"tag":"S06E08","season":"Lost Cities","title":"The Kingdom of Kongo's Letters to Portugal","wiki":["Kingdom of Kongo","Afonso I of Kongo"],"angle":"a king who wrote to Lisbon and Rome, and what his letters reveal about diplomacy"},
- {"tag":"S06E09","season":"Lost Cities","title":"Thulamela: The Lost Hill of Gold","wiki":["Thulamela"],"angle":"a stone-walled site in the Kruger Park with gold-adorned burials"},
- {"tag":"S06E10","season":"Lost Cities","title":"Gede: The Swahili Town in the Forest","wiki":["Gedi Ruins"],"angle":"a wealthy coastal town abandoned in the 17th century; reasons debated"},
- {"tag":"S06E11","season":"Lost Cities","title":"The Land of Punt","wiki":["Land of Punt","Hatshepsut"],"angle":"Egypt's trading partner for incense and gold, Hatshepsut's expedition, and where Punt really was"},
- {"tag":"S06E12","season":"Lost Cities","title":"Jenne-Jeno: The City Without a King","wiki":["Djenné-Djenno"],"angle":"one of the oldest known cities in sub-Saharan Africa, apparently without palaces or a ruling elite"},
- {"tag":"S06E13","season":"Lost Cities","title":"The Kilwa Coins Found in Australia","wiki":["Kilwa coins","Wessel Islands"],"angle":"medieval Kilwa coins found on an Australian island in 1944, and the competing explanations; clearly label as unresolved"},
- {"tag":"S06E14","season":"Lost Cities","title":"What Lost Cities Teach Us","wiki":["Great Zimbabwe","Kingdom of Mapungubwe","Djenné-Djenno"],"angle":"finale: how archaeology rewrote Africa's urban history"}
+ {
+  "tag": "S05E03",
+  "season": "Kingdoms Forgotten",
+  "title": "The Candaces of Meroë",
+  "wiki": [
+   "Kandake",
+   "Amanirenas",
+   "Meroë"
+  ],
+  "angle": "Kushite ruling queens, and Amanirenas's war with Rome ending in the treaty of Samos (c. 21-20 BC)"
+ },
+ {
+  "tag": "S05E04",
+  "season": "Kingdoms Forgotten",
+  "title": "Aksum, One of Four Great Powers",
+  "wiki": [
+   "Kingdom of Aksum",
+   "Adulis"
+  ],
+  "angle": "why the Persian prophet Mani listed Aksum among the four great kingdoms of the world, and why it is forgotten"
+ },
+ {
+  "tag": "S05E05",
+  "season": "Kingdoms Forgotten",
+  "title": "The Fallen Stele of Aksum",
+  "wiki": [
+   "Obelisk of Axum",
+   "Great Stele"
+  ],
+  "angle": "how the giant stelae were carved and raised, why the largest fell, and the return of one from Rome"
+ },
+ {
+  "tag": "S05E06",
+  "season": "Kingdoms Forgotten",
+  "title": "The Ark of the Covenant Claim",
+  "wiki": [
+   "Church of Our Lady Mary of Zion",
+   "Kebra Nagast"
+  ],
+  "angle": "what the Ethiopian tradition claims, what the Kebra Nagast says, and why no outsider can verify it; clearly label it as tradition"
+ },
+ {
+  "tag": "S05E07",
+  "season": "Kingdoms Forgotten",
+  "title": "Lalibela's Rock Churches",
+  "wiki": [
+   "Rock-Hewn Churches, Lalibela",
+   "Gebre Mesqel Lalibela"
+  ],
+  "angle": "churches carved downward into solid rock in the 12th-13th century, how and why"
+ },
+ {
+  "tag": "S05E08",
+  "season": "Kingdoms Forgotten",
+  "title": "Kilwa: The Coral City",
+  "wiki": [
+   "Kilwa Kisiwani",
+   "Husuni Kubwa"
+  ],
+  "angle": "the Swahili city that controlled the gold trade, its coins, palace and decline"
+ },
+ {
+  "tag": "S05E09",
+  "season": "Kingdoms Forgotten",
+  "title": "Ife's Bronze Heads",
+  "wiki": [
+   "Ife bronze head",
+   "Ife Empire"
+  ],
+  "angle": "naturalistic copper-alloy heads from the 12th-15th centuries and how Europe first reacted to them"
+ },
+ {
+  "tag": "S05E10",
+  "season": "Kingdoms Forgotten",
+  "title": "The Walls of Benin",
+  "wiki": [
+   "Walls of Benin",
+   "Kingdom of Benin"
+  ],
+  "angle": "the earthworks of Benin, how big they were (estimates debated), and what they were for"
+ },
+ {
+  "tag": "S05E11",
+  "season": "Kingdoms Forgotten",
+  "title": "The Benin Bronzes and the Royal Court",
+  "wiki": [
+   "Benin Bronzes",
+   "Oba of Benin"
+  ],
+  "angle": "what the plaques recorded about court life, the 1897 removal (no violence on screen) and the debate about returns"
+ },
+ {
+  "tag": "S05E12",
+  "season": "Kingdoms Forgotten",
+  "title": "Kanem-Bornu: 1,000 Years of One Dynasty",
+  "wiki": [
+   "Kanem–Bornu Empire",
+   "Sayfawa dynasty"
+  ],
+  "angle": "how one dynasty lasted about a thousand years around Lake Chad"
+ },
+ {
+  "tag": "S05E13",
+  "season": "Kingdoms Forgotten",
+  "title": "Nok: Africa's Oldest Sculptures",
+  "wiki": [
+   "Nok culture"
+  ],
+  "angle": "terracotta sculptures and early iron working, and how little we know about their makers"
+ },
+ {
+  "tag": "S05E14",
+  "season": "Kingdoms Forgotten",
+  "title": "Why These Kingdoms Were Forgotten",
+  "wiki": [
+   "Historiography of Africa",
+   "Kingdom of Kush",
+   "Kingdom of Aksum"
+  ],
+  "angle": "finale: how colonial-era scholarship and lost sources erased these kingdoms from popular history"
+ },
+ {
+  "tag": "S06E01",
+  "season": "Lost Cities",
+  "title": "Aksum's Stone Obelisks and the Lost Coins",
+  "wiki": [
+   "Ezana of Axum",
+   "Aksumite currency",
+   "Kingdom of Aksum"
+  ],
+  "angle": "how Aksum minted its own gold coins and what King Ezana's inscriptions reveal"
+ },
+ {
+  "tag": "S06E02",
+  "season": "Lost Cities",
+  "title": "Koumbi Saleh: Capital of Ancient Ghana",
+  "wiki": [
+   "Koumbi Saleh",
+   "Ghana Empire"
+  ],
+  "angle": "al-Bakri's description of the twin city and the search for it"
+ },
+ {
+  "tag": "S06E03",
+  "season": "Lost Cities",
+  "title": "Great Enclosure of Kilwa's Rival: Songo Mnara",
+  "wiki": [
+   "Songo Mnara",
+   "Kilwa Kisiwani",
+   "Swahili architecture"
+  ],
+  "angle": "a planned Swahili stone town abandoned in the 1500s and what archaeologists found"
+ },
+ {
+  "tag": "S06E04",
+  "season": "Lost Cities",
+  "title": "Makuria: The Christian Kingdom on the Nile",
+  "wiki": [
+   "Makuria",
+   "Baqt"
+  ],
+  "angle": "the Nubian kingdom that held back an invasion and signed the Baqt treaty for six centuries"
+ },
+ {
+  "tag": "S06E05",
+  "season": "Lost Cities",
+  "title": "Sungbo's Eredo: Africa's Giant Ditch",
+  "wiki": [
+   "Sungbo's Eredo"
+  ],
+  "angle": "a rampart and ditch system about 160 km long in Nigeria, and the legends about who built it"
+ },
+ {
+  "tag": "S06E06",
+  "season": "Lost Cities",
+  "title": "Igbo-Ukwu's Impossible Bronzes",
+  "wiki": [
+   "Igbo-Ukwu",
+   "Archaeology of Igbo-Ukwu"
+  ],
+  "angle": "9th-10th century bronzes of astonishing detail, found by a man digging a cistern in 1938"
+ },
+ {
+  "tag": "S06E07",
+  "season": "Lost Cities",
+  "title": "The Garima Gospels",
+  "wiki": [
+   "Garima Gospels"
+  ],
+  "angle": "possibly among the oldest illustrated Christian manuscripts in the world, kept in an Ethiopian monastery; dates debated"
+ },
+ {
+  "tag": "S06E08",
+  "season": "Lost Cities",
+  "title": "The Kingdom of Kongo's Letters to Portugal",
+  "wiki": [
+   "Kingdom of Kongo",
+   "Afonso I of Kongo"
+  ],
+  "angle": "a king who wrote to Lisbon and Rome, and what his letters reveal about diplomacy"
+ },
+ {
+  "tag": "S06E09",
+  "season": "Lost Cities",
+  "title": "Thulamela: The Lost Hill of Gold",
+  "wiki": [
+   "Thulamela"
+  ],
+  "angle": "a stone-walled site in the Kruger Park with gold-adorned burials"
+ },
+ {
+  "tag": "S06E10",
+  "season": "Lost Cities",
+  "title": "Gede: The Swahili Town in the Forest",
+  "wiki": [
+   "Gedi Ruins"
+  ],
+  "angle": "a wealthy coastal town abandoned in the 17th century; reasons debated"
+ },
+ {
+  "tag": "S06E11",
+  "season": "Lost Cities",
+  "title": "The Land of Punt",
+  "wiki": [
+   "Land of Punt",
+   "Hatshepsut"
+  ],
+  "angle": "Egypt's trading partner for incense and gold, Hatshepsut's expedition, and where Punt really was"
+ },
+ {
+  "tag": "S06E12",
+  "season": "Lost Cities",
+  "title": "Jenne-Jeno: The City Without a King",
+  "wiki": [
+   "Djenné-Djenno"
+  ],
+  "angle": "one of the oldest known cities in sub-Saharan Africa, apparently without palaces or a ruling elite"
+ },
+ {
+  "tag": "S06E13",
+  "season": "Lost Cities",
+  "title": "The Kilwa Coins Found in Australia",
+  "wiki": [
+   "Kilwa coins",
+   "Wessel Islands"
+  ],
+  "angle": "medieval Kilwa coins found on an Australian island in 1944, and the competing explanations; clearly label as unresolved"
+ },
+ {
+  "tag": "S06E14",
+  "season": "Lost Cities",
+  "title": "What Lost Cities Teach Us",
+  "wiki": [
+   "Great Zimbabwe",
+   "Kingdom of Mapungubwe",
+   "Djenné-Djenno"
+  ],
+  "angle": "finale: how archaeology rewrote Africa's urban history"
+ },
+ {
+  "tag": "S07E01",
+  "season": "The Trade Before the Storm",
+  "title": "The Trans-Saharan Salt Road",
+  "wiki": [
+   "Trans-Saharan trade",
+   "Taghaza",
+   "Salt"
+  ],
+  "angle": "how salt from the desert was worth its weight in gold and who controlled the routes"
+ },
+ {
+  "tag": "S07E02",
+  "season": "The Trade Before the Storm",
+  "title": "Camels Change Africa",
+  "wiki": [
+   "Dromedary",
+   "Trans-Saharan trade",
+   "Berbers"
+  ],
+  "angle": "how the camel made regular Sahara crossings possible and reshaped trade"
+ },
+ {
+  "tag": "S07E03",
+  "season": "The Trade Before the Storm",
+  "title": "The Cowrie Shell Economy",
+  "wiki": [
+   "Cowry",
+   "Shell money",
+   "Maldives"
+  ],
+  "angle": "how shells from the Indian Ocean became money across West Africa, and the mechanism of inflation"
+ },
+ {
+  "tag": "S07E04",
+  "season": "The Trade Before the Storm",
+  "title": "Kano's Indigo Dye Pits",
+  "wiki": [
+   "Kofar Mata Dye Pit",
+   "Kano",
+   "Indigo dye"
+  ],
+  "angle": "centuries-old dye pits and the cloth trade of Hausa cities"
+ },
+ {
+  "tag": "S07E05",
+  "season": "The Trade Before the Storm",
+  "title": "The Portuguese Arrive at Elmina",
+  "wiki": [
+   "Elmina Castle",
+   "Portuguese Gold Coast",
+   "Diogo de Azambuja"
+  ],
+  "angle": "the 1482 fort, the gold trade and the negotiations with local rulers"
+ },
+ {
+  "tag": "S07E06",
+  "season": "The Trade Before the Storm",
+  "title": "Kongo's King Writes to Portugal",
+  "wiki": [
+   "Afonso I of Kongo",
+   "Kingdom of Kongo",
+   "Kongo–Portugal relations"
+  ],
+  "angle": "Afonso I's letters complaining to the Portuguese king about the trade, a mechanism story without brutality"
+ },
+ {
+  "tag": "S07E07",
+  "season": "The Trade Before the Storm",
+  "title": "The Asiento Contract",
+  "wiki": [
+   "Asiento de Negros",
+   "Treaty of Utrecht",
+   "South Sea Company"
+  ],
+  "angle": "how a Spanish licensing contract turned human trafficking into a traded monopoly, told through treaties and money"
+ },
+ {
+  "tag": "S07E08",
+  "season": "The Trade Before the Storm",
+  "title": "The Royal African Company",
+  "wiki": [
+   "Royal African Company",
+   "Charles II of England",
+   "Cape Coast Castle"
+  ],
+  "angle": "a chartered company, its investors and its monopoly, told through charters and finance"
+ },
+ {
+  "tag": "S07E09",
+  "season": "The Trade Before the Storm",
+  "title": "Ouidah and the Dahomey Trade",
+  "wiki": [
+   "Ouidah",
+   "Kingdom of Dahomey",
+   "Agaja"
+  ],
+  "angle": "how Dahomey's kings negotiated with European traders at Ouidah, mechanisms not brutality"
+ },
+ {
+  "tag": "S07E10",
+  "season": "The Trade Before the Storm",
+  "title": "The Triangular Trade Explained",
+  "wiki": [
+   "Triangular trade",
+   "Atlantic slave trade",
+   "Sugar plantation"
+  ],
+  "angle": "the ships, goods and money in each leg of the route, told through economics and decisions"
+ },
+ {
+  "tag": "S07E11",
+  "season": "The Trade Before the Storm",
+  "title": "Queen Nzinga's Diplomacy",
+  "wiki": [
+   "Nzinga of Ndongo and Matamba",
+   "Ndongo",
+   "Portuguese Angola"
+  ],
+  "angle": "Nzinga's negotiations and alliances against Portuguese expansion"
+ },
+ {
+  "tag": "S07E12",
+  "season": "The Trade Before the Storm",
+  "title": "The Zong Case in Court",
+  "wiki": [
+   "Zong massacre",
+   "Gregson v Gilbert",
+   "Granville Sharp"
+  ],
+  "angle": "the insurance court case and how it turned public opinion, told through the legal record only"
+ },
+ {
+  "tag": "S07E13",
+  "season": "The Trade Before the Storm",
+  "title": "The Haitian Revolution Begins",
+  "wiki": [
+   "Haitian Revolution",
+   "Toussaint Louverture",
+   "Bois Caïman"
+  ],
+  "angle": "how enslaved people organised and won independence, focused on decisions and outcomes"
+ },
+ {
+  "tag": "S07E14",
+  "season": "The Trade Before the Storm",
+  "title": "How the Trade Was Ended",
+  "wiki": [
+   "Slave Trade Act 1807",
+   "West Africa Squadron",
+   "Abolitionism in the United Kingdom"
+  ],
+  "angle": "laws, patrols and the long enforcement fight, told through treaties and decisions"
+ },
+ {
+  "tag": "S08E01",
+  "season": "Survival Decisions",
+  "title": "The Lost Expedition of Mungo Park",
+  "wiki": [
+   "Mungo Park (explorer)",
+   "Niger River",
+   "Bussa"
+  ],
+  "angle": "the choices that led to Park's disappearance on the Niger"
+ },
+ {
+  "tag": "S08E02",
+  "season": "Survival Decisions",
+  "title": "Shaka's Rise and the Mfecane Debate",
+  "wiki": [
+   "Shaka",
+   "Mfecane",
+   "Zulu Kingdom"
+  ],
+  "angle": "how historians debate the Mfecane and Shaka's reforms, without graphic violence"
+ },
+ {
+  "tag": "S08E03",
+  "season": "Survival Decisions",
+  "title": "Moshoeshoe's Mountain Fortress",
+  "wiki": [
+   "Moshoeshoe I",
+   "Thaba Bosiu",
+   "Basotho"
+  ],
+  "angle": "how a king used a flat-topped mountain and diplomacy to save his people"
+ },
+ {
+  "tag": "S08E04",
+  "season": "Survival Decisions",
+  "title": "The Great Trek Through Other Eyes",
+  "wiki": [
+   "Great Trek",
+   "Voortrekkers",
+   "Ndebele people"
+  ],
+  "angle": "decisions on all sides of a mass migration, told without glorifying conflict"
+ },
+ {
+  "tag": "S08E05",
+  "season": "Survival Decisions",
+  "title": "The Cattle-Killing Prophecy",
+  "wiki": [
+   "Xhosa cattle-killing movement",
+   "Nongqawuse",
+   "Xhosa people"
+  ],
+  "angle": "a prophecy, a desperate hope and a famine: how a community made a fateful decision"
+ },
+ {
+  "tag": "S08E06",
+  "season": "Survival Decisions",
+  "title": "Menelik II and the Battle of Adwa",
+  "wiki": [
+   "Battle of Adwa",
+   "Menelik II",
+   "Taytu Betul"
+  ],
+  "angle": "the diplomacy and strategy that kept Ethiopia independent, focused on decisions"
+ },
+ {
+  "tag": "S08E07",
+  "season": "Survival Decisions",
+  "title": "Samori Ture's Moving Empire",
+  "wiki": [
+   "Samori Ture",
+   "Wassoulou Empire",
+   "Mandinka people"
+  ],
+  "angle": "how Samori moved his whole state to resist French conquest"
+ },
+ {
+  "tag": "S08E08",
+  "season": "Survival Decisions",
+  "title": "Yaa Asantewaa's War",
+  "wiki": [
+   "Yaa Asantewaa",
+   "War of the Golden Stool",
+   "Golden Stool"
+  ],
+  "angle": "why the Golden Stool mattered and how a queen mother led resistance"
+ },
+ {
+  "tag": "S08E09",
+  "season": "Survival Decisions",
+  "title": "The Maji Maji Rising",
+  "wiki": [
+   "Maji Maji Rebellion",
+   "German East Africa",
+   "Kinjikitile Ngwale"
+  ],
+  "angle": "belief, organisation and the decision to resist, without graphic detail"
+ },
+ {
+  "tag": "S08E10",
+  "season": "Survival Decisions",
+  "title": "The Herero Who Crossed the Kalahari",
+  "wiki": [
+   "Samuel Maharero",
+   "Kalahari Desert",
+   "Herero people"
+  ],
+  "angle": "the escape across the desert and the choices made, told with care and no graphic detail"
+ },
+ {
+  "tag": "S08E11",
+  "season": "Survival Decisions",
+  "title": "Skeleton Coast Shipwrecks",
+  "wiki": [
+   "Skeleton Coast",
+   "Dunedin Star",
+   "Namib"
+  ],
+  "angle": "how sailors and rescuers survived one of the world's harshest coasts"
+ },
+ {
+  "tag": "S08E12",
+  "season": "Survival Decisions",
+  "title": "Kalahari Water Secrets",
+  "wiki": [
+   "San people",
+   "Kalahari Desert",
+   "Tsamma melon"
+  ],
+  "angle": "how the San found water in the desert"
+ },
+ {
+  "tag": "S08E13",
+  "season": "Survival Decisions",
+  "title": "The Salt Caravans of Bilma",
+  "wiki": [
+   "Bilma",
+   "Azalai",
+   "Kaouar"
+  ],
+  "angle": "the desert salt caravans and the skills that kept them alive"
+ },
+ {
+  "tag": "S08E14",
+  "season": "Survival Decisions",
+  "title": "Lessons from the Survivors",
+  "wiki": [
+   "Resilience (psychology)",
+   "Oral tradition",
+   "History of Africa"
+  ],
+  "angle": "what these survival stories have in common, season finale"
+ },
+ {
+  "tag": "S09E01",
+  "season": "Unsolved Africa",
+  "title": "The Dogon and Sirius",
+  "wiki": [
+   "Dogon people",
+   "Sirius",
+   "Marcel Griaule"
+  ],
+  "angle": "the claim that the Dogon knew about Sirius B, and why scholars debate Griaule's work"
+ },
+ {
+  "tag": "S09E02",
+  "season": "Unsolved Africa",
+  "title": "The Lost City of the Kalahari",
+  "wiki": [
+   "Lost City of the Kalahari",
+   "Guillermo Farini",
+   "Kalahari Desert"
+  ],
+  "angle": "a showman's claim of a ruined city and the expeditions that never found it"
+ },
+ {
+  "tag": "S09E03",
+  "season": "Unsolved Africa",
+  "title": "Who Built the Nabta Playa Circle",
+  "wiki": [
+   "Nabta Playa",
+   "Calendar",
+   "Neolithic"
+  ],
+  "angle": "a prehistoric stone arrangement in the Sahara and what it may have tracked"
+ },
+ {
+  "tag": "S09E04",
+  "season": "Unsolved Africa",
+  "title": "The Ishango Bone",
+  "wiki": [
+   "Ishango bone",
+   "Prehistoric numerals",
+   "Lake Edward"
+  ],
+  "angle": "notches on an ancient bone and the debate over whether they show mathematics"
+ },
+ {
+  "tag": "S09E05",
+  "season": "Unsolved Africa",
+  "title": "The Lebombo Bone",
+  "wiki": [
+   "Lebombo bone",
+   "Border Cave",
+   "Tally stick"
+  ],
+  "angle": "one of the oldest counting tools and what it might have counted"
+ },
+ {
+  "tag": "S09E06",
+  "season": "Unsolved Africa",
+  "title": "The Senegambian Stone Circles",
+  "wiki": [
+   "Senegambian stone circles",
+   "Wassu",
+   "Megalith"
+  ],
+  "angle": "more than a thousand stone circles and the people who raised them"
+ },
+ {
+  "tag": "S09E07",
+  "season": "Unsolved Africa",
+  "title": "The Tichitt Walls",
+  "wiki": [
+   "Dhar Tichitt",
+   "Tichitt culture",
+   "Mauritania"
+  ],
+  "angle": "stone villages in the Sahara and why their builders left"
+ },
+ {
+  "tag": "S09E08",
+  "season": "Unsolved Africa",
+  "title": "The Green Sahara",
+  "wiki": [
+   "African humid period",
+   "Sahara",
+   "Tassili n'Ajjer"
+  ],
+  "angle": "when the Sahara had lakes and hippos, and why it dried"
+ },
+ {
+  "tag": "S09E09",
+  "season": "Unsolved Africa",
+  "title": "Lake Chad's Vanishing Act",
+  "wiki": [
+   "Lake Chad",
+   "Mega-Chad",
+   "Kanem Empire"
+  ],
+  "angle": "a giant lake that shrinks and grows, and what it meant for empires"
+ },
+ {
+  "tag": "S09E10",
+  "season": "Unsolved Africa",
+  "title": "The Lost Library of Alexandria's African Rivals",
+  "wiki": [
+   "Library of Alexandria",
+   "Serapeum of Alexandria",
+   "Ptolemaic Kingdom"
+  ],
+  "angle": "what happened to the library, and the debated stories of its destruction"
+ },
+ {
+  "tag": "S09E11",
+  "season": "Unsolved Africa",
+  "title": "Punt: Where Was It",
+  "wiki": [
+   "Land of Punt",
+   "Hatshepsut",
+   "Deir el-Bahari"
+  ],
+  "angle": "Egypt's trade partner and the search for its location"
+ },
+ {
+  "tag": "S09E12",
+  "season": "Unsolved Africa",
+  "title": "The Tomb of Alexander in Egypt",
+  "wiki": [
+   "Tomb of Alexander the Great",
+   "Alexandria",
+   "Ptolemy I Soter"
+  ],
+  "angle": "where Alexander's body went and why it has never been found"
+ },
+ {
+  "tag": "S09E13",
+  "season": "Unsolved Africa",
+  "title": "The Siwa Oracle",
+  "wiki": [
+   "Siwa Oasis",
+   "Oracle of Amun",
+   "Cambyses II"
+  ],
+  "angle": "the desert oracle Alexander visited, and the lost army of Cambyses legend, marked as debated"
+ },
+ {
+  "tag": "S09E14",
+  "season": "Unsolved Africa",
+  "title": "Why Mysteries Matter",
+  "wiki": [
+   "Archaeology",
+   "Oral history",
+   "Historiography"
+  ],
+  "angle": "season finale: how evidence, tradition and doubt shape history"
+ }
 ]
