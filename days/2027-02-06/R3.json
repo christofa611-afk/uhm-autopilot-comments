@@ -4,7 +4,7 @@
  "series_tag": "S04 • EP. 03",
  "segments": [
   {
-   "text": "A name in a contract, and nothing more.",
+   "text": "A name in a contract, and almost nothing more.",
    "amb": "wind",
    "highlight": [
     "contract"
@@ -15,7 +15,7 @@
    ]
   },
   {
-   "text": "That is almost all we have of Mathieu da Costa, a free Black interpreter hired in 1608.",
+   "text": "That is what we have of Mathieu da Costa, a free Black interpreter hired in 1608.",
    "amb": "fire",
    "highlight": [
     "Mathieu da Costa"
@@ -26,7 +26,7 @@
    ]
   },
   {
-   "text": "He is the first person of African descent named in connection with Canada's early history.",
+   "text": "He is often called the first Black person known to have visited Canada.",
    "amb": "wind",
    "highlight": [
     "first"
@@ -37,8 +37,19 @@
    ]
   },
   {
-   "text": "But Champlain's writings never mention him.",
+   "text": "But in early 1609 his contract shows he was not on a ship to North America.",
    "amb": "fire",
+   "highlight": [
+    "not on a ship"
+   ],
+   "shots": [
+    "seventeenth century French notarial contract with seals on a desk, candlelight",
+    "sailing ship crossing the North Atlantic in rough grey seas, painterly"
+   ]
+  },
+  {
+   "text": "Champlain's writings never mention him, and no record puts him at Port-Royal.",
+   "amb": "wind",
    "highlight": [
     "never mention"
    ],
@@ -48,24 +59,14 @@
    ]
   },
   {
-   "text": "No record puts him at Port-Royal.",
-   "amb": "wind",
-   "highlight": [
-    "no record"
-   ],
-   "shots": [
-    "wooden French fort of Port-Royal in Acadia beside a bay, 1605, painterly",
-    "historian reading old French archives at a desk, lamplight"
-   ]
-  },
-  {
-   "text": "Today Canada uses his name to teach students about diversity in its history.",
+   "text": "In 2017 Canada put him on a Black History Month stamp anyway.",
    "amb": "fire",
    "highlight": [
-    "students"
+    "2017",
+    "stamp"
    ],
    "shots": [
-    "Canadian classroom with students reading history books, modern",
+    "Canadian postage stamp with a portrait of a seventeenth century Black interpreter, close-up",
     "Annapolis Royal in Nova Scotia today, calm bay and green shore"
    ]
   },

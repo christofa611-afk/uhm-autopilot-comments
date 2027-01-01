@@ -4,7 +4,7 @@
  "series_tag": "S04 • EP. 01",
  "segments": [
   {
-   "text": "In 1538, in Mexico City, an old soldier sat down to write his life story for the king of Spain. He began with six words that few conquistadors could write: I am black in color.",
+   "text": "In 1538, in Mexico City, an old soldier sat down to write his life story for the king of Spain. In the English translation it begins: I, Juan Garrido, black in color, resident of this city.",
    "amb": "wind",
    "highlight": [
     "1538",
@@ -17,7 +17,7 @@
    "overlay": "SEASON 4 • ACROSS THE ATLANTIC"
   },
   {
-   "text": "His name was Juan Garrido. He had been born in West Africa, and by his own account he fought in Puerto Rico, sailed to Florida, and was there when the Aztec capital fell.",
+   "text": "His name was Juan Garrido. He had been born in West Africa, and by his own account he fought in Puerto Rico and Cuba, and was there when the Aztec capital fell. Historians believe he reached Florida too.",
    "amb": "fire",
    "highlight": [
     "Juan Garrido",
@@ -55,7 +55,7 @@
    "overlay": "ACT ONE • THE CROSSING"
   },
   {
-   "text": "He was probably born around 1480, somewhere in West Africa. He wrote that as a young man he went to Lisbon, in Portugal, and then to Castile in Spain, where he became a Christian. He did not say how he came to Portugal.",
+   "text": "He was probably born around 1480, somewhere in West Africa. He wrote that as a young man he went to Lisbon, in Portugal, and then to Castile in Spain, and that along the way he became a Christian. He did not say how he came to Portugal.",
    "amb": "wind",
    "highlight": [
     "1480",
@@ -105,7 +105,7 @@
    ]
   },
   {
-   "text": "In 1513 Ponce de León sailed north looking for new lands, and reached a coast he named La Florida. Historians generally accept that Garrido went with him.",
+   "text": "In 1513 Ponce de León sailed north looking for new lands, and reached a coast he named La Florida. His petition does not mention it, but historians generally accept that Garrido went with him.",
    "amb": "wind",
    "highlight": [
     "1513",
@@ -252,7 +252,7 @@
    ]
   },
   {
-   "text": "We do not know if he got it. He seems to have died around 1550, in Mexico City.",
+   "text": "The record of what, if anything, he received is unclear. He seems to have died around 1550, in Mexico City.",
    "amb": "wind",
    "highlight": [
     "1550"

@@ -4,25 +4,26 @@
  "series_tag": "S04 • EP. 03",
  "segments": [
   {
-   "text": "In 1608, in France, a Black man signed a contract that made him one of the most valuable employees in the North Atlantic fur trade. His job was to talk.",
+   "text": "In December 1609, in the French port of Le Havre, a merchant had his own interpreter thrown in jail. Then he signed the man's contract over to someone else, like a piece of property.",
    "amb": "wind",
    "highlight": [
-    "1608",
-    "contract",
-    "talk"
+    "December 1609",
+    "jail",
+    "contract"
    ],
    "shots": [
-    "seventeenth century French notarial contract with seals on a desk, candlelight",
-    "early seventeenth century free Black interpreter in a doublet and cloak, thoughtful, painterly portrait"
+    "seventeenth century harbor and stone prison of Le Havre, France, grey sky, painterly",
+    "seventeenth century French notarial contract with seals on a desk, candlelight"
    ],
    "overlay": "ACT ONE • THE MAN IN DEMAND"
   },
   {
-   "text": "His name was Mathieu da Costa. He was a free man, and he was hired as an interpreter between the French and the Indigenous peoples of the northeast coast of North America.",
+   "text": "The interpreter was Mathieu da Costa, a free Black man. His skill was rare enough that traders from two nations had fought to keep him. And he is often called the first Black person known to have visited Canada.",
    "amb": "fire",
    "highlight": [
     "Mathieu da Costa",
-    "interpreter"
+    "first",
+    "Canada"
    ],
    "shots": [
     "early seventeenth century free Black interpreter in a doublet and cloak, thoughtful, painterly portrait",
@@ -30,7 +31,7 @@
    ]
   },
   {
-   "text": "Last episode, Estevanico became the voice of Spanish survivors in the Southwest. Today, a different kind of go-between, and a question Canada still argues about. Did Mathieu da Costa reach its shores before the French colony even began?",
+   "text": "Last episode, Estevanico became the voice of Spanish survivors in the Southwest. Today, a different kind of go-between, and a question Canada still argues about. Did Mathieu da Costa ever reach its shores?",
    "amb": "wind",
    "highlight": [
     "Last episode",
@@ -42,7 +43,7 @@
    ]
   },
   {
-   "text": "Almost everything we know about him comes from a handful of legal papers, a contract and some court records from France and the Netherlands. They are short, dry and precise. And they raise more questions than they answer.",
+   "text": "Almost everything we know about him comes from a handful of legal papers from the Netherlands and France. They are short, dry and precise. And they raise more questions than they answer.",
    "amb": "fire",
    "highlight": [
     "legal papers",
@@ -54,11 +55,11 @@
    ]
   },
   {
-   "text": "He was probably of African descent with a Portuguese name, which suggests he came from the Portuguese world, perhaps Lisbon or a Portuguese trading post in Africa. But no record says where he was born.",
+   "text": "Even his name changes from paper to paper. Mateus da Costa, Mathieu de Coste, and in one Dutch record simply a Black man named Matheu. His Portuguese name suggests he came from the Portuguese world. Since the late 1400s, Africans had worked as interpreters on Portuguese voyages. No record says where he was born.",
    "amb": "wind",
    "highlight": [
     "Portuguese",
-    "no record"
+    "interpreters"
    ],
    "shots": [
     "Lisbon harbor around 1600 with caravels, painterly",
@@ -90,11 +91,11 @@
     "Pierre Dugua de Mons, French nobleman in a ruff collar, painterly portrait",
     "wooden French fort of Port-Royal in Acadia beside a bay, 1605, painterly"
    ],
-   "overlay": "ACT TWO • THE CONTRACT"
+   "overlay": "ACT TWO • THE DUTCH"
   },
   {
    "text": "Interpreters were the most important people in that trade. A misunderstanding over prices or gifts could end a partnership, or start a fight. Champlain later sent young Frenchmen to live with Indigenous nations just to learn their languages, because good interpreters were so hard to find.",
-   "amb": "wind",
+   "amb": "fire",
    "highlight": [
     "interpreters",
     "hard to find"
@@ -105,71 +106,110 @@
    ]
   },
   {
-   "text": "To trade, they needed to be understood. And here is the first clue. Records show that in 1607 and 1608, Dutch and French merchants were competing for Mathieu da Costa's services.",
-   "amb": "fire",
+   "text": "The first document that certainly names da Costa places him in Holland, in early 1607. It seems the Dutch had carried him off from the French.",
+   "amb": "wind",
    "highlight": [
-    "competing"
+    "1607",
+    "Holland"
    ],
    "shots": [
     "Amsterdam harbor around 1607 with merchant ships and warehouses, painterly",
-    "French port of Rouen around 1608 with ships on the Seine, painterly"
+    "early seventeenth century free Black interpreter in a doublet and cloak, thoughtful, painterly portrait"
    ]
   },
   {
-   "text": "Why would anyone compete for one interpreter? Only if he already knew something rare, a language or a trade jargon used on that coast.",
-   "amb": "wind",
-   "highlight": [
-    "rare"
-   ],
-   "shots": [
-    "early seventeenth century free Black interpreter in a doublet and cloak, thoughtful, painterly portrait",
-    "Mi'kmaq people meeting French traders on a beach in Acadia, canoes and furs, respectful, painterly"
-   ]
-  },
-  {
-   "text": "In 1608 de Mons signed him to a contract to serve as interpreter for three years. That same year Champlain founded Quebec on the St. Lawrence.",
+   "text": "That year de Mons sent his secretary to Amsterdam. The Dutch had seized goods from two of his ships at Tadoussac, on the St. Lawrence. Da Costa being taken was one part of the French complaint.",
    "amb": "fire",
    "highlight": [
+    "Amsterdam",
+    "Tadoussac"
+   ],
+   "shots": [
+    "Amsterdam harbor around 1607 with merchant ships and warehouses, painterly",
+    "seventeenth century courtroom in France with judges in black robes, painterly"
+   ]
+  },
+  {
+   "text": "Then, in May 1608, in Amsterdam, da Costa signed a contract of his own. His employer was Nicolas de Bauquemare, a merchant from Rouen. For three years from January 1609, he would serve as interpreter on voyages to Canada, Acadia and elsewhere, for a generous wage.",
+   "amb": "wind",
+   "highlight": [
+    "May 1608",
     "three years",
-    "Quebec"
+    "Canada, Acadia"
    ],
    "shots": [
     "seventeenth century French notarial contract with seals on a desk, candlelight",
-    "wooden habitation of Quebec on the St. Lawrence River cliffs, 1608, painterly"
-   ]
-  },
-  {
-   "text": "Then the court cases. Da Costa had earlier been with Dutch traders, and a dispute followed in France about who had the right to his work. The French side wanted him back from the Dutch.",
-   "amb": "wind",
-   "highlight": [
-    "court",
-    "Dutch"
-   ],
-   "shots": [
-    "seventeenth century courtroom in France with judges in black robes, painterly",
     "Amsterdam harbor around 1607 with merchant ships and warehouses, painterly"
    ]
   },
   {
-   "text": "This is where the mystery begins. To be so valuable, many historians reason, da Costa must already have been to the northeast coast of North America, perhaps on earlier voyages with French or Portuguese fishermen or traders.",
+   "text": "Here is a twist. De Bauquemare had worked for the Dutch before, and was aboard a Dutch ship that attacked de Mons's vessels in 1606. The French trade was a small, rough world of rivals.",
    "amb": "fire",
    "highlight": [
-    "must already",
-    "earlier voyages"
+    "twist",
+    "1606"
+   ],
+   "shots": [
+    "sailing ship crossing the North Atlantic in rough grey seas, painterly",
+    "seventeenth century courtroom in France with judges in black robes, painterly"
+   ]
+  },
+  {
+   "text": "In spring 1609, da Costa was in Rouen, not at sea. In June, de Bauquemare ended the contract, claiming da Costa had broken its terms.",
+   "amb": "wind",
+   "highlight": [
+    "spring 1609",
+    "ended"
+   ],
+   "shots": [
+    "French port of Rouen around 1608 with ships on the Seine, painterly",
+    "seventeenth century French notarial contract with seals on a desk, candlelight"
+   ],
+   "overlay": "ACT THREE • THE JAIL"
+  },
+  {
+   "text": "In December he had da Costa jailed in Le Havre. One document mentions an act of insolence. What da Costa actually did, we do not know. And de Bauquemare handed the contract to de Mons.",
+   "amb": "fire",
+   "highlight": [
+    "Le Havre",
+    "insolence",
+    "de Mons"
+   ],
+   "shots": [
+    "seventeenth century harbor and stone prison of Le Havre, France, grey sky, painterly",
+    "seventeenth century courtroom in France with judges in black robes, painterly"
+   ]
+  },
+  {
+   "text": "On December 11, 1609, a representative of de Mons acted to get da Costa released. He probably walked free. After that, the records go silent.",
+   "amb": "wind",
+   "highlight": [
+    "December 11, 1609",
+    "silent"
+   ],
+   "shots": [
+    "seventeenth century harbor and stone prison of Le Havre, France, grey sky, painterly",
+    "Pierre Dugua de Mons, French nobleman in a ruff collar, painterly portrait"
+   ]
+  },
+  {
+   "text": "This is the heart of the mystery. Many historians reason that da Costa was valuable because he had already been to the northeast coast of North America, perhaps on earlier French or Portuguese voyages.",
+   "amb": "fire",
+   "highlight": [
+    "already been"
    ],
    "shots": [
     "sailing ship crossing the North Atlantic in rough grey seas, painterly",
     "Basque whaling ships off the coast of Labrador in the sixteenth century, painterly"
-   ],
-   "overlay": "ACT THREE • THE MYSTERY"
+   ]
   },
   {
-   "text": "There was a trade language on that coast. For decades, Basque whalers and European fishermen had dealt with the Mi'kmaq and other peoples, and a mixed jargon of Basque and Indigenous words grew up.",
+   "text": "There was a trade language on that coast. For decades, Basque whalers and European fishermen had dealt with the Mi'kmaq and other peoples, and a pidgin of Basque and Indigenous words grew up. Some historians think da Costa spoke it.",
    "amb": "wind",
    "highlight": [
     "Basque",
     "Mi'kmaq",
-    "jargon"
+    "pidgin"
    ],
    "shots": [
     "Basque whaling ships off the coast of Labrador in the sixteenth century, painterly",
@@ -177,41 +217,32 @@
    ]
   },
   {
-   "text": "Some historians think da Costa spoke that jargon, and perhaps some Mi'kmaq or Innu. That would explain why merchants fought over him.",
+   "text": "But the strongest evidence points the other way. The contract itself shows that in the first months of 1609, he was not on any ship bound for North America.",
    "amb": "fire",
    "highlight": [
-    "spoke"
+    "strongest evidence"
    ],
    "shots": [
-    "Mi'kmaq people meeting French traders on a beach in Acadia, canoes and furs, respectful, painterly",
-    "early seventeenth century free Black interpreter in a doublet and cloak, thoughtful, painterly portrait"
-   ]
-  },
-  {
-   "text": "But there is a gap. No surviving document places him in Acadia or at Port-Royal. It is quite possible that he went. It is also possible that he never crossed at all under this contract.",
-   "amb": "wind",
-   "highlight": [
-    "no surviving document"
-   ],
-   "shots": [
-    "wooden French fort of Port-Royal in Acadia beside a bay, 1605, painterly",
+    "seventeenth century French notarial contract with seals on a desk, candlelight",
     "historian reading old French archives at a desk, lamplight"
    ]
   },
   {
-   "text": "Port-Royal's early records, like Champlain's writings, do not mention him by name. Perhaps he died on a voyage. Perhaps he worked elsewhere. We simply do not know.",
-   "amb": "fire",
+   "text": "And no surviving document places him in Acadia or at Port-Royal. He may have sailed with de Mons after 1609. Some historians doubt he was ever in Canada at all.",
+   "amb": "wind",
    "highlight": [
-    "do not mention"
+    "no surviving document",
+    "doubt"
    ],
    "shots": [
-    "Samuel de Champlain in seventeenth century clothes sketching a map, candlelight",
-    "wooden French fort of Port-Royal in Acadia beside a bay, 1605, painterly"
-   ]
+    "wooden French fort of Port-Royal in Acadia beside a bay, 1605, painterly",
+    "historian reading old French archives at a desk, lamplight"
+   ],
+   "overlay": "ACT FOUR • WHY HE MATTERS"
   },
   {
    "text": "So the honest version is this. Mathieu da Costa is the first person of African descent whose name is recorded in connection with Canada's early history. Whether he set foot there is debated.",
-   "amb": "wind",
+   "amb": "fire",
    "highlight": [
     "first",
     "debated"
@@ -219,30 +250,18 @@
    "shots": [
     "historian reading old French archives at a desk, lamplight",
     "Annapolis Royal in Nova Scotia today, calm bay and green shore"
-   ],
-   "overlay": "ACT FOUR • WHY HE MATTERS"
+   ]
   },
   {
-   "text": "Even so, his story matters. It shows that the French fur trade, the business that created New France, used the skills of an African-descended interpreter from the start.",
-   "amb": "fire",
+   "text": "Even so, his story matters. It shows that the French fur trade, the business that created New France, relied on an African interpreter's skills from the start. He was a professional with a contract and a wage, though one who could still be jailed and traded between merchants.",
+   "amb": "wind",
    "highlight": [
-    "from the start"
+    "contract",
+    "traded"
    ],
    "shots": [
     "beaver pelts and trade goods on a wooden table in a seventeenth century trading post",
     "early seventeenth century free Black interpreter in a doublet and cloak, thoughtful, painterly portrait"
-   ]
-  },
-  {
-   "text": "It also shows what a free Black man could be in that world. Not a servant, but a skilled professional with a contract, a salary and enough value to be argued over in court.",
-   "amb": "wind",
-   "highlight": [
-    "contract",
-    "salary"
-   ],
-   "shots": [
-    "seventeenth century French notarial contract with seals on a desk, candlelight",
-    "seventeenth century courtroom in France with judges in black robes, painterly"
    ]
   },
   {
@@ -257,42 +276,33 @@
    ]
   },
   {
-   "text": "So da Costa stands at the very edge of a story that grew darker. He is an early sign of a Black presence in Canada that is four centuries old.",
+   "text": "Canada remembers him today. Port-Royal National Historic Site tells his story, a plaque stands on an African heritage trail in the Annapolis Valley, and in 2017 Canada Post put him on a Black History Month stamp.",
    "amb": "wind",
    "highlight": [
-    "four centuries"
+    "Port-Royal",
+    "2017",
+    "stamp"
    ],
    "shots": [
     "Annapolis Royal in Nova Scotia today, calm bay and green shore",
-    "early seventeenth century free Black interpreter in a doublet and cloak, thoughtful, painterly portrait"
+    "Canadian postage stamp with a portrait of a seventeenth century Black interpreter, close-up"
    ]
   },
   {
-   "text": "Today his name is used by schools and by Canada's government for an annual challenge that invites students to explore diversity in Canadian history.",
+   "text": "The lesson for historians is careful. A name in a contract is evidence. A presence on a beach is a possibility.",
    "amb": "fire",
-   "highlight": [
-    "students"
-   ],
-   "shots": [
-    "Canadian classroom with students reading history books, modern",
-    "Annapolis Royal in Nova Scotia today, calm bay and green shore"
-   ]
-  },
-  {
-   "text": "At Annapolis Royal, where Port-Royal once stood, visitors now hear his story alongside the French and the Mi'kmaq. The lesson for historians is careful. A name in a contract is evidence. A presence on a beach is a possibility.",
-   "amb": "wind",
    "highlight": [
     "evidence",
     "possibility"
    ],
    "shots": [
-    "Annapolis Royal in Nova Scotia today, calm bay and green shore",
+    "seventeenth century French notarial contract with seals on a desk, candlelight",
     "wooden French fort of Port-Royal in Acadia beside a bay, 1605, painterly"
    ]
   },
   {
    "text": "Next episode, we move south to Spanish Florida in 1738, and a free Black town with its own fort and its own captain, two miles north of St. Augustine.",
-   "amb": "fire",
+   "amb": "wind",
    "highlight": [
     "1738",
     "St. Augustine"
@@ -305,7 +315,7 @@
   },
   {
    "text": "If real history grips you more than fiction, follow Untold History Mysteries.",
-   "amb": "wind",
+   "amb": "fire",
    "highlight": [
     "follow"
    ],
@@ -316,7 +326,7 @@
   },
   {
    "text": "For now, one question. If a man is only in the paperwork, not in the memoirs, does he belong in the history of a country?",
-   "amb": "wind",
+   "amb": "fire",
    "highlight": [
     "one question"
    ],
