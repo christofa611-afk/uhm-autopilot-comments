@@ -28,7 +28,7 @@ jobs:
           [ -z "$N" ] && N=$(python3 tools/reserve.py || true)
           if [ -n "$N" ]; then
             git config user.name "uhm-bot"; git config user.email "uhm-bot@users.noreply.github.com"
-            git add -A days reserve; git add gen-reports 2>/dev/null; git commit -qm "New day $N"
+            git add -A days reserve plans; git add gen-reports 2>/dev/null; git commit -qm "New day $N"
             for i in 1 2 3 4; do git pull --rebase -q && git push -q && break; sleep 10; done
           fi
           if ls gen-reports/*.json >/dev/null 2>&1 && [ -z "$N" ]; then

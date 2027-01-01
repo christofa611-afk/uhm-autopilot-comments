@@ -6,7 +6,7 @@ Needs the repository secret GEMINI_API_KEY (free tier). Never publishes anything
 import json, os, re, sys, glob, datetime, urllib.request, urllib.parse
 sys.path.insert(0, "writer")
 from common import write, m as mkmeta
-TEST = "--test" in sys.argv
+TEST = "--test" in sys.argv or "--propose" in sys.argv
 KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 API = "https://generativelanguage.googleapis.com/v1beta/openai"
 if not KEY:
@@ -15,26 +15,6 @@ now = datetime.datetime.now(datetime.timezone.utc)
 
 def log(*a): print(*a, file=sys.stderr)
 
-# ---- which date and topic ----
-days = sorted(os.path.basename(os.path.dirname(p)) for p in glob.glob("days/*/meta.json") if not os.path.basename(os.path.dirname(p)).startswith("test-"))
-# earliest date from tomorrow on with no folder (fills a gap left by a rejected day first)
-target = now.date() + datetime.timedelta(days=1)
-while target.isoformat() in days:
-    target += datetime.timedelta(days=1)
-if not TEST and datetime.datetime.combine(target, datetime.time(23, 30), datetime.timezone.utc) > now + datetime.timedelta(days=27):
-    sys.exit(0)
-used = set()
-for p in glob.glob("days/*/EP.json"):
-    used.add(json.load(open(p)).get("id", "").split("_")[0])
-topics = json.load(open("plans/topics.json"))
-todo = [t for t in topics if t["tag"] not in used]
-if not todo:
-    log("topic list finished"); sys.exit(0)
-# a topic rejected twice, or without enough sources, is passed over so the list never stalls
-rej = {}
-for f in glob.glob("gen-reports/*.json"):
-    tg = os.path.basename(f)[:-5].split("-")[-1]; rej[tg] = rej.get(tg, 0) + 1
-todo = [t for t in todo if rej.get(t["tag"], 0) < 2]
 # ---- sources ----
 def wiki(title):
     q = urllib.parse.urlencode({"action": "query", "prop": "extracts", "explaintext": 1, "redirects": 1, "titles": title, "format": "json"})
@@ -43,28 +23,6 @@ def wiki(title):
     for pg in pages.values():
         if pg.get("extract"): return pg["title"], pg["extract"]
     return None, ""
-topic, sources, text = None, [], ""
-for cand in todo[:4]:
-    sources, text = [], ""
-    for w in cand["wiki"]:
-        try:
-            t, ex = wiki(w)
-        except Exception as e:
-            log("wiki failed", w, e); continue
-        if ex:
-            ex = re.split(r"\n== (See also|References|Notes|Further reading|External links) ==", ex)[0]
-            sources.append(f"https://en.wikipedia.org/wiki/{urllib.parse.quote(t.replace(' ', '_'))}")
-            text += f"\n\n### SOURCE: {t}\n{ex[:14000]}"
-    if len(text) >= 2000:
-        topic = cand; break
-    log("not enough source text for", cand["tag"])
-if not topic:
-    log("no topic with enough sources"); sys.exit(0)
-rest = [t for t in todo if t is not topic]
-nxt = rest[0]["title"] if rest else None
-prev_title = None
-for p in sorted(glob.glob("days/*/meta.json"), reverse=True):
-    prev_title = json.load(open(p))["EP"]["title"].split("|")[0].strip(); break
 
 def models():
     try:
@@ -113,6 +71,79 @@ def ask_once(messages, want_json=True, strong=False):
         except Exception as e:
             log("model failed", model, str(e)[:200], raw[:400])
     return None
+
+
+# ---- which date and topic ----
+days = sorted(os.path.basename(os.path.dirname(p)) for p in glob.glob("days/*/meta.json") if not os.path.basename(os.path.dirname(p)).startswith("test-"))
+# earliest date from tomorrow on with no folder (fills a gap left by a rejected day first)
+target = now.date() + datetime.timedelta(days=1)
+while target.isoformat() in days:
+    target += datetime.timedelta(days=1)
+if not TEST and datetime.datetime.combine(target, datetime.time(23, 30), datetime.timezone.utc) > now + datetime.timedelta(days=27):
+    sys.exit(0)
+used = set()
+for p in glob.glob("days/*/EP.json"):
+    used.add(json.load(open(p)).get("id", "").split("_")[0])
+topics = json.load(open("plans/topics.json"))
+todo = [t for t in topics if t["tag"] not in used]
+def propose(n=1):
+    """The written list has run out: have the model propose the next topic, then keep it only if its
+    Wikipedia articles exist with enough text and it does not repeat an earlier topic or episode."""
+    past = [t["title"] for t in topics] + [json.load(open(p))["EP"]["title"].split("|")[0].strip() for p in glob.glob("days/*/meta.json")]
+    used_wiki = {w.lower() for t in topics for w in t["wiki"][:1]}
+    last = topics[-1]; sn, en = int(last["tag"][1:3]), int(last["tag"][4:6])
+    sn, en = (sn + 1, 1) if en >= 14 else (sn, en + 1)
+    season = last["season"] if en > 1 else None
+    for _ in range(4):
+        r = ask([{"role": "system", "content": "You plan episodes for a Facebook history documentary page about African history. Pillars: pre-colonial African kingdoms and cities; how the Atlantic and Indian Ocean slave trades began and were ended (mechanisms, treaties, money and resistance only, never brutality); survival decisions; unsolved historical mysteries. Propose ONE new episode topic that is well documented on English Wikipedia and is NOT the same subject as any past title. Return JSON {\"title\": short episode title, \"season\": season name (reuse the given one if provided), \"wiki\": [3 exact English Wikipedia article titles, main subject first], \"angle\": one sentence}."},
+                 {"role": "user", "content": f"Season name: {season or 'new season, invent a short name'}\nPast titles:\n" + "\n".join(past[-150:])}])
+        if not r or not r.get("wiki"): continue
+        t = {"tag": f"S{sn:02d}E{en:02d}", "season": season or r.get("season", "Untold Africa"), "title": r["title"], "wiki": r["wiki"][:3], "angle": r.get("angle", "")}
+        if t["wiki"][0].lower() in used_wiki or any(difflib.SequenceMatcher(None, t["title"].lower(), x.lower()).ratio() > 0.7 for x in past):
+            log("proposed topic repeats an earlier one", t["title"]); continue
+        total = 0
+        for w in t["wiki"]:
+            try: total += len(wiki(w)[1])
+            except Exception: pass
+        if total < 6000:
+            log("proposed topic has too little source text", t["title"]); continue
+        topics.append(t); json.dump(topics, open("plans/topics.json", "w"), indent=1, ensure_ascii=False)
+        log("new topic", t["tag"], t["title"]); return [t]
+    return []
+import difflib
+if "--propose" in sys.argv:  # test the topic proposer only
+    print(json.dumps(propose(), ensure_ascii=False)); sys.exit(0)
+if not todo:
+    todo = propose()
+    if not todo:
+        log("topic list finished and no new topic passed"); sys.exit(0)
+# a topic rejected twice, or without enough sources, is passed over so the list never stalls
+rej = {}
+for f in glob.glob("gen-reports/*.json"):
+    tg = os.path.basename(f)[:-5].split("-")[-1]; rej[tg] = rej.get(tg, 0) + 1
+todo = [t for t in todo if rej.get(t["tag"], 0) < 2]
+topic, sources, text = None, [], ""
+for cand in todo[:4]:
+    sources, text = [], ""
+    for w in cand["wiki"]:
+        try:
+            t, ex = wiki(w)
+        except Exception as e:
+            log("wiki failed", w, e); continue
+        if ex:
+            ex = re.split(r"\n== (See also|References|Notes|Further reading|External links) ==", ex)[0]
+            sources.append(f"https://en.wikipedia.org/wiki/{urllib.parse.quote(t.replace(' ', '_'))}")
+            text += f"\n\n### SOURCE: {t}\n{ex[:14000]}"
+    if len(text) >= 2000:
+        topic = cand; break
+    log("not enough source text for", cand["tag"])
+if not topic:
+    log("no topic with enough sources"); sys.exit(0)
+rest = [t for t in todo if t is not topic]
+nxt = rest[0]["title"] if rest else None
+prev_title = None
+for p in sorted(glob.glob("days/*/meta.json"), reverse=True):
+    prev_title = json.load(open(p))["EP"]["title"].split("|")[0].strip(); break
 
 RULES = f"""You write scripts for a Facebook history documentary page, "Untold History Mysteries". Audience: general English-speaking viewers.
 Episode {topic['tag']} ("{topic['season']}"): {topic['title']}. Angle: {topic['angle']}.

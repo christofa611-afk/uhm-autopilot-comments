@@ -13,7 +13,8 @@ jobs:
       - name: Generate into gen-test/ only
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 tools/generate.py --test || true
+        run: |
+          python3 tools/generate.py --propose > gen-propose.txt || true; cat gen-propose.txt
       - name: Save to the gen-test branch
         run: |
           mkdir -p gen-test gen-reports
