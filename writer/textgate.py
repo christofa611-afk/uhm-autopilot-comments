@@ -13,4 +13,5 @@ for D in sys.argv[1:]:
     if any(s["segments"][0]["text"].lower().startswith(x) for x in SLOW): bad.append((k,'slow'))
     if not s["segments"][-1]["text"].strip().endswith("?"): bad.append((k,'?'))
     if not 60<=len(m["title"])<=90: bad.append((k,'title'))
+    if s["kind"]=="episode" and not re.search(r"documented|record|source|wrote"," ".join(x["text"] for x in s["segments"]).lower()): bad.append((k,'no documented source named'))
   print(D.split('/')[-1], 'OK' if not bad else bad)

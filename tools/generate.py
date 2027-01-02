@@ -232,6 +232,7 @@ def problems(d):
             if not lo <= w <= hi: out.append(f"{k} has {w} words; it must have {lo}-{hi}")
             if not segs[-1]["text"].strip().endswith("?"): out.append(f"{k} must end with a question")
             if segs[0]["text"].lower().startswith("in the year"): out.append(f"{k} hook starts with 'In the year'")
+            if k == "EP" and not re.search(r"documented|record|source|wrote", " ".join(s["text"] for s in segs).lower()): out.append("EP must name its sources in the narration (say 'Our sources are ...' or 'records show')")
             for s in segs:
                 if len(s.get("shots", [])) < 2: out.append(f"{k} segment missing two shots"); break
             mt = d["meta"][k]
