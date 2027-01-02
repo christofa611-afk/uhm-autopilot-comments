@@ -1,10 +1,10 @@
 {
- "id": "S04E06_EP",
+ "id": "UF08_EP",
  "kind": "episode",
- "series_tag": "S04 • EP. 06",
+ "series_tag": "Untold Files • No. 08",
  "segments": [
   {
-   "text": "In June 1552, a Portuguese ship packed with pepper and riches broke apart in a storm off the coast of southern Africa. Around five hundred people reached the shore alive. The nearest Portuguese post was hundreds of kilometres away. They decided to walk.",
+   "text": "In June 1552, a Portuguese ship packed with pepper and riches broke apart in a storm off the coast of southern Africa. Around five hundred people reached the shore alive. The nearest Portuguese post was hundreds of miles away. They decided to walk.",
    "amb": "wind",
    "highlight": [
     "1552",
@@ -30,7 +30,7 @@
    ]
   },
   {
-   "text": "Last episode, Zheng He's fleet sailed the Indian Ocean in safety and grandeur. This is the other side of ocean travel: what happens when everything goes wrong.",
+   "text": "Ocean travel in the 1500s could mean riches and grandeur. This is the other side of it: what happens when everything goes wrong.",
    "amb": "fire",
    "highlight": [
     "Zheng He",
@@ -44,7 +44,7 @@
    "overlay": "ACT ONE • THE WRECK"
   },
   {
-   "text": "The ship was the São João, a great carrack returning from India to Lisbon. Its captain was Manuel de Sousa Sepúlveda, a nobleman travelling with his wife, Leonor de Sá, and their young children.",
+   "text": "The ship was the São João, a great carrack returning from India to Lisbon. Its captain was Manuel de Sousa Sepúlveda, a nobleman traveling with his wife, Leonor de Sá, and their young children. The voyage home from India around the Cape was the most valuable run in the Portuguese empire, and one of the most dangerous anywhere at sea.",
    "amb": "wind",
    "highlight": [
     "São João",
@@ -123,7 +123,7 @@
    "overlay": "ACT TWO • THE DECISION"
   },
   {
-   "text": "No ship was likely to pass that wild coast. Waiting meant slowly running out of food. So they chose to walk, a journey of several hundred kilometres through unknown country.",
+   "text": "No ship was likely to pass that wild coast. Waiting meant slowly running out of food. So they chose to walk, a journey of several hundred miles through unknown country.",
    "amb": "wind",
    "highlight": [
     "no ship",
@@ -281,7 +281,7 @@
    "overlay": "ACT FOUR • WHAT IT TEACHES"
   },
   {
-   "text": "The tragedy of Leonor became the emotional centre of the story in Portugal, retold for centuries in books, poems and plays.",
+   "text": "The tragedy of Leonor became the emotional center of the story in Portugal, retold for centuries in books, poems and plays.",
    "amb": "wind",
    "highlight": [
     "Leonor",
@@ -344,20 +344,6 @@
     "chests of pepper and spices in the hold of a sixteenth century ship",
     "sixteenth century southern African village of beehive grass huts and cattle enclosures"
    ]
-  },
-  {
-   "text": "Next episode, we go back to the moment Europeans first rounded this dangerous coast. In 1488, Bartolomeu Dias faced a crew ready to mutiny at the edge of the known world. Turn back, or push on?",
-   "amb": "wind",
-   "highlight": [
-    "1488",
-    "Dias",
-    "mutiny"
-   ],
-   "shots": [
-    "huge storm waves battering a wooden ship near a rocky coast, dark sky, sixteenth century",
-    "sixteenth century Portuguese map of the southern African coast, candlelight"
-   ],
-   "overlay": "NEXT • THE CAPE OF STORMS"
   },
   {
    "text": "If real history grips you more than fiction, follow Untold History Mysteries.",
